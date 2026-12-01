@@ -58,15 +58,20 @@ function parseNumber(raw, fallback = 0) {
 }
 
 /**
- * 建立 591 列表頁 URL（依最新更新排序，自動套用 config.districts 指定行政區代碼如北投=9、淡水=50）
+ * 建立 591 列表頁 URL（支援指定單一 sectionId 或整縣市）
  */
-function build591ListUrl(city, regionConf, pageNum) {
+function build591ListUrl(city, regionConf, pageNum, singleSectionId = null) {
   const params = new URLSearchParams({
     region: String(regionConf.regionId),
     price: `${config.filters.minRent}_${config.filters.maxRent}`,
     sort: 'posttime_desc',
     page: String(pageNum),
   });
+
+  if (singleSectionId) {
+    params.set('section', String(singleSectionId));
+    return `${BASE_URL}/list?${params.toString()}`;
+  }
 
   const targetDistricts = config.districts[city] || [];
   const allSectionCount = Object.keys(regionConf.sections || {}).length;
@@ -212,17 +217,31 @@ export function parse591SsrHtml(html, city) {
   return items;
 }
 
+// 雙北租屋主力行政區（--by-district 模式下每區各抓完整頁數，避免單區房源過少）
+const MAJOR_DISTRICTS = {
+  台北市: [
+    '中正區', '大同區', '中山區', '松山區', '大安區', '萬華區',
+    '信義區', '士林區', '北投區', '內湖區', '南港區', '文山區',
+  ],
+  新北市: [
+    '板橋區', '三重區', '中和區', '永和區', '新莊區', '新店區',
+    '土城區', '蘆洲區', '樹林區', '汐止區', '三峽區', '淡水區',
+    '五股區', '泰山區', '林口區', '鶯歌區',
+  ],
+};
+
 /**
- * 執行 591 雙北抓取（優先 Playwright，若未安裝自動降級為 Node fetch SSR 解析）
+ * 執行 591 雙北抓取（支援整縣市分頁或 --by-district 逐區深抓）
  */
 export async function fetch591({
   mode = 'update',
   maxPages,
+  byDistrict = false,
   seenMap = loadSeenMap(),
 } = {}) {
   const pageLimit =
     maxPages ||
-    (mode === 'init' ? config.scraper.initMaxPagesPerCity : config.scraper.updateMaxPagesPerCity);
+    (byDistrict ? 1 : mode === 'init' ? config.scraper.initMaxPagesPerCity : config.scraper.updateMaxPagesPerCity);
   const stopThreshold = config.scraper.consecutiveSeenStopThreshold;
 
   let browserBundle = null;
@@ -237,28 +256,44 @@ export async function fetch591({
     console.log('[591] 未偵測到 Playwright Chromium，使用 Node 原生 SSR 引擎抓取...');
   }
 
+  // 建立抓取任務清單（整縣市 OR 逐區深抓）
+  const tasks = [];
+  for (const city of config.cities) {
+    const regionConf = REGION_CODES_591[city];
+    if (!regionConf) continue;
+    if (byDistrict) {
+      const dists = (MAJOR_DISTRICTS[city] || config.districts[city] || []).filter((d) =>
+        (config.districts[city] || []).includes(d),
+      );
+      for (const dist of dists) {
+        const secId = regionConf.sections[dist];
+        if (secId) tasks.push({ city, regionConf, label: `${city}${dist}`, sectionId: secId });
+      }
+    } else {
+      tasks.push({ city, regionConf, label: city, sectionId: null });
+    }
+  }
+
   const collected = [];
   try {
-    for (let cIdx = 0; cIdx < config.cities.length; cIdx++) {
-      const city = config.cities[cIdx];
-      const regionConf = REGION_CODES_591[city];
-      if (!regionConf) continue;
+    for (let tIdx = 0; tIdx < tasks.length; tIdx++) {
+      const { city, regionConf, label, sectionId } = tasks[tIdx];
 
-      if (cIdx > 0) {
-        const waited = await randomDelay();
-        console.log(`[591] 切換縣市前隨機延遲 ${waited}ms...`);
+      if (tIdx > 0) {
+        // 逐區模式用較輕量的 1.2~2.2 秒延遲，整縣市模式用 2~4 秒延遲
+        await randomDelay(byDistrict ? 1200 : config.scraper.delayMinMs, byDistrict ? 2200 : config.scraper.delayMaxMs);
       }
 
       let consecutiveSeen = 0;
-      console.log(`[591:${city}] 開始抓取 (mode=${mode}, maxPages=${pageLimit})`);
+      console.log(`[591:${label}] 開始抓取 (mode=${mode}, maxPages=${pageLimit})`);
 
       for (let pageNum = 1; pageNum <= pageLimit; pageNum++) {
         if (pageNum > 1) {
           const waited = await randomDelay();
-          console.log(`[591:${city}] 隨機延遲 ${waited}ms 後抓取第 ${pageNum} 頁...`);
+          console.log(`[591:${label}] 隨機延遲 ${waited}ms 後抓取第 ${pageNum} 頁...`);
         }
 
-        const url = build591ListUrl(city, regionConf, pageNum);
+        const url = build591ListUrl(city, regionConf, pageNum, sectionId);
         let html = '';
 
         if (page) {
@@ -280,30 +315,27 @@ export async function fetch591({
         }
 
         const parsed = parse591SsrHtml(html, city);
-        console.log(`[591:${city}] 第 ${pageNum} 頁解析成功：${parsed.length} 筆`);
+        console.log(`[591:${label}] 第 ${pageNum} 頁解析成功：${parsed.length} 筆`);
         if (parsed.length === 0) break;
 
         let shouldStop = false;
         for (const item of parsed) {
-          // 180 天時間窗檢查
           if (!isWithinWindow(item.updatedAt, config.windowDays)) {
-            console.log(`[591:${city}] 命中 ${config.windowDays} 天時間窗界線，停止翻頁。`);
             shouldStop = true;
             break;
           }
-
-          // 預算範圍（不排除任何房型、樓層或身分）
           if (item.rent > 0 && (item.rent < config.filters.minRent || item.rent > config.filters.maxRent)) {
             continue;
           }
 
           const prev = seenMap[item.uniqueKey];
           if (mode === 'update' && prev && prev.hash === item.hash && prev.rent === item.rent) {
-            consecutiveSeen += 1;
-            if (consecutiveSeen >= stopThreshold) {
-              console.log(`[591:${city}] 連續遇到 ${stopThreshold} 筆未異動舊物件，提前停止。`);
-              shouldStop = true;
-              break;
+            if (!byDistrict) {
+              consecutiveSeen += 1;
+              if (consecutiveSeen >= stopThreshold) {
+                shouldStop = true;
+                break;
+              }
             }
             continue;
           }
@@ -413,14 +445,15 @@ const isDirect =
 
 if (isDirect) {
   const mode = parseScraperMode();
+  const byDistrict = process.argv.includes('--by-district');
   const pagesArg = process.argv.find((a) => a.startsWith('--pages='));
-  const maxPages = pagesArg ? Math.max(1, Number(pagesArg.split('=')[1]) || 2) : 2;
+  const maxPages = pagesArg ? Math.max(1, Number(pagesArg.split('=')[1]) || 1) : byDistrict ? 1 : 5;
   const seenMap = mode === 'init' ? {} : loadSeenMap();
 
   console.log(
-    `\n=== 啟動 591 雙北實機抓取 (mode=${mode}, 每縣市前 ${maxPages} 頁, 預算 NT$${config.filters.minRent}~${config.filters.maxRent}) ===`,
+    `\n=== 啟動 591 雙北實機抓取 (mode=${mode}, byDistrict=${byDistrict}, pages=${maxPages}, 預算 NT$${config.filters.minRent}~${config.filters.maxRent}) ===`,
   );
-  fetch591({ mode, maxPages, seenMap })
+  fetch591({ mode, maxPages, byDistrict, seenMap })
     .then((items) => {
       if (items.length === 0) {
         if (mode === 'update') {

@@ -1843,6 +1843,7 @@
           bonusTags: new Set(),
           districts: new Set(),
         },
+        visibleLimit: 60,
         districtsExpanded: true,
       };
 
@@ -2161,7 +2162,25 @@
           return;
         }
 
-        gridEl.innerHTML = filtered.map((item, idx) => renderCard(item, idx)).join('');
+        const visibleItems = filtered.slice(0, state.visibleLimit);
+        const remaining = filtered.length - visibleItems.length;
+        const loadMoreHtml =
+          remaining > 0
+            ? `<div style="grid-column:1 / -1;display:flex;justify-content:center;gap:12px;padding:18px 0;">
+                <button type="button" class="btn-liquid orange-fill" id="btnLoadMore">
+                  載入更多物件 (+60 筆，尚餘 ${remaining} 筆) ↓
+                </button>
+                <button type="button" class="btn-liquid" id="btnShowAll">
+                  一次顯示全部 (${filtered.length} 筆)
+                </button>
+              </div>`
+            : '';
+
+        gridEl.innerHTML = visibleItems.map((item, idx) => renderCard(item, idx)).join('') + loadMoreHtml;
+        const loadBtn = $('btnLoadMore');
+        if (loadBtn) loadBtn.addEventListener('click', () => { state.visibleLimit += 60; render(); });
+        const allBtn = $('btnShowAll');
+        if (allBtn) allBtn.addEventListener('click', () => { state.visibleLimit = filtered.length; render(); });
       }
 
       function resetFilters() {

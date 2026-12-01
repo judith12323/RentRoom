@@ -1,13 +1,13 @@
 /**
- * 租租通 (DD-ROOM) 實機爬蟲模組（鎖定 config.districts 行政區，如北投區、淡水區）
+ * 租租通 (DD-ROOM) 實機爬蟲模組（抓取台北市 + 新北市全區，並自動合併進 data/listings.json）
  *
- * 透過租租通公開搜尋 API (https://api.dd-room.com/api/v1/search) 精準依縣市、行政區與租金區間抓取，
- * 具備 2~4 秒隨機延遲防封鎖、180 天時間窗與 seen.json 增量停止機制。
+ * 透過租租通公開搜尋 API (https://api.dd-room.com/api/v1/search) 依縣市與租金區間分頁抓取，
+ * 具備隨機延遲防封鎖、180 天時間窗與 seen.json 增量停止機制。
  *
  * 使用方式：
- *   node scrapers/fetch_ddroom.js --init --pages=2
- *   node scrapers/fetch_ddroom.js --update
+ *   node scrapers/fetch_ddroom.js --update --pages=5
  */
+import fs from 'node:fs';
 import path from 'node:path';
 import config from '../config.js';
 import {
@@ -18,6 +18,11 @@ import {
   parseScraperMode,
   randomDelay,
 } from './browser_helper.js';
+import {
+  buildStructuredListing,
+  deduplicateCrossPlatform,
+  extractListingFeatures,
+} from '../utils/ai_filter.js';
 
 const PLATFORM = 'ddroom';
 const DDROOM_API = 'https://api.dd-room.com/api/v1/search';
@@ -118,11 +123,11 @@ export async function fetchDdroom({
   const stopThreshold = config.scraper.consecutiveSeenStopThreshold;
   const collected = [];
 
-  // 組合所有目標 (city, district) 配對
+  // 若目標行政區為全縣市（例如雙北全 41 區），直接以「縣市」為單位分頁抓取效率最高；若只選少數區才逐區抓
   const targets = [];
   for (const city of config.cities) {
     const dists = config.districts[city] || [];
-    if (dists.length === 0) {
+    if (dists.length === 0 || dists.length >= 6) {
       targets.push({ city, district: '' });
     } else {
       for (const district of dists) targets.push({ city, district });
@@ -212,6 +217,72 @@ export async function fetchDdroom({
   return collected;
 }
 
+function mergeAndSaveDdroom(rawItems, mode, rootDir = process.cwd()) {
+  const listingsPath = path.resolve(rootDir, config.paths.listingsFile);
+  const docsListingsPath = path.resolve(rootDir, 'docs/data/listings.json');
+  const seenPath = path.resolve(rootDir, config.paths.seenFile);
+
+  let existingListings = [];
+  let existingSeen = {};
+  try {
+    if (fs.existsSync(listingsPath)) {
+      existingListings = JSON.parse(fs.readFileSync(listingsPath, 'utf-8')).listings || [];
+    }
+    if (fs.existsSync(seenPath)) {
+      existingSeen = JSON.parse(fs.readFileSync(seenPath, 'utf-8')).entries || {};
+    }
+  } catch {
+    existingListings = [];
+    existingSeen = {};
+  }
+
+  const structured = rawItems.map((raw) => buildStructuredListing(raw, extractListingFeatures(raw)));
+  const merged = deduplicateCrossPlatform([...existingListings, ...structured]).filter(
+    (item) =>
+      isWithinWindow(item.updatedAt, config.windowDays) &&
+      item.rent >= config.filters.minRent &&
+      item.rent <= config.filters.maxRent,
+  );
+  merged.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
+
+  const nowIso = new Date().toISOString();
+  const seenEntries = { ...existingSeen };
+  for (const raw of rawItems) {
+    seenEntries[raw.uniqueKey] = {
+      platform: raw.platform,
+      externalId: raw.externalId,
+      rent: raw.rent,
+      hash: raw.hash,
+      updatedAt: raw.updatedAt,
+      lastSeenAt: nowIso,
+      passed: true,
+    };
+  }
+
+  const listingsPayload = {
+    meta: {
+      generatedAt: nowIso,
+      mode: `MULTI_LIVE_${mode.toUpperCase()}`,
+      windowDays: config.windowDays,
+      minRent: config.filters.minRent,
+      maxRent: config.filters.maxRent,
+      totalCount: merged.length,
+    },
+    listings: merged,
+  };
+
+  fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
+  fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
+  fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
+  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
+  fs.writeFileSync(
+    seenPath,
+    JSON.stringify({ updatedAt: nowIso, mode, totalSeen: Object.keys(seenEntries).length, entries: seenEntries }, null, 2),
+    'utf-8',
+  );
+  return merged;
+}
+
 const isDirect =
   process.argv[1] &&
   path.resolve(process.argv[1]) ===
@@ -220,9 +291,17 @@ const isDirect =
 if (isDirect) {
   const mode = parseScraperMode();
   const pagesArg = process.argv.find((a) => a.startsWith('--pages='));
-  const maxPages = pagesArg ? Math.max(1, Number(pagesArg.split('=')[1]) || 2) : 2;
+  const maxPages = pagesArg ? Math.max(1, Number(pagesArg.split('=')[1]) || 5) : 5;
   fetchDdroom({ mode, maxPages })
-    .then((items) => console.log(`[租租通] 完成，共取得 ${items.length} 筆真實物件。`))
+    .then((items) => {
+      if (items.length === 0) {
+        console.log('[租租通] 本次無新增物件，維持現有清單。');
+        return;
+      }
+      const merged = mergeAndSaveDdroom(items, mode);
+      const multi = merged.filter((m) => (m.sources || []).length > 1).length;
+      console.log(`✅ [租租通] 取得 ${items.length} 筆，合併後總計 ${merged.length} 筆（跨平台同源 ${multi} 筆）。`);
+    })
     .catch((err) => {
       console.error('[租租通] 執行錯誤：', err.message);
       process.exitCode = 1;
