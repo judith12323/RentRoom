@@ -1,0 +1,48 @@
+name: RENT_RADAR Hourly 591 Update
+
+on:
+  schedule:
+    # 每小時自動執行一次（UTC 整點，即台灣時間每小時整點）
+    - cron: '0 * * * *'
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: '每縣市抓取頁數（預設 2 頁，約 120 筆）'
+        required: false
+        default: '2'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rent-radar-hourly-update
+  cancel-in-progress: false
+
+jobs:
+  update-listings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Scrape latest 591 Taipei & New Taipei listings
+        run: |
+          PAGES="${{ github.event.inputs.pages || '2' }}"
+          node scrapers/fetch_591.js --init --pages="$PAGES"
+
+      - name: Commit and push updated listings
+        run: |
+          git config user.name "rent-radar-bot"
+          git config user.email "rent-radar-bot@users.noreply.github.com"
+          git add data/listings.json data/seen.json docs/data/listings.json
+          if git diff --cached --quiet; then
+            echo "No listing changes detected."
+          else
+            git commit -m "chore(data): hourly 591 listings update"
+            git push
+          fi
