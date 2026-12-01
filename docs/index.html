@@ -570,7 +570,7 @@
       border-bottom: 1px solid var(--hairline);
     }
 
-    .filter-cell:nth-child(4) { border-right: none; }
+    .filter-cell:nth-child(3) { border-right: none; }
     .filter-cell.full-span {
       grid-column: 1 / -1;
       border-right: none;
@@ -813,20 +813,42 @@
       opacity: 1;
     }
 
-    /* ================= RESULTS TOOLBAR ================= */
+    /* ================= RESULTS TOOLBAR（含內嵌關鍵字搜尋與排序）================= */
     .results-toolbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
       margin-bottom: 18px;
-      padding: 10px 16px;
+      padding: 12px 16px;
       border: 1px solid var(--hairline-strong);
       background: var(--glass-sand);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       box-shadow: var(--glass-specular);
+    }
+
+    .results-toolbar-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      flex: 1 1 380px;
+      justify-content: flex-end;
+    }
+
+    .results-toolbar-controls .input-flat {
+      flex: 1 1 240px;
+      max-width: 440px;
+      padding: 7px 12px;
+      font-size: 13px;
+    }
+
+    .results-toolbar-controls .select-flat {
+      flex: 0 1 205px;
+      padding: 7px 10px;
+      font-size: 13px;
     }
 
     .results-count {
@@ -1356,7 +1378,7 @@
       .hero-bento { grid-template-columns: 1fr; }
       .hero-main { border-right: none; border-bottom: 1px solid var(--hairline-strong); }
       .filter-matrix { grid-template-columns: 1fr 1fr; }
-      .filter-cell:nth-child(4) { border-right: 1px solid var(--hairline); }
+      .filter-cell:nth-child(3) { border-right: 1px solid var(--hairline); }
     }
 
     @media (max-width: 720px) {
@@ -1522,33 +1544,10 @@
       </div>
 
       <div class="filter-matrix">
-        <!-- 01 關鍵字與排序 -->
-        <div class="filter-cell full-span">
-          <div class="cell-head">
-            <span>^01 // 關鍵字檢索 &amp; 排序</span>
-            <span class="sub">支援路名、捷運站、房型、個人備註搜尋</span>
-          </div>
-          <div class="search-sort-row">
-            <input
-              type="text"
-              id="searchInput"
-              class="input-flat"
-              placeholder="輸入關鍵字（例如：古亭、新埔、雙連、約看、房東電話）..."
-            />
-            <select id="sortSelect" class="select-flat" aria-label="排序方式">
-              <option value="updated_desc">排序：最新更新優先</option>
-              <option value="score_desc">排序：AI 評分高 → 低</option>
-              <option value="rent_asc">排序：月租價格低 → 高</option>
-              <option value="rent_desc">排序：月租價格高 → 低</option>
-              <option value="ping_desc">排序：坪數大 → 小</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- 02 價格滑桿 -->
+        <!-- 01 價格滑桿 -->
         <div class="filter-cell">
           <div class="cell-head">
-            <span>^02 // 月租價格區間</span>
+            <span>^01 // 月租價格區間</span>
             <span class="sub">NT$1,000 ~ 30,000</span>
           </div>
           <div class="price-slider-wrap">
@@ -1564,10 +1563,10 @@
           </div>
         </div>
 
-        <!-- 03 來源與房型 -->
+        <!-- 02 來源與房型 -->
         <div class="filter-cell">
           <div class="cell-head">
-            <span>^03 // 來源網站 &amp; 房型</span>
+            <span>^02 // 來源網站 &amp; 房型</span>
             <span class="sub">複選過濾</span>
           </div>
           <div class="chip-grid" id="platformChips" style="margin-bottom:9px;">
@@ -1585,10 +1584,10 @@
           </div>
         </div>
 
-        <!-- 04 AI 加分標籤 -->
+        <!-- 03 AI 加分標籤 -->
         <div class="filter-cell">
           <div class="cell-head">
-            <span>^04 // AI 加分標籤</span>
+            <span>^03 // AI 加分標籤</span>
             <span class="sub">需同時符合</span>
           </div>
           <div class="chip-grid" id="bonusChips">
@@ -1601,10 +1600,10 @@
           </div>
         </div>
 
-        <!-- 05 雙北 41 行政區複選 -->
+        <!-- 04 雙北 41 行政區複選 -->
         <div class="filter-cell full-span last-row" id="districtPanel">
           <div class="cell-head">
-            <span>^05 // 雙北行政區複選（台北 12 區 + 新北 29 區）</span>
+            <span>^04 // 雙北行政區複選（台北 12 區 + 新北 29 區）</span>
             <span class="sub" id="selectedDistrictSummary">目前：雙北全區</span>
           </div>
           <div class="district-toolbar">
@@ -1620,11 +1619,26 @@
       </div>
     </section>
 
-    <!-- 結果狀態列 -->
+    <!-- 結果狀態列（含關鍵字檢索 & 排序） -->
     <div class="results-toolbar">
       <div class="results-count">
         SHOWING <strong id="shownCount">0</strong> / <span id="totalPoolCount">0</span> LISTINGS
         <span id="activeFilterSummary" style="margin-left:10px;color:var(--pop);font-size:12px;"></span>
+      </div>
+      <div class="results-toolbar-controls">
+        <input
+          type="text"
+          id="searchInput"
+          class="input-flat"
+          placeholder="搜尋關鍵字（路名、捷運站、房型、備註）..."
+        />
+        <select id="sortSelect" class="select-flat" aria-label="排序方式">
+          <option value="score_desc" selected>排序：AI 評分高 → 低</option>
+          <option value="updated_desc">排序：最新更新優先</option>
+          <option value="rent_asc">排序：月租價格低 → 高</option>
+          <option value="rent_desc">排序：月租價格高 → 低</option>
+          <option value="ping_desc">排序：坪數大 → 小</option>
+        </select>
       </div>
     </div>
 
@@ -1835,7 +1849,7 @@
         viewMode: 'all',
         filters: {
           keyword: '',
-          sort: 'updated_desc',
+          sort: 'score_desc',
           minRent: 1000,
           maxRent: 30000,
           platforms: new Set(['591', 'rakuya', 'ddroom', 'housefun']),
@@ -1961,7 +1975,10 @@
           switch (f.sort) {
             case 'rent_asc': return (a.rent || 0) - (b.rent || 0);
             case 'rent_desc': return (b.rent || 0) - (a.rent || 0);
-            case 'score_desc': return (b.aiScore || 0) - (a.aiScore || 0);
+            case 'score_desc': {
+              const sDiff = (b.aiScore || 0) - (a.aiScore || 0);
+              return sDiff !== 0 ? sDiff : new Date(b.updatedAt || 0).getTime() - new Date(a.updatedAt || 0).getTime();
+            }
             case 'ping_desc': return (b.ping || 0) - (a.ping || 0);
             default: return new Date(b.updatedAt || 0).getTime() - new Date(a.updatedAt || 0).getTime();
           }
@@ -2185,8 +2202,9 @@
 
       function resetFilters() {
         state.viewMode = 'all';
+        state.visibleLimit = 60;
         state.filters.keyword = '';
-        state.filters.sort = 'updated_desc';
+        state.filters.sort = 'score_desc';
         state.filters.minRent = 1000;
         state.filters.maxRent = 30000;
         state.filters.platforms = new Set(['591', 'rakuya', 'ddroom', 'housefun']);
@@ -2195,7 +2213,7 @@
         state.filters.districts = new Set();
 
         $('searchInput').value = '';
-        $('sortSelect').value = 'updated_desc';
+        $('sortSelect').value = 'score_desc';
         $('priceMinSlider').value = '1000';
         $('priceMaxSlider').value = '30000';
         $('priceMinDisplay').textContent = 'NT$1,000';

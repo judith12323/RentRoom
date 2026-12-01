@@ -32,9 +32,9 @@ jobs:
 
       - name: Scrape latest 591 & DD-ROOM Taipei & New Taipei listings
         run: |
-          PAGES="${{ github.event.inputs.pages || '5' }}"
-          node scrapers/fetch_591.js --update --pages="$PAGES"
-          node scrapers/fetch_ddroom.js --update --pages="$PAGES"
+          PAGES="${{ github.event.inputs.pages || '2' }}"
+          node scrapers/fetch_591.js --update --by-district --pages="$PAGES"
+          node scrapers/fetch_ddroom.js --update --pages=5
 
       - name: Commit and push updated listings
         run: |

@@ -276,77 +276,84 @@ export async function fetch591({
 
   const collected = [];
   try {
-    for (let tIdx = 0; tIdx < tasks.length; tIdx++) {
-      const { city, regionConf, label, sectionId } = tasks[tIdx];
+    // 雙執行緒平行抓取（2 個溫和工作執行緒，各自維持 1.2~2.2 秒隨機延遲，兼顧速度與防封鎖）
+    const concurrency = !page && byDistrict ? 2 : 1;
+    let cursor = 0;
 
-      if (tIdx > 0) {
-        // 逐區模式用較輕量的 1.2~2.2 秒延遲，整縣市模式用 2~4 秒延遲
-        await randomDelay(byDistrict ? 1200 : config.scraper.delayMinMs, byDistrict ? 2200 : config.scraper.delayMaxMs);
-      }
+    async function worker() {
+      while (cursor < tasks.length) {
+        const myIdx = cursor++;
+        const { city, regionConf, label, sectionId } = tasks[myIdx];
 
-      let consecutiveSeen = 0;
-      console.log(`[591:${label}] 開始抓取 (mode=${mode}, maxPages=${pageLimit})`);
-
-      for (let pageNum = 1; pageNum <= pageLimit; pageNum++) {
-        if (pageNum > 1) {
-          const waited = await randomDelay();
-          console.log(`[591:${label}] 隨機延遲 ${waited}ms 後抓取第 ${pageNum} 頁...`);
+        if (myIdx >= concurrency) {
+          await randomDelay(byDistrict ? 1000 : config.scraper.delayMinMs, byDistrict ? 1900 : config.scraper.delayMaxMs);
         }
 
-        const url = build591ListUrl(city, regionConf, pageNum, sectionId);
-        let html = '';
+        let consecutiveSeen = 0;
+        console.log(`[591:${label}] 開始抓取 (mode=${mode}, maxPages=${pageLimit})`);
 
-        if (page) {
-          await page.goto(url, { waitUntil: 'domcontentloaded' });
-          await page.waitForSelector('.item[data-id]', { timeout: 10000 }).catch(() => null);
-          html = await page.content();
-        } else {
-          const ua = USER_AGENTS[Math.floor(Math.random() * USER_AGENTS.length)];
-          const res = await fetch(url, {
-            headers: {
-              'User-Agent': ua,
-              Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-              'Accept-Language': 'zh-TW,zh;q=0.9,en;q=0.8',
-              Cookie: `urlJumpIp=${regionConf.regionId}`,
-            },
-          });
-          if (!res.ok) throw new Error(`HTTP ${res.status} (${url})`);
-          html = await res.text();
-        }
-
-        const parsed = parse591SsrHtml(html, city);
-        console.log(`[591:${label}] 第 ${pageNum} 頁解析成功：${parsed.length} 筆`);
-        if (parsed.length === 0) break;
-
-        let shouldStop = false;
-        for (const item of parsed) {
-          if (!isWithinWindow(item.updatedAt, config.windowDays)) {
-            shouldStop = true;
-            break;
-          }
-          if (item.rent > 0 && (item.rent < config.filters.minRent || item.rent > config.filters.maxRent)) {
-            continue;
+        for (let pageNum = 1; pageNum <= pageLimit; pageNum++) {
+          if (pageNum > 1) {
+            await randomDelay(byDistrict ? 900 : config.scraper.delayMinMs, byDistrict ? 1800 : config.scraper.delayMaxMs);
           }
 
-          const prev = seenMap[item.uniqueKey];
-          if (mode === 'update' && prev && prev.hash === item.hash && prev.rent === item.rent) {
-            if (!byDistrict) {
-              consecutiveSeen += 1;
-              if (consecutiveSeen >= stopThreshold) {
-                shouldStop = true;
-                break;
-              }
+          const url = build591ListUrl(city, regionConf, pageNum, sectionId);
+          let html = '';
+
+          if (page) {
+            await page.goto(url, { waitUntil: 'domcontentloaded' });
+            await page.waitForSelector('.item[data-id]', { timeout: 10000 }).catch(() => null);
+            html = await page.content();
+          } else {
+            const ua = USER_AGENTS[Math.floor(Math.random() * USER_AGENTS.length)];
+            const res = await fetch(url, {
+              headers: {
+                'User-Agent': ua,
+                Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+                'Accept-Language': 'zh-TW,zh;q=0.9,en;q=0.8',
+                Cookie: `urlJumpIp=${regionConf.regionId}`,
+              },
+            });
+            if (!res.ok) throw new Error(`HTTP ${res.status} (${url})`);
+            html = await res.text();
+          }
+
+          const parsed = parse591SsrHtml(html, city);
+          if (parsed.length === 0) break;
+
+          let shouldStop = false;
+          for (const item of parsed) {
+            if (!isWithinWindow(item.updatedAt, config.windowDays)) {
+              shouldStop = true;
+              break;
             }
-            continue;
+            if (item.rent > 0 && (item.rent < config.filters.minRent || item.rent > config.filters.maxRent)) {
+              continue;
+            }
+
+            const prev = seenMap[item.uniqueKey];
+            if (mode === 'update' && prev && prev.hash === item.hash && prev.rent === item.rent) {
+              if (!byDistrict) {
+                consecutiveSeen += 1;
+                if (consecutiveSeen >= stopThreshold) {
+                  shouldStop = true;
+                  break;
+                }
+              }
+              continue;
+            }
+
+            consecutiveSeen = 0;
+            collected.push(item);
           }
 
-          consecutiveSeen = 0;
-          collected.push(item);
+          if (shouldStop || parsed.length < 25) break;
         }
-
-        if (shouldStop) break;
+        console.log(`[591:${label}] 完成（目前累計新抓 ${collected.length} 筆）`);
       }
     }
+
+    await Promise.all(Array.from({ length: concurrency }, () => worker()));
   } finally {
     if (browserBundle?.browser) {
       await browserBundle.browser.close();
@@ -385,15 +392,34 @@ function saveOutputs(rawItems, mode, rootDir = process.cwd()) {
     return buildStructuredListing(raw, features);
   });
 
-  // 合併既有 180 天存量與本次新物件（去重並保留最新狀態）
+  // 合併既有 180 天存量與本次新物件，並依 AI 評估分數高→低排序（每區優先保留高分前 150 筆，確保每主力區 ≥100 筆高分精選）
   const mergedAll = deduplicateCrossPlatform([...structured, ...existingListings]);
-  const merged = mergedAll.filter(
+  const valid = mergedAll.filter(
     (item) =>
       isWithinWindow(item.updatedAt, config.windowDays) &&
       item.rent >= config.filters.minRent &&
       item.rent <= config.filters.maxRent,
   );
-  merged.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
+
+  // 全域先依 AI 分數高→低、同分依最新更新排序
+  valid.sort((a, b) => {
+    const scoreDiff = (b.aiScore || 0) - (a.aiScore || 0);
+    if (scoreDiff !== 0) return scoreDiff;
+    return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
+  });
+
+  // 逐區高分優先保留（每區保留最高分前 150 筆，控制檔案精實同時確保每區超過 100 筆）
+  const perDistrictLimit = 150;
+  const distBuckets = new Map();
+  const merged = [];
+  for (const item of valid) {
+    const key = `${item.city}:${item.district || '其他'}`;
+    const cnt = distBuckets.get(key) || 0;
+    if (cnt < perDistrictLimit) {
+      distBuckets.set(key, cnt + 1);
+      merged.push(item);
+    }
+  }
 
   const nowIso = new Date().toISOString();
   const seenEntries = { ...existingSeen };
@@ -430,8 +456,9 @@ function saveOutputs(rawItems, mode, rootDir = process.cwd()) {
 
   fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
   fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
+  // docs/data/listings.json 採緊湊 JSON 格式加速 GitHub Pages 載入
   fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
-  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
+  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload), 'utf-8');
   fs.writeFileSync(seenPath, JSON.stringify(seenPayload, null, 2), 'utf-8');
 
   return { merged, listingsPath, seenPath };

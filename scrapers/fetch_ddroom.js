@@ -237,13 +237,28 @@ function mergeAndSaveDdroom(rawItems, mode, rootDir = process.cwd()) {
   }
 
   const structured = rawItems.map((raw) => buildStructuredListing(raw, extractListingFeatures(raw)));
-  const merged = deduplicateCrossPlatform([...existingListings, ...structured]).filter(
+  const valid = deduplicateCrossPlatform([...existingListings, ...structured]).filter(
     (item) =>
       isWithinWindow(item.updatedAt, config.windowDays) &&
       item.rent >= config.filters.minRent &&
       item.rent <= config.filters.maxRent,
   );
-  merged.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
+  valid.sort((a, b) => {
+    const scoreDiff = (b.aiScore || 0) - (a.aiScore || 0);
+    if (scoreDiff !== 0) return scoreDiff;
+    return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
+  });
+
+  const distBuckets = new Map();
+  const merged = [];
+  for (const item of valid) {
+    const key = `${item.city}:${item.district || '其他'}`;
+    const cnt = distBuckets.get(key) || 0;
+    if (cnt < 150) {
+      distBuckets.set(key, cnt + 1);
+      merged.push(item);
+    }
+  }
 
   const nowIso = new Date().toISOString();
   const seenEntries = { ...existingSeen };
@@ -274,7 +289,7 @@ function mergeAndSaveDdroom(rawItems, mode, rootDir = process.cwd()) {
   fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
   fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
   fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
-  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
+  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload), 'utf-8');
   fs.writeFileSync(
     seenPath,
     JSON.stringify({ updatedAt: nowIso, mode, totalSeen: Object.keys(seenEntries).length, entries: seenEntries }, null, 2),
