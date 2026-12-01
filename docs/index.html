@@ -1,0 +1,2368 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RENT_RADAR // 雙北獵房終端</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    /* =========================================================================
+       RENT_RADAR // Swiss Editorial Grid × Liquid Glass (扁平化無假陰影)
+       主色組：#FAF3E1 (米白紙) / #F5E7C6 (暖沙) / #FA8112 (先鋒橘) / #222222 (工業炭黑)
+       唯一跳色：#1446FF (電光克萊因藍 — 與先鋒橘互補的高張力焦點)
+       質感規範：零假陰影 (box-shadow 僅允許極細玻璃內高光) | 1px 建築細網格 | 液態毛玻璃
+       ========================================================================= */
+    :root {
+      --paper: #FAF3E1;
+      --sand: #F5E7C6;
+      --orange: #FA8112;
+      --ink: #1C1C1C;
+      --ink-muted: #5C574F;
+      --hairline: rgba(28, 28, 28, 0.22);
+      --hairline-strong: #1C1C1C;
+      --pop: #1446FF;
+      --glass-bg: rgba(250, 243, 225, 0.68);
+      --glass-sand: rgba(245, 231, 198, 0.62);
+      --glass-dark: rgba(28, 28, 28, 0.88);
+      --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 0 0 1px rgba(255, 255, 255, 0.32);
+      --font-display: 'Oswald', 'Noto Sans TC', sans-serif;
+      --font-sans: 'Noto Sans TC', sans-serif;
+      --font-mono: 'Space Mono', 'Noto Sans TC', monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      overflow-x: hidden;
+      position: relative;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 1px 建築編輯細網格底層 */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(to right, rgba(28, 28, 28, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(28, 28, 28, 0.055) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    /* 液態環境光暈層（供毛玻璃面板折射出真實液態通透感，非假陰影） */
+    .liquid-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .liquid-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(95px);
+      opacity: 0.28;
+      will-change: transform;
+      animation: liquidFloat 18s ease-in-out infinite alternate;
+    }
+
+    .orb-orange {
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, #FA8112 0%, rgba(250, 129, 18, 0) 70%);
+      top: -120px;
+      right: -80px;
+    }
+
+    .orb-pop {
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, #1446FF 0%, rgba(20, 70, 255, 0) 70%);
+      top: 38%;
+      left: -140px;
+      opacity: 0.18;
+      animation-duration: 22s;
+      animation-direction: alternate-reverse;
+    }
+
+    .orb-sand {
+      width: 560px;
+      height: 560px;
+      background: radial-gradient(circle, #F5E7C6 0%, #FA8112 45%, rgba(245, 231, 198, 0) 72%);
+      bottom: -180px;
+      right: 18%;
+      opacity: 0.24;
+      animation-duration: 26s;
+    }
+
+    @keyframes liquidFloat {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(32px, -24px) scale(1.06); }
+      100% { transform: translate(-24px, 28px) scale(0.96); }
+    }
+
+    /* ================= STICKY LIQUID GLASS TOP BAR ================= */
+    .top-glass-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 243, 225, 0.74);
+      backdrop-filter: blur(20px) saturate(165%);
+      -webkit-backdrop-filter: blur(20px) saturate(165%);
+      border-bottom: 1px solid var(--hairline-strong);
+      box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.55);
+    }
+
+    .top-nav-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .brand-asterisk {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .nav-meta-pills {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .meta-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border: 1px solid var(--hairline-strong);
+      background: rgba(255, 255, 255, 0.45);
+      letter-spacing: 0.04em;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* 液態扁平膠囊按鈕（完全零假陰影，帶液態高光與平滑掃光） */
+    .btn-liquid {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: 1px solid var(--ink);
+      background: rgba(250, 243, 225, 0.6);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--ink);
+      box-shadow: var(--glass-specular);
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-liquid::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.45) 50%, transparent 75%);
+      transform: translateX(-120%);
+      transition: transform 0.45s ease;
+      pointer-events: none;
+    }
+
+    .btn-liquid:hover::after {
+      transform: translateX(120%);
+    }
+
+    .btn-liquid:hover {
+      background: var(--sand);
+      transform: translateY(-1px);
+    }
+
+    .btn-liquid.active {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-liquid.pop-active,
+    #btnViewFav.active {
+      background: var(--pop);
+      color: var(--paper);
+      border-color: var(--pop);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-liquid.orange-fill {
+      background: var(--orange);
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .btn-liquid.orange-fill:hover {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .btn-liquid.sm {
+      padding: 5px 11px;
+      font-size: 11px;
+    }
+
+    /* 全幅扁平跑馬燈資訊條（致敬 Acid Editorial 設計） */
+    .editorial-ticker {
+      background: var(--orange);
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      overflow: hidden;
+      white-space: nowrap;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 6px 0;
+      text-transform: uppercase;
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      gap: 28px;
+      animation: tickerMove 34s linear infinite;
+    }
+
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ================= MAIN CONTAINER ================= */
+    .app-shell {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 20px 20px 64px;
+    }
+
+    /* 統一建築細框 Bento 容器 */
+    .grid-frame {
+      border: 1px solid var(--hairline-strong);
+      background: var(--glass-bg);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
+      box-shadow: var(--glass-specular);
+      position: relative;
+    }
+
+    /* 角落十字校準標記 (+) */
+    .crosshair {
+      position: absolute;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .ch-tl { top: 6px; left: 8px; }
+    .ch-tr { top: 6px; right: 8px; }
+    .ch-bl { bottom: 6px; left: 8px; }
+    .ch-br { bottom: 6px; right: 8px; }
+
+    /* ================= HERO EDITORIAL BENTO GRID ================= */
+    .hero-bento {
+      display: grid;
+      grid-template-columns: 1.55fr 0.95fr;
+      margin-bottom: 20px;
+    }
+
+    .hero-main {
+      padding: 32px 32px 26px;
+      border-right: 1px solid var(--hairline-strong);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      position: relative;
+    }
+
+    .hero-index-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .hero-index-badge {
+      background: var(--sand);
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      padding: 2px 8px;
+    }
+
+    .hero-display-wrap {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 4.6vw, 4rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .hero-title-line {
+      display: block;
+      white-space: nowrap;
+    }
+
+    .hero-title .pop-word {
+      color: var(--pop);
+    }
+
+    .hero-title .orange-slash {
+      color: var(--orange);
+    }
+
+    .hero-globe-svg {
+      width: 78px;
+      height: 78px;
+      flex-shrink: 0;
+      color: var(--ink);
+      opacity: 0.9;
+    }
+
+    .hero-lead-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .hero-subtitle {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      line-height: 1.55;
+      max-width: 560px;
+    }
+
+    .hero-subtitle strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Hero 右側：霧黑數據儀表模組（對比層次 + 區段式能量條） */
+    .hero-telemetry {
+      background: var(--glass-dark);
+      color: var(--paper);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .telemetry-header {
+      padding: 12px 18px;
+      border-bottom: 1px solid rgba(250, 243, 225, 0.16);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--sand);
+      letter-spacing: 0.08em;
+    }
+
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      flex: 1;
+    }
+
+    .telemetry-cell {
+      padding: 20px 14px;
+      border-right: 1px solid rgba(250, 243, 225, 0.16);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .telemetry-cell:last-child {
+      border-right: none;
+    }
+
+    .telemetry-idx {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: rgba(245, 231, 198, 0.65);
+    }
+
+    .telemetry-num {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 0.95;
+      color: var(--paper);
+    }
+
+    .telemetry-cell.accent-orange .telemetry-num { color: var(--orange); }
+    .telemetry-cell.accent-pop .telemetry-num { color: #5E83FF; }
+
+    .telemetry-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--sand);
+    }
+
+    /* 區段式進度視覺帶（致敬參考圖 5 橘色刻度條） */
+    .telemetry-gauge-strip {
+      padding: 12px 18px;
+      border-top: 1px solid rgba(250, 243, 225, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--sand);
+    }
+
+    .seg-bar {
+      display: inline-flex;
+      gap: 3px;
+      align-items: center;
+    }
+
+    .seg-unit {
+      width: 10px;
+      height: 11px;
+      border: 1px solid currentColor;
+      background: transparent;
+    }
+
+    .seg-unit.fill-orange {
+      background: var(--orange);
+      border-color: var(--orange);
+    }
+
+    .seg-unit.fill-pop {
+      background: var(--pop);
+      border-color: var(--pop);
+    }
+
+    /* ================= FILTER MATRIX（1px 細線 Bento 篩選矩陣）================= */
+    .filter-console {
+      margin-bottom: 20px;
+    }
+
+    .filter-header-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 11px 18px;
+      border-bottom: 1px solid var(--hairline-strong);
+      background: rgba(245, 231, 198, 0.55);
+    }
+
+    .filter-header-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .idx-pill {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 2px 8px;
+      font-size: 11px;
+    }
+
+    .filter-header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* 1px 內框線網格（零外距陰影，如瑞士海報表格） */
+    .filter-matrix {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1.15fr;
+    }
+
+    .filter-cell {
+      padding: 16px 18px;
+      border-right: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .filter-cell:nth-child(4) { border-right: none; }
+    .filter-cell.full-span {
+      grid-column: 1 / -1;
+      border-right: none;
+    }
+    .filter-cell.last-row {
+      border-bottom: none;
+    }
+
+    .cell-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 11px;
+      letter-spacing: 0.05em;
+    }
+
+    .cell-head .sub {
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .search-sort-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .input-flat, .select-flat {
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(10px);
+      color: var(--ink);
+      border: 1px solid var(--hairline-strong);
+      padding: 9px 13px;
+      font-family: var(--font-sans);
+      font-weight: 500;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .input-flat:focus, .select-flat:focus {
+      background: rgba(255, 255, 255, 0.92);
+      border-color: var(--pop);
+    }
+
+    .input-flat { flex: 1 1 280px; }
+    .select-flat { flex: 0 1 220px; cursor: pointer; font-weight: 700; }
+
+    /* 價格滑桿 */
+    .price-slider-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .price-readout {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .price-big-val {
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--orange);
+      line-height: 1;
+      letter-spacing: 0.01em;
+    }
+
+    input[type="range"].flat-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 4px;
+      background: var(--ink);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].flat-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--orange);
+      border: 2px solid var(--ink);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+
+    input[type="range"].flat-range::-webkit-slider-thumb:hover {
+      transform: scale(1.2);
+      background: var(--pop);
+    }
+
+    input[type="range"].flat-range::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--orange);
+      border: 2px solid var(--ink);
+      cursor: pointer;
+    }
+
+    /* 扁平液態切換晶片 */
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip-toggle {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.45);
+      color: var(--ink);
+      border: 1px solid var(--hairline-strong);
+      cursor: pointer;
+      transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .chip-toggle:hover {
+      background: var(--sand);
+    }
+
+    .chip-toggle.selected {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .chip-toggle.selected.room-chip {
+      background: var(--orange);
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    /* 加分條件選中時使用唯一電光藍跳色 */
+    .chip-toggle.selected.bonus {
+      background: var(--pop);
+      color: var(--paper);
+      border-color: var(--pop);
+    }
+
+    /* 41 行政區矩陣 */
+    .district-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .district-group-head {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 6px 0 8px;
+      letter-spacing: 0.06em;
+    }
+
+    .district-group-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--orange);
+      display: inline-block;
+    }
+
+    .district-group-dot.pop {
+      background: var(--pop);
+    }
+
+    .district-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .district-chip {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 8px;
+      background: rgba(255, 255, 255, 0.32);
+      color: var(--ink-muted);
+      border: 1px solid var(--hairline);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.12s ease;
+    }
+
+    .district-chip .d-cnt {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      opacity: 0.65;
+    }
+
+    .district-chip.has-items {
+      background: rgba(245, 231, 198, 0.72);
+      border-color: var(--ink);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .district-chip.has-items .d-cnt {
+      color: var(--orange);
+      opacity: 1;
+      font-weight: 700;
+    }
+
+    .district-chip:hover {
+      border-color: var(--ink);
+    }
+
+    .district-chip.selected {
+      background: var(--ink);
+      color: var(--paper);
+      border-color: var(--ink);
+    }
+
+    .district-chip.selected .d-cnt {
+      color: var(--orange);
+      opacity: 1;
+    }
+
+    /* ================= RESULTS TOOLBAR ================= */
+    .results-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding: 10px 16px;
+      border: 1px solid var(--hairline-strong);
+      background: var(--glass-sand);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: var(--glass-specular);
+    }
+
+    .results-count {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .results-count strong {
+      color: var(--pop);
+      font-size: 17px;
+    }
+
+    .filter-rules-note {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    /* ================= LISTING CARDS（扁平液態毛玻璃 × 瑞士細框結構）================= */
+    .listings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(410px, 1fr));
+      gap: 18px;
+    }
+
+    .listing-card {
+      position: relative;
+      background: rgba(250, 243, 225, 0.74);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      color: var(--ink);
+      border: 1px solid var(--hairline-strong);
+      box-shadow: var(--glass-specular);
+      display: flex;
+      flex-direction: column;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .listing-card:hover {
+      background: rgba(255, 252, 244, 0.86);
+      transform: translateY(-2px);
+    }
+
+    .listing-card.is-multi {
+      border-color: var(--pop);
+    }
+
+    .listing-card.is-delisted {
+      background: rgba(245, 231, 198, 0.55);
+      opacity: 0.88;
+    }
+
+    /* 卡片頂部索引與操作列 */
+    .card-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--hairline-strong);
+      background: rgba(245, 231, 198, 0.42);
+    }
+
+    .card-location-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .card-idx {
+      font-family: var(--font-display);
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-right: 2px;
+    }
+
+    .loc-city {
+      background: var(--orange);
+      color: var(--ink);
+      padding: 2px 7px;
+      border: 1px solid var(--ink);
+    }
+
+    .loc-district {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 2px 7px;
+    }
+
+    .loc-roomtype {
+      border: 1px solid var(--hairline-strong);
+      color: var(--ink);
+      padding: 1px 7px;
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    /* 收藏液態膠囊鈕（收藏後亮起電光藍跳色） */
+    .btn-fav {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      border: 1px solid var(--ink);
+      background: rgba(255, 255, 255, 0.55);
+      color: var(--ink);
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .btn-fav:hover {
+      border-color: var(--pop);
+      color: var(--pop);
+    }
+
+    .btn-fav.saved {
+      background: var(--pop);
+      color: var(--paper);
+      border-color: var(--pop);
+    }
+
+    /* 跨平台同源合併列（唯一電光克萊因藍醒目跳色帶） */
+    .card-banner {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      letter-spacing: 0.03em;
+    }
+
+    .card-banner.multi-source {
+      background: var(--pop);
+      color: var(--paper);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .card-banner.delisted {
+      background: var(--ink);
+      color: var(--orange);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    /* 卡片核心內容 */
+    .card-body {
+      padding: 18px 16px 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 900;
+      line-height: 1.42;
+      color: var(--ink);
+      flex: 1;
+    }
+
+    /* 扁平編輯式價格模組（無假陰影，精準垂直橘色導線） */
+    .price-block {
+      flex-shrink: 0;
+      text-align: right;
+      padding-left: 12px;
+      border-left: 3px solid var(--orange);
+    }
+
+    .price-currency {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      display: block;
+      letter-spacing: 0.08em;
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .price-prev {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-decoration: line-through;
+      color: var(--orange);
+      margin-top: 3px;
+    }
+
+    /* 1px 細線三欄規格表 */
+    .specs-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--hairline-strong);
+      border-bottom: 1px solid var(--hairline-strong);
+      background: rgba(245, 231, 198, 0.35);
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .spec-cell {
+      padding: 8px 10px;
+      border-right: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .spec-cell:last-child { border-right: none; }
+    .spec-k { font-size: 9.5px; color: var(--ink-muted); font-weight: 700; letter-spacing: 0.06em; }
+    .spec-v { font-weight: 700; color: var(--ink); word-break: break-word; }
+
+    /* 地址與捷運資訊 */
+    .meta-lines {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .meta-line-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .meta-code {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      letter-spacing: 0.05em;
+    }
+
+    .mrt-line-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .mrt-line-pill::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .mrt-紅線::before { background: #E3002C; }
+    .mrt-綠線::before { background: #00B87C; }
+    .mrt-藍線::before { background: #4D79FF; }
+    .mrt-橘線::before { background: var(--orange); }
+    .mrt-棕線::before { background: #D49A42; }
+
+    /* 加分標籤：克制的平塗與細框秩序 */
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .badge-mono {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border: 1px solid var(--ink);
+    }
+
+    .badge-core { background: var(--ink); color: var(--paper); }
+    .badge-sub { background: rgba(245, 231, 198, 0.7); color: var(--ink); }
+    .badge-id { background: transparent; color: var(--ink-muted); border-color: var(--hairline); }
+
+    /* AI 摘要與區段式儀表條（致敬參考圖 5 橘色刻度） */
+    .ai-box {
+      background: rgba(255, 255, 255, 0.45);
+      border: 1px solid var(--hairline);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ai-score-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .ai-score-val {
+      color: var(--pop);
+      font-size: 12px;
+    }
+
+    .ai-summary-text {
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #36332E;
+      font-weight: 500;
+    }
+
+    /* 個人看屋備註（毛玻璃暖沙 + 電光藍細導線） */
+    .fav-note-box {
+      background: rgba(20, 70, 255, 0.05);
+      border: 1px solid var(--pop);
+      border-left: 3px solid var(--pop);
+      padding: 9px 11px;
+    }
+
+    .fav-note-label {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--pop);
+      margin-bottom: 5px;
+    }
+
+    .fav-note-input {
+      width: 100%;
+      border: 1px solid var(--hairline);
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 8px;
+      outline: none;
+      resize: vertical;
+      min-height: 48px;
+    }
+
+    .fav-note-input:focus {
+      border-color: var(--pop);
+      background: #FFFFFF;
+    }
+
+    /* 卡片底部：多平台跳轉鈕與時間戳 */
+    .card-footer {
+      padding: 12px 16px;
+      border-top: 1px solid var(--hairline-strong);
+      background: rgba(245, 231, 198, 0.36);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .source-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-source-link {
+      flex: 1 1 auto;
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .src-primary {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .src-primary:hover {
+      background: var(--orange);
+      color: var(--ink);
+    }
+
+    .src-secondary {
+      background: rgba(255, 255, 255, 0.58);
+      color: var(--ink);
+    }
+
+    .src-secondary:hover {
+      background: var(--pop);
+      color: var(--paper);
+      border-color: var(--pop);
+    }
+
+    .card-timestamp {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+    }
+
+    /* 空狀態 */
+    .empty-state {
+      grid-column: 1 / -1;
+      border: 1px solid var(--hairline-strong);
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      padding: 54px 24px;
+      text-align: center;
+    }
+
+    .empty-state h3 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    /* ================= FOOTER（霧黑瑞士網格頁尾）================= */
+    .site-footer {
+      margin-top: 44px;
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--ink);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: stretch;
+    }
+
+    .footer-disclaimer {
+      padding: 20px 24px;
+      font-size: 12px;
+      color: rgba(250, 243, 225, 0.78);
+      line-height: 1.65;
+      border-right: 1px solid rgba(250, 243, 225, 0.16);
+    }
+
+    .footer-disclaimer strong {
+      color: var(--orange);
+    }
+
+    .footer-right {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .footer-copyright {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--paper);
+      padding: 5px 12px;
+      border: 1px solid var(--orange);
+    }
+
+    .footer-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: rgba(245, 231, 198, 0.6);
+      letter-spacing: 0.08em;
+    }
+
+    /* 液態毛玻璃 Toast */
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 10000;
+      background: rgba(28, 28, 28, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      color: var(--paper);
+      border: 1px solid var(--orange);
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1040px) {
+      .hero-bento { grid-template-columns: 1fr; }
+      .hero-main { border-right: none; border-bottom: 1px solid var(--hairline-strong); }
+      .filter-matrix { grid-template-columns: 1fr 1fr; }
+      .filter-cell:nth-child(4) { border-right: 1px solid var(--hairline); }
+    }
+
+    @media (max-width: 720px) {
+      .hero-main { padding: 24px 18px 20px; }
+      .hero-globe-svg { width: 54px; height: 54px; }
+      .filter-matrix { grid-template-columns: 1fr; }
+      .filter-cell { border-right: none !important; }
+      .listings-grid { grid-template-columns: 1fr; }
+      .site-footer { grid-template-columns: 1fr; }
+      .footer-disclaimer { border-right: none; border-bottom: 1px solid rgba(250, 243, 225, 0.16); }
+      .footer-right { align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 液態背景光暈層（供毛玻璃折射質感） -->
+  <div class="liquid-canvas" aria-hidden="true">
+    <div class="liquid-orb orb-orange"></div>
+    <div class="liquid-orb orb-pop"></div>
+    <div class="liquid-orb orb-sand"></div>
+  </div>
+
+  <!-- 頂部液態毛玻璃導覽列 -->
+  <header class="top-glass-nav">
+    <div class="top-nav-inner">
+      <div class="brand-mark">
+        <span class="brand-asterisk">✳</span>
+        <span>RENT_RADAR // TAIPEI</span>
+        <div class="nav-meta-pills">
+          <span class="meta-tag" id="metaModeBadge">PREVIEW_MOCK_5</span>
+          <span class="meta-tag" id="metaUpdatedBadge">2026-12-01</span>
+        </div>
+      </div>
+
+      <nav class="nav-actions" aria-label="檢視切換與最愛備份">
+        <button type="button" class="btn-liquid active" id="btnViewAll">
+          全部物件 (<span id="navAllCount">0</span>)
+        </button>
+        <button type="button" class="btn-liquid" id="btnViewFav">
+          ★ 僅看最愛 (<span id="navFavCount">0</span>)
+        </button>
+        <button type="button" class="btn-liquid sm" id="btnExportFav">
+          ↓ 匯出 favorites.json
+        </button>
+        <button type="button" class="btn-liquid sm" id="btnImportFav">
+          ↑ 匯入備份
+        </button>
+        <input type="file" id="importFavInput" accept="application/json,.json" style="display:none" />
+      </nav>
+    </div>
+  </header>
+
+  <!-- Acid Editorial 扁平資訊跑馬燈 -->
+  <div class="editorial-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>✳ 591 房屋交易網</span>
+      <span>✳ 樂屋網 RAKUYA</span>
+      <span>✳ 租租通 DD-ROOM</span>
+      <span>✳ 好房網 HOUSEFUN</span>
+      <span>✳ 台北市 12 區 + 新北市 29 區</span>
+      <span>✳ 180D ACTIVE WINDOW</span>
+      <span>✳ AI CROSS-PLATFORM DEDUP</span>
+      <span>✳ 591 房屋交易網</span>
+      <span>✳ 樂屋網 RAKUYA</span>
+      <span>✳ 租租通 DD-ROOM</span>
+      <span>✳ 好房網 HOUSEFUN</span>
+      <span>✳ 台北市 12 區 + 新北市 29 區</span>
+      <span>✳ 180D ACTIVE WINDOW</span>
+      <span>✳ AI CROSS-PLATFORM DEDUP</span>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Hero 編輯細框 Bento 區塊 -->
+    <section class="grid-frame hero-bento">
+      <div class="hero-main">
+        <span class="crosshair ch-tl">+</span>
+        <span class="crosshair ch-tr">+</span>
+        <div class="hero-index-row">
+          <span>^01 // GRID-BASED RENTAL MONITOR</span>
+          <span class="hero-index-badge">BUDGET ≤ NT$15,000</span>
+        </div>
+
+        <div class="hero-display-wrap">
+          <h1 class="hero-title">
+            <span class="hero-title-line">RENT_RADAR <span class="orange-slash">//</span></span>
+            <span class="hero-title-line"><span class="pop-word">雙北</span>獵房終端</span>
+          </h1>
+          <!-- 幾何線框地球儀 SVG（致敬 Acid Editorial / Time Warp 海報元素） -->
+          <svg class="hero-globe-svg" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+            <circle cx="40" cy="40" r="34" />
+            <ellipse cx="40" cy="40" rx="18" ry="34" />
+            <ellipse cx="40" cy="40" rx="34" ry="13" />
+            <line x1="6" y1="40" x2="74" y2="40" />
+            <line x1="40" y1="6" x2="40" y2="74" />
+            <circle cx="58" cy="22" r="4" fill="#1446FF" stroke="none" />
+          </svg>
+        </div>
+
+        <div class="hero-lead-row">
+          <p class="hero-subtitle">
+            <strong>四平台自動採集 × AI 特徵標註</strong>：整合 591、樂屋網、租租通、好房網，保留全部房型與樓層並自動提取加分標籤、特徵註記，跨站同源物件即時合併比價。
+          </p>
+        </div>
+      </div>
+
+      <aside class="hero-telemetry" aria-label="即時數據摘要">
+        <div class="telemetry-header">
+          <span>// SYSTEM TELEMETRY</span>
+          <span>TAIPEI · NEW TAIPEI</span>
+        </div>
+        <div class="telemetry-grid">
+          <div class="telemetry-cell accent-orange">
+            <span class="telemetry-idx">01</span>
+            <div class="telemetry-num" id="statTotal">0</div>
+            <div class="telemetry-label">有效物件</div>
+          </div>
+          <div class="telemetry-cell accent-pop">
+            <span class="telemetry-idx">02</span>
+            <div class="telemetry-num" id="statMulti">0</div>
+            <div class="telemetry-label">跨平台同源</div>
+          </div>
+          <div class="telemetry-cell">
+            <span class="telemetry-idx">03</span>
+            <div class="telemetry-num" id="statFav">0</div>
+            <div class="telemetry-label">★ 我的最愛</div>
+          </div>
+        </div>
+        <div class="telemetry-gauge-strip">
+          <span>180D COVERAGE</span>
+          <div class="seg-bar" aria-hidden="true">
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-orange"></span>
+            <span class="seg-unit fill-pop"></span>
+            <span class="seg-unit fill-pop"></span>
+            <span class="seg-unit"></span>
+          </div>
+          <span>4 PLATFORMS</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 多維度即時篩選矩陣（1px 細線毛玻璃） -->
+    <section class="grid-frame filter-console" aria-label="多維度即時篩選器">
+      <div class="filter-header-bar">
+        <div class="filter-header-title">
+          <span class="idx-pill">02 // MATRIX</span>
+          <span>多維度即時篩選終端</span>
+        </div>
+        <div class="filter-header-controls">
+          <button type="button" class="btn-liquid sm" id="btnToggleDistricts">
+            收合 41 行政區 ▲
+          </button>
+          <button type="button" class="btn-liquid orange-fill sm" id="btnResetFilters">
+            重設全部條件 ↺
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-matrix">
+        <!-- 01 關鍵字與排序 -->
+        <div class="filter-cell full-span">
+          <div class="cell-head">
+            <span>^01 // 關鍵字檢索 &amp; 排序</span>
+            <span class="sub">支援路名、捷運站、房型、個人備註搜尋</span>
+          </div>
+          <div class="search-sort-row">
+            <input
+              type="text"
+              id="searchInput"
+              class="input-flat"
+              placeholder="輸入關鍵字（例如：古亭、新埔、雙連、約看、房東電話）..."
+            />
+            <select id="sortSelect" class="select-flat" aria-label="排序方式">
+              <option value="updated_desc">排序：最新更新優先</option>
+              <option value="score_desc">排序：AI 評分高 → 低</option>
+              <option value="rent_asc">排序：月租價格低 → 高</option>
+              <option value="rent_desc">排序：月租價格高 → 低</option>
+              <option value="ping_desc">排序：坪數大 → 小</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 02 價格滑桿 -->
+        <div class="filter-cell">
+          <div class="cell-head">
+            <span>^02 // 月租價格區間</span>
+            <span class="sub">NT$1,000 ~ 20,000</span>
+          </div>
+          <div class="price-slider-wrap">
+            <div class="price-readout">
+              <span>最高月租上限</span>
+              <span class="price-big-val" id="priceMaxDisplay">NT$15,000</span>
+            </div>
+            <input type="range" id="priceMaxSlider" class="flat-range" min="1000" max="20000" step="500" value="15000" />
+            <div class="price-readout" style="font-size:11px;margin-top:4px;">
+              <span>最低：<strong id="priceMinDisplay" style="color:var(--ink);">NT$1,000</strong></span>
+              <input type="range" id="priceMinSlider" class="flat-range" min="1000" max="15000" step="500" value="1000" style="width:54%;" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 03 來源與房型 -->
+        <div class="filter-cell">
+          <div class="cell-head">
+            <span>^03 // 來源網站 &amp; 房型</span>
+            <span class="sub">複選過濾</span>
+          </div>
+          <div class="chip-grid" id="platformChips" style="margin-bottom:9px;">
+            <button type="button" class="chip-toggle selected" data-platform="591">591</button>
+            <button type="button" class="chip-toggle selected" data-platform="rakuya">樂屋網</button>
+            <button type="button" class="chip-toggle selected" data-platform="ddroom">租租通</button>
+            <button type="button" class="chip-toggle selected" data-platform="housefun">好房網</button>
+          </div>
+          <div class="chip-grid" id="roomTypeChips">
+            <button type="button" class="chip-toggle room-chip selected" data-room="獨立套房">獨立套房</button>
+            <button type="button" class="chip-toggle room-chip selected" data-room="分租套房">分租套房</button>
+            <button type="button" class="chip-toggle room-chip selected" data-room="整層住家">整層住家</button>
+            <button type="button" class="chip-toggle room-chip selected" data-room="雅房">雅房</button>
+            <button type="button" class="chip-toggle room-chip selected" data-room="其他">其他</button>
+          </div>
+        </div>
+
+        <!-- 04 AI 加分標籤 -->
+        <div class="filter-cell">
+          <div class="cell-head">
+            <span>^04 // AI 加分標籤</span>
+            <span class="sub">需同時符合</span>
+          </div>
+          <div class="chip-grid" id="bonusChips">
+            <button type="button" class="chip-toggle bonus" data-bonus="可租補">可租補</button>
+            <button type="button" class="chip-toggle bonus" data-bonus="台水台電">台水台電</button>
+            <button type="button" class="chip-toggle bonus" data-bonus="近捷運">近捷運 ≤10分</button>
+            <button type="button" class="chip-toggle bonus" data-bonus="附陽台">附陽台</button>
+            <button type="button" class="chip-toggle bonus" data-bonus="獨立洗衣機">獨立洗衣機</button>
+            <button type="button" class="chip-toggle bonus" data-bonus="可開伙">可開伙</button>
+          </div>
+        </div>
+
+        <!-- 05 雙北 41 行政區複選 -->
+        <div class="filter-cell full-span last-row" id="districtPanel">
+          <div class="cell-head">
+            <span>^05 // 雙北行政區複選（台北 12 區 + 新北 29 區）</span>
+            <span class="sub" id="selectedDistrictSummary">目前：雙北全區</span>
+          </div>
+          <div class="district-toolbar">
+            <button type="button" class="btn-liquid sm" id="btnSelectTaipei">全選台北市 (12)</button>
+            <button type="button" class="btn-liquid sm" id="btnSelectNewTaipei">全選新北市 (29)</button>
+            <button type="button" class="btn-liquid sm" id="btnClearDistricts">清除區選（顯示全部）</button>
+          </div>
+          <div class="district-group-head"><span class="district-group-dot"></span>台北市 // TAIPEI CITY (12)</div>
+          <div class="district-grid" id="taipeiDistrictGrid"></div>
+          <div class="district-group-head" style="margin-top:12px;"><span class="district-group-dot pop"></span>新北市 // NEW TAIPEI CITY (29)</div>
+          <div class="district-grid" id="newTaipeiDistrictGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 結果狀態列 -->
+    <div class="results-toolbar">
+      <div class="results-count">
+        SHOWING <strong id="shownCount">0</strong> / <span id="totalPoolCount">0</span> LISTINGS
+        <span id="activeFilterSummary" style="margin-left:10px;color:var(--pop);font-size:12px;"></span>
+      </div>
+    </div>
+
+    <!-- 物件卡片網格 -->
+    <main class="listings-grid" id="listingsGrid" aria-live="polite"></main>
+
+    <!-- 霧黑建築網格頁尾 -->
+    <footer class="site-footer">
+      <div class="footer-disclaimer">
+        <strong>// DISCLAIMER 免責聲明</strong><br />
+        本系統彙整之雙北租屋資訊係由公開租屋平台採集並輔以 AI 結構化過濾，<strong>僅供個人租屋追蹤使用</strong>；實際租金、管理費與屋況請以各原始平台及現場看屋為準。
+      </div>
+      <div class="footer-right">
+        <div class="footer-copyright">© 2026 Shane.h</div>
+        <span class="footer-tag">RENT_RADAR // TAIPEI &amp; NEW TAIPEI</span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const FAVORITES_STORAGE_KEY = 'rent_radar_favorites_v1';
+
+      // 內建 5 筆雙北預覽假資料（file:// 直接開啟即可測試；HTTP/GitHub Pages 模式自動優先 fetch data/listings.json）
+      const PREVIEW_MOCK_PAYLOAD = {
+        meta: {
+          generatedAt: '2026-12-01T15:30:00.000Z',
+          mode: 'PREVIEW_MOCK_5',
+          windowDays: 180,
+          maxRent: 15000,
+          totalCount: 5,
+        },
+        listings: [
+          {
+            id: 'rr_banqiao_xinpu_01',
+            title: '【可租補/台水台電】新埔捷運站步行5分鐘 採光獨立陽台大套房',
+            city: '新北市',
+            district: '板橋區',
+            address: '新北市板橋區文化路一段188巷12號',
+            rent: 13500,
+            previousRent: null,
+            priceChanged: false,
+            managementFee: 0,
+            managementFeeNote: '含管理費/無',
+            roomType: '獨立套房',
+            ping: 9.2,
+            floorText: '4F/7F',
+            mrtStation: '新埔',
+            mrtLines: ['藍線'],
+            mrtWalkMinutes: 5,
+            bonusTags: ['可租補', '台水台電', '近捷運', '附陽台', '獨立洗衣機'],
+            identityNote: '男女皆可',
+            aiScore: 95,
+            aiSummary: '電梯大樓非頂加，板南線新埔站5分鐘，同時符合可租補、台水台電、陽台與獨洗；591 較樂屋網便宜 $300。',
+            updatedAt: '2026-12-01T09:10:00.000Z',
+            updatedText: '今天',
+            status: 'active',
+            sources: [
+              { platform: '591', platformLabel: '591', externalId: '18901234', url: 'https://rent.591.com.tw/home/18901234', rent: 13500, updatedAt: '2026-12-01T09:10:00.000Z' },
+              { platform: 'rakuya', platformLabel: '樂屋網', externalId: 'rk901234', url: 'https://www.rakuya.com.tw/rent/rent_item?ehid=rk901234', rent: 13800, updatedAt: '2026-11-30T14:20:00.000Z' },
+            ],
+          },
+          {
+            id: 'rr_zhongzheng_guting_02',
+            title: '古亭雙捷運步行6分 台水台電計費 流理台可開伙雙面採光套房',
+            city: '台北市',
+            district: '中正區',
+            address: '台北市中正區羅斯福路二段81巷6號',
+            rent: 14800,
+            previousRent: null,
+            priceChanged: false,
+            managementFee: 0,
+            managementFeeNote: '含管理費/無',
+            roomType: '獨立套房',
+            ping: 8.5,
+            floorText: '3F/5F',
+            mrtStation: '古亭',
+            mrtLines: ['綠線', '橘線'],
+            mrtWalkMinutes: 6,
+            bonusTags: ['可租補', '台水台電', '近捷運', '獨立洗衣機', '可開伙'],
+            identityNote: '不限男女',
+            aiScore: 93,
+            aiSummary: '三平台同源比對完成！古亭綠橘雙線交會、水泥隔間雙面開窗，附流理台電磁爐可開伙且可租補。',
+            updatedAt: '2026-12-01T06:00:00.000Z',
+            updatedText: '6小時前',
+            status: 'active',
+            sources: [
+              { platform: '591', platformLabel: '591', externalId: '18904567', url: 'https://rent.591.com.tw/home/18904567', rent: 14800, updatedAt: '2026-12-01T06:00:00.000Z' },
+              { platform: 'ddroom', platformLabel: '租租通', externalId: 'dd778899', url: 'https://www.dd-room.com/object/dd778899', rent: 14800, updatedAt: '2026-11-30T18:00:00.000Z' },
+              { platform: 'housefun', platformLabel: '好房網', externalId: '4455661', url: 'https://rent.housefun.com.tw/rent/house/4455661/', rent: 15000, updatedAt: '2026-11-29T11:30:00.000Z' },
+            ],
+          },
+          {
+            id: 'rr_zhongshan_shuanglian_03',
+            title: '【社會住宅免仲介費】雙連捷運站7分 附陽台獨洗可租補（剛降價）',
+            city: '台北市',
+            district: '中山區',
+            address: '台北市中山區錦西街42號',
+            rent: 14200,
+            previousRent: 15000,
+            priceChanged: true,
+            managementFee: 600,
+            managementFeeNote: '另計 600 元/月（合計 $14,800）',
+            roomType: '獨立套房',
+            ping: 8.0,
+            floorText: '5F/9F',
+            mrtStation: '雙連',
+            mrtLines: ['紅線'],
+            mrtWalkMinutes: 7,
+            bonusTags: ['可租補', '台水台電', '近捷運', '附陽台', '獨立洗衣機'],
+            identityNote: '男女皆可',
+            aiScore: 91,
+            aiSummary: '紅線雙連站生活圈，原價 $15,000 降至 $14,200，加計管理費 600 元仍在預算內，免仲介費。',
+            updatedAt: '2026-11-29T16:40:00.000Z',
+            updatedText: '2天前',
+            status: 'active',
+            sources: [
+              { platform: 'ddroom', platformLabel: '租租通', externalId: 'dd552211', url: 'https://www.dd-room.com/object/dd552211', rent: 14200, updatedAt: '2026-11-29T16:40:00.000Z' },
+            ],
+          },
+          {
+            id: 'rr_neihu_gangqian_04',
+            title: '內科上班族首選 港墘站步行8分 電梯套房附陽台流理台',
+            city: '台北市',
+            district: '內湖區',
+            address: '台北市內湖區內湖路一段591巷10號',
+            rent: 14500,
+            previousRent: null,
+            priceChanged: false,
+            managementFee: null,
+            managementFeeNote: '管理費另計（金額未標）',
+            roomType: '獨立套房',
+            ping: 9.5,
+            floorText: '6F/12F',
+            mrtStation: '港墘',
+            mrtLines: ['棕線'],
+            mrtWalkMinutes: 8,
+            bonusTags: ['近捷運', '附陽台', '獨立洗衣機', '可開伙'],
+            identityNote: '偏好正職上班族',
+            aiScore: 84,
+            aiSummary: '文湖線港墘站 8 分鐘、24H 保全代收包裹，附陽台獨洗可開伙；提醒現場確認另計管理費金額。',
+            updatedAt: '2026-11-26T10:15:00.000Z',
+            updatedText: '5天前',
+            status: 'active',
+            sources: [
+              { platform: 'housefun', platformLabel: '好房網', externalId: '4488990', url: 'https://rent.housefun.com.tw/rent/house/4488990/', rent: 14500, updatedAt: '2026-11-26T10:15:00.000Z' },
+            ],
+          },
+          {
+            id: 'rr_sanchong_cailiao_05',
+            title: '菜寮站步行5分鐘 稀有1房1廳1衛整層住家 雙陽台可開伙可租補',
+            city: '新北市',
+            district: '三重區',
+            address: '新北市三重區重新路三段115巷8號',
+            rent: 14900,
+            previousRent: null,
+            priceChanged: false,
+            managementFee: 0,
+            managementFeeNote: '含管理費/無',
+            roomType: '整層住家',
+            ping: 14.5,
+            floorText: '3F/4F',
+            mrtStation: '菜寮',
+            mrtLines: ['橘線'],
+            mrtWalkMinutes: 5,
+            bonusTags: ['可租補', '台水台電', '近捷運', '附陽台', '獨立洗衣機', '可開伙'],
+            identityNote: '男女皆可',
+            aiScore: 98,
+            aiSummary: '六大加分條件全滿貫！14.5 坪獨立門牌整層住家、前後雙陽台與完整廚房，距橘線菜寮站僅 5 分鐘。',
+            updatedAt: '2026-11-28T13:00:00.000Z',
+            updatedText: '3天前',
+            status: 'active',
+            sources: [
+              { platform: '591', platformLabel: '591', externalId: '18776655', url: 'https://rent.591.com.tw/home/18776655', rent: 14900, updatedAt: '2026-11-28T13:00:00.000Z' },
+            ],
+          },
+        ],
+      };
+
+      const TAIPEI_DISTRICTS = [
+        '中正區', '大同區', '中山區', '松山區', '大安區', '萬華區',
+        '信義區', '士林區', '北投區', '內湖區', '南港區', '文山區',
+      ];
+
+      const NEW_TAIPEI_DISTRICTS = [
+        '板橋區', '三重區', '中和區', '永和區', '新莊區', '新店區',
+        '土城區', '蘆洲區', '樹林區', '汐止區', '鶯歌區', '三峽區',
+        '淡水區', '瑞芳區', '五股區', '泰山區', '林口區', '深坑區',
+        '石碇區', '坪林區', '三芝區', '石門區', '八里區', '平溪區',
+        '雙溪區', '貢寮區', '金山區', '萬里區', '烏來區',
+      ];
+
+      const PLATFORM_LABELS = {
+        '591': '591',
+        rakuya: '樂屋網',
+        ddroom: '租租通',
+        housefun: '好房網',
+      };
+
+      const state = {
+        meta: {},
+        rawListings: [],
+        favorites: loadFavorites(),
+        viewMode: 'all',
+        filters: {
+          keyword: '',
+          sort: 'updated_desc',
+          minRent: 1000,
+          maxRent: 15000,
+          platforms: new Set(['591', 'rakuya', 'ddroom', 'housefun']),
+          roomTypes: new Set(['獨立套房', '分租套房', '整層住家', '雅房', '其他']),
+          bonusTags: new Set(),
+          districts: new Set(),
+        },
+        districtsExpanded: true,
+      };
+
+      const $ = (id) => document.getElementById(id);
+      const gridEl = $('listingsGrid');
+      const toastEl = $('toast');
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toastEl.classList.remove('show'), 2500);
+      }
+
+      function escapeHtml(str = '') {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function formatCurrency(num) {
+        return Number(num || 0).toLocaleString('zh-TW');
+      }
+
+      function formatDateShort(iso) {
+        if (!iso) return '--';
+        const d = new Date(iso);
+        if (Number.isNaN(d.getTime())) return String(iso).slice(0, 10);
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      }
+
+      function loadFavorites() {
+        try {
+          const raw = localStorage.getItem(FAVORITES_STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : {};
+          return parsed && typeof parsed === 'object' ? parsed : {};
+        } catch {
+          return {};
+        }
+      }
+
+      function saveFavorites() {
+        try {
+          localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(state.favorites));
+        } catch (err) {
+          showToast('⚠ localStorage 寫入失敗：' + err.message);
+        }
+      }
+
+      // 合併清單：若已收藏物件已下架或超過 180 天，仍予以保留並加上 [已下架/成交] 狀態
+      function getCombinedListingPool() {
+        const map = new Map();
+        for (const item of state.rawListings) {
+          map.set(item.id, item);
+          if (state.favorites[item.id]) {
+            state.favorites[item.id].snapshot = item;
+          }
+        }
+        for (const [id, fav] of Object.entries(state.favorites)) {
+          if (!map.has(id) && fav?.snapshot) {
+            map.set(id, { ...fav.snapshot, status: 'delisted', statusLabel: '已下架/成交' });
+          }
+        }
+        return [...map.values()];
+      }
+
+      function getFilteredListings() {
+        const pool = getCombinedListingPool();
+        const f = state.filters;
+        const kw = f.keyword.trim().toLowerCase();
+
+        const filtered = pool.filter((item) => {
+          const isFav = Boolean(state.favorites[item.id]);
+          if (state.viewMode === 'favorites' && !isFav) return false;
+          if (state.viewMode === 'all' && item.status === 'delisted' && !isFav) return false;
+
+          const rent = Number(item.rent || 0);
+          if (rent < f.minRent || rent > f.maxRent) return false;
+
+          const sources = item.sources || [];
+          if (f.platforms.size > 0 && sources.length > 0) {
+            if (!sources.some((s) => f.platforms.has(s.platform))) return false;
+          }
+          if (f.roomTypes.size > 0 && item.roomType) {
+            const normalizedRoom = ['獨立套房', '分租套房', '整層住家', '雅房'].includes(item.roomType) ? item.roomType : '其他';
+            if (!f.roomTypes.has(normalizedRoom)) return false;
+          }
+          if (f.districts.size > 0 && !f.districts.has(item.district)) return false;
+
+          if (f.bonusTags.size > 0) {
+            const set = new Set(item.bonusTags || []);
+            for (const tag of f.bonusTags) {
+              if (!set.has(tag)) return false;
+            }
+          }
+
+          if (kw) {
+            const note = state.favorites[item.id]?.note || '';
+            const hay = [
+              item.title, item.city, item.district, item.address,
+              item.mrtStation, (item.mrtLines || []).join(' '), item.aiSummary,
+              (item.bonusTags || []).join(' '), note,
+            ].filter(Boolean).join(' ').toLowerCase();
+            if (!hay.includes(kw)) return false;
+          }
+          return true;
+        });
+
+        filtered.sort((a, b) => {
+          if (a.status === 'delisted' && b.status !== 'delisted') return 1;
+          if (b.status === 'delisted' && a.status !== 'delisted') return -1;
+          switch (f.sort) {
+            case 'rent_asc': return (a.rent || 0) - (b.rent || 0);
+            case 'rent_desc': return (b.rent || 0) - (a.rent || 0);
+            case 'score_desc': return (b.aiScore || 0) - (a.aiScore || 0);
+            case 'ping_desc': return (b.ping || 0) - (a.ping || 0);
+            default: return new Date(b.updatedAt || 0).getTime() - new Date(a.updatedAt || 0).getTime();
+          }
+        });
+
+        return { pool, filtered };
+      }
+
+      function renderDistrictGrids() {
+        const pool = getCombinedListingPool();
+        const counts = {};
+        for (const item of pool) {
+          if (item.district) counts[item.district] = (counts[item.district] || 0) + 1;
+        }
+
+        const build = (list, el) => {
+          el.innerHTML = list.map((d) => {
+            const cnt = counts[d] || 0;
+            const sel = state.filters.districts.has(d) ? 'selected' : '';
+            const has = cnt > 0 ? 'has-items' : '';
+            return `<button type="button" class="district-chip ${has} ${sel}" data-district="${d}">
+              <span>${d.replace(/區$/, '')}</span><span class="d-cnt">${cnt}</span>
+            </button>`;
+          }).join('');
+        };
+
+        build(TAIPEI_DISTRICTS, $('taipeiDistrictGrid'));
+        build(NEW_TAIPEI_DISTRICTS, $('newTaipeiDistrictGrid'));
+
+        const n = state.filters.districts.size;
+        $('selectedDistrictSummary').textContent =
+          n === 0 ? '目前：雙北全區' : `已選 ${n} 區：${[...state.filters.districts].slice(0, 4).join('、')}${n > 4 ? '…' : ''}`;
+      }
+
+      // 產生 10 格區段式 AI SCORE 刻度條
+      function renderScoreGauge(score = 0) {
+        const filled = Math.max(0, Math.min(10, Math.round(score / 10)));
+        const fillClass = score >= 95 ? 'fill-pop' : 'fill-orange';
+        let html = '<span class="seg-bar" aria-hidden="true">';
+        for (let i = 0; i < 10; i++) {
+          html += `<span class="seg-unit ${i < filled ? fillClass : ''}"></span>`;
+        }
+        html += '</span>';
+        return html;
+      }
+
+      function renderCard(item, index) {
+        const favEntry = state.favorites[item.id];
+        const isFav = Boolean(favEntry);
+        const sources = item.sources || [];
+        const isMulti = sources.length > 1;
+        const isDelisted = item.status === 'delisted';
+        const idxStr = String(index + 1).padStart(2, '0');
+
+        const mrtLinesHtml = (item.mrtLines || [])
+          .map((line) => `<span class="mrt-line-pill mrt-${escapeHtml(line)}">${escapeHtml(line)}</span>`)
+          .join('');
+
+        const mrtDesc = item.mrtStation
+          ? `${mrtLinesHtml}<span>捷運${escapeHtml(item.mrtStation)}站${item.mrtWalkMinutes ? ` · 步行約 ${item.mrtWalkMinutes} 分鐘` : ''}</span>`
+          : '<span>未標註捷運距離</span>';
+
+        const bonusHtml = (item.bonusTags || [])
+          .map((tag) => {
+            const isCore = tag === '可租補' || tag === '台水台電';
+            return `<span class="badge-mono ${isCore ? 'badge-core' : 'badge-sub'}">${escapeHtml(tag)}</span>`;
+          })
+          .join('');
+
+        const featureNotesHtml = (item.featureNotes || [])
+          .map((note) => `<span class="badge-mono badge-id">註記：${escapeHtml(note)}</span>`)
+          .join('');
+
+        const sourceBtnsHtml = sources.map((src, idx) => {
+          const label = PLATFORM_LABELS[src.platform] || src.platformLabel || src.platform;
+          const btnCls = idx === 0 ? 'src-primary' : 'src-secondary';
+          const priceLabel = isMulti && src.rent ? ` $${formatCurrency(src.rent)}` : '';
+          return `<a class="btn-source-link ${btnCls}" href="${escapeHtml(src.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}${priceLabel} ↗</a>`;
+        }).join('');
+
+        const prevRentHtml = item.priceChanged && item.previousRent
+          ? `<span class="price-prev">原價 $${formatCurrency(item.previousRent)}</span>`
+          : '';
+
+        const favNoteHtml = isFav
+          ? `<div class="fav-note-box">
+              <div class="fav-note-label">
+                <span>★ PERSONAL NOTE // 個人看屋備註</span>
+                <span data-note-status="${escapeHtml(item.id)}">AUTO-SAVED</span>
+              </div>
+              <textarea class="fav-note-input" data-note-id="${escapeHtml(item.id)}" placeholder="例如：週六下午約看、房東電話 09xx-xxx-xxx...">${escapeHtml(favEntry.note || '')}</textarea>
+            </div>`
+          : '';
+
+        return `
+          <article class="listing-card ${isMulti ? 'is-multi' : ''} ${isDelisted ? 'is-delisted' : ''}" data-id="${escapeHtml(item.id)}">
+            <div class="card-top-bar">
+              <div class="card-location-badge">
+                <span class="card-idx">${idxStr}</span>
+                <span class="loc-city">${escapeHtml(item.city)}</span>
+                <span class="loc-district">${escapeHtml(item.district)}</span>
+                <span class="loc-roomtype">${escapeHtml(item.roomType)}</span>
+              </div>
+              <button type="button" class="btn-fav ${isFav ? 'saved' : ''}" data-fav-id="${escapeHtml(item.id)}" aria-pressed="${isFav}">
+                ${isFav ? '★ 已收藏' : '☆ 收藏'}
+              </button>
+            </div>
+
+            ${isDelisted ? `<div class="card-banner delisted"><span>[已下架/成交] 此收藏物件已下架或超過 180 天</span><span>ARCHIVED</span></div>` : ''}
+            ${isMulti ? `<div class="card-banner multi-source"><span>⚡ 跨平台同源合併 ×${sources.length}</span><span>${sources.map((s) => PLATFORM_LABELS[s.platform] || s.platform).join(' + ')}</span></div>` : ''}
+
+            <div class="card-body">
+              <div class="card-title-row">
+                <h2 class="card-title">${escapeHtml(item.title)}</h2>
+                <div class="price-block">
+                  <span class="price-currency">NT$ / MO</span>
+                  <span class="price-amount">${formatCurrency(item.rent)}</span>
+                  ${prevRentHtml}
+                </div>
+              </div>
+
+              <div class="specs-strip">
+                <div class="spec-cell"><span class="spec-k">AREA 坪數</span><span class="spec-v">${item.ping ? `${item.ping} 坪` : '未標註'}</span></div>
+                <div class="spec-cell"><span class="spec-k">FLOOR 樓層</span><span class="spec-v">${escapeHtml(item.floorText || '未標註')}</span></div>
+                <div class="spec-cell"><span class="spec-k">MGMT 管理費</span><span class="spec-v">${escapeHtml(item.managementFeeNote || '未標註')}</span></div>
+              </div>
+
+              <div class="meta-lines">
+                <div class="meta-line-item"><span class="meta-code">ADDR //</span><span>${escapeHtml(item.address)}</span></div>
+                <div class="meta-line-item"><span class="meta-code">MRT  //</span>${mrtDesc}</div>
+              </div>
+
+              <div class="tags-row">
+                ${bonusHtml}
+                ${featureNotesHtml}
+                <span class="badge-mono badge-id">身分：${escapeHtml(item.identityNote || '未特別限制')}</span>
+              </div>
+
+              <div class="ai-box">
+                <div class="ai-score-row">
+                  <span>AI_EVALUATION</span>
+                  <div style="display:flex;align-items:center;gap:8px;">
+                    ${renderScoreGauge(item.aiScore || 0)}
+                    <span class="ai-score-val">${item.aiScore ?? '--'}/100</span>
+                  </div>
+                </div>
+                <div class="ai-summary-text">${escapeHtml(item.aiSummary)}</div>
+              </div>
+
+              ${favNoteHtml}
+            </div>
+
+            <div class="card-footer">
+              <div class="source-buttons">${sourceBtnsHtml}</div>
+              <div class="card-timestamp">
+                <span>UPDATED: ${escapeHtml(item.updatedText)} (${formatDateShort(item.updatedAt)})</span>
+                <span>${escapeHtml(item.id)}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }
+
+      function render() {
+        const { pool, filtered } = getFilteredListings();
+        const favCount = Object.keys(state.favorites).length;
+
+        $('statTotal').textContent = String(pool.filter((l) => l.status !== 'delisted').length).padStart(2, '0');
+        $('statMulti').textContent = String(pool.filter((l) => (l.sources || []).length > 1).length).padStart(2, '0');
+        $('statFav').textContent = String(favCount).padStart(2, '0');
+        $('navAllCount').textContent = pool.length;
+        $('navFavCount').textContent = favCount;
+        $('shownCount').textContent = filtered.length;
+        $('totalPoolCount').textContent = state.viewMode === 'favorites' ? favCount : pool.length;
+
+        $('btnViewAll').classList.toggle('active', state.viewMode === 'all');
+        $('btnViewFav').classList.toggle('active', state.viewMode === 'favorites');
+
+        const notes = [];
+        if (state.viewMode === 'favorites') notes.push('★ 僅看最愛');
+        if (state.filters.districts.size > 0) notes.push(`行政區×${state.filters.districts.size}`);
+        if (state.filters.bonusTags.size > 0) notes.push(`加分：${[...state.filters.bonusTags].join('+')}`);
+        $('activeFilterSummary').textContent = notes.length ? `// ${notes.join(' · ')}` : '';
+
+        renderDistrictGrids();
+
+        if (filtered.length === 0) {
+          gridEl.innerHTML = `
+            <div class="empty-state">
+              <h3>0 MATCHES // 查無符合條件物件</h3>
+              <p style="color:var(--ink-muted);margin:0 0 18px;">
+                ${state.viewMode === 'favorites' ? '尚未收藏符合條件的物件，請先切換回全部物件並點擊右上角「☆ 收藏」。' : '請嘗試放寬行政區、預算滑桿或加分標籤條件。'}
+              </p>
+              <button type="button" class="btn-liquid orange-fill" id="btnEmptyReset">重設所有篩選 ↺</button>
+            </div>`;
+          const btn = $('btnEmptyReset');
+          if (btn) btn.addEventListener('click', resetFilters);
+          return;
+        }
+
+        gridEl.innerHTML = filtered.map((item, idx) => renderCard(item, idx)).join('');
+      }
+
+      function resetFilters() {
+        state.viewMode = 'all';
+        state.filters.keyword = '';
+        state.filters.sort = 'updated_desc';
+        state.filters.minRent = 1000;
+        state.filters.maxRent = 15000;
+        state.filters.platforms = new Set(['591', 'rakuya', 'ddroom', 'housefun']);
+        state.filters.roomTypes = new Set(['獨立套房', '分租套房', '整層住家', '雅房', '其他']);
+        state.filters.bonusTags = new Set();
+        state.filters.districts = new Set();
+
+        $('searchInput').value = '';
+        $('sortSelect').value = 'updated_desc';
+        $('priceMinSlider').value = '1000';
+        $('priceMaxSlider').value = '15000';
+        $('priceMinDisplay').textContent = 'NT$1,000';
+        $('priceMaxDisplay').textContent = 'NT$15,000';
+
+        document.querySelectorAll('#platformChips .chip-toggle, #roomTypeChips .chip-toggle').forEach((el) => el.classList.add('selected'));
+        document.querySelectorAll('#bonusChips .chip-toggle').forEach((el) => el.classList.remove('selected'));
+        render();
+        showToast('↺ 已重設全部篩選條件');
+      }
+
+      function bindEvents() {
+        $('btnViewAll').addEventListener('click', () => { state.viewMode = 'all'; render(); });
+        $('btnViewFav').addEventListener('click', () => { state.viewMode = 'favorites'; render(); });
+
+        $('btnExportFav').addEventListener('click', () => {
+          const payload = {
+            exportedAt: new Date().toISOString(),
+            app: 'RENT_RADAR',
+            count: Object.keys(state.favorites).length,
+            favorites: state.favorites,
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `favorites-${new Date().toISOString().slice(0, 10)}.json`;
+          a.click();
+          URL.revokeObjectURL(url);
+          showToast(`↓ 已匯出 ${payload.count} 筆最愛備份`);
+        });
+
+        $('btnImportFav').addEventListener('click', () => $('importFavInput').click());
+        $('importFavInput').addEventListener('change', async (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          try {
+            const parsed = JSON.parse(await file.text());
+            const incoming = parsed.favorites && typeof parsed.favorites === 'object' ? parsed.favorites : parsed;
+            let cnt = 0;
+            for (const [id, entry] of Object.entries(incoming)) {
+              if (!id || !entry || typeof entry !== 'object') continue;
+              state.favorites[id] = {
+                savedAt: entry.savedAt || new Date().toISOString(),
+                note: entry.note || '',
+                snapshot: entry.snapshot || state.rawListings.find((l) => l.id === id) || null,
+              };
+              cnt += 1;
+            }
+            saveFavorites();
+            render();
+            showToast(`↑ 已匯入 ${cnt} 筆最愛與個人備註`);
+          } catch {
+            showToast('⚠ 匯入失敗：JSON 格式錯誤');
+          } finally {
+            e.target.value = '';
+          }
+        });
+
+        $('btnToggleDistricts').addEventListener('click', () => {
+          state.districtsExpanded = !state.districtsExpanded;
+          $('districtPanel').style.display = state.districtsExpanded ? '' : 'none';
+          $('btnToggleDistricts').textContent = state.districtsExpanded ? '收合 41 行政區 ▲' : '展開 41 行政區 ▼';
+        });
+
+        $('btnResetFilters').addEventListener('click', resetFilters);
+        $('searchInput').addEventListener('input', (e) => { state.filters.keyword = e.target.value; render(); });
+        $('sortSelect').addEventListener('change', (e) => { state.filters.sort = e.target.value; render(); });
+
+        const syncPrice = () => {
+          let minVal = Number($('priceMinSlider').value);
+          let maxVal = Number($('priceMaxSlider').value);
+          if (minVal > maxVal) { minVal = maxVal; $('priceMinSlider').value = String(minVal); }
+          state.filters.minRent = minVal;
+          state.filters.maxRent = maxVal;
+          $('priceMinDisplay').textContent = `NT$${formatCurrency(minVal)}`;
+          $('priceMaxDisplay').textContent = `NT$${formatCurrency(maxVal)}`;
+          render();
+        };
+        $('priceMaxSlider').addEventListener('input', syncPrice);
+        $('priceMinSlider').addEventListener('input', syncPrice);
+
+        $('platformChips').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-platform]');
+          if (!btn) return;
+          const p = btn.dataset.platform;
+          if (state.filters.platforms.has(p)) {
+            if (state.filters.platforms.size > 1) { state.filters.platforms.delete(p); btn.classList.remove('selected'); }
+          } else { state.filters.platforms.add(p); btn.classList.add('selected'); }
+          render();
+        });
+
+        $('roomTypeChips').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-room]');
+          if (!btn) return;
+          const r = btn.dataset.room;
+          if (state.filters.roomTypes.has(r)) {
+            if (state.filters.roomTypes.size > 1) { state.filters.roomTypes.delete(r); btn.classList.remove('selected'); }
+          } else { state.filters.roomTypes.add(r); btn.classList.add('selected'); }
+          render();
+        });
+
+        $('bonusChips').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-bonus]');
+          if (!btn) return;
+          const b = btn.dataset.bonus;
+          if (state.filters.bonusTags.has(b)) { state.filters.bonusTags.delete(b); btn.classList.remove('selected'); }
+          else { state.filters.bonusTags.add(b); btn.classList.add('selected'); }
+          render();
+        });
+
+        const toggleDistrict = (e) => {
+          const btn = e.target.closest('[data-district]');
+          if (!btn) return;
+          const d = btn.dataset.district;
+          if (state.filters.districts.has(d)) state.filters.districts.delete(d);
+          else state.filters.districts.add(d);
+          render();
+        };
+        $('taipeiDistrictGrid').addEventListener('click', toggleDistrict);
+        $('newTaipeiDistrictGrid').addEventListener('click', toggleDistrict);
+
+        $('btnSelectTaipei').addEventListener('click', () => { TAIPEI_DISTRICTS.forEach((d) => state.filters.districts.add(d)); render(); });
+        $('btnSelectNewTaipei').addEventListener('click', () => { NEW_TAIPEI_DISTRICTS.forEach((d) => state.filters.districts.add(d)); render(); });
+        $('btnClearDistricts').addEventListener('click', () => { state.filters.districts.clear(); render(); });
+
+        gridEl.addEventListener('click', (e) => {
+          const favBtn = e.target.closest('[data-fav-id]');
+          if (!favBtn) return;
+          const id = favBtn.dataset.favId;
+          const target = getCombinedListingPool().find((l) => l.id === id);
+          if (state.favorites[id]) {
+            delete state.favorites[id];
+            saveFavorites();
+            showToast('☆ 已從我的最愛移除');
+          } else if (target) {
+            state.favorites[id] = { savedAt: new Date().toISOString(), note: '', snapshot: target };
+            saveFavorites();
+            showToast('★ 已收藏至我的最愛（可立即填寫備註）');
+          }
+          render();
+        });
+
+        gridEl.addEventListener('input', (e) => {
+          const ta = e.target.closest('[data-note-id]');
+          if (!ta) return;
+          const id = ta.dataset.noteId;
+          if (!state.favorites[id]) return;
+          state.favorites[id].note = ta.value;
+          saveFavorites();
+          const st = gridEl.querySelector(`[data-note-status="${CSS.escape(id)}"]`);
+          if (st) st.textContent = '✓ SAVED';
+        });
+      }
+
+      async function init() {
+        let payload = PREVIEW_MOCK_PAYLOAD;
+
+        if (location.protocol !== 'file:') {
+          for (const url of ['../data/listings.json', './data/listings.json']) {
+            try {
+              const res = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
+              if (res.ok) {
+                const json = await res.json();
+                if (Array.isArray(json?.listings) && json.listings.length > 0) {
+                  payload = json;
+                  break;
+                }
+              }
+            } catch {
+              // 降級使用內建 5 筆預覽假資料
+            }
+          }
+        }
+
+        state.meta = payload.meta || {};
+        state.rawListings = payload.listings || [];
+        $('metaModeBadge').textContent = state.meta.mode || 'PREVIEW_MOCK_5';
+        $('metaUpdatedBadge').textContent = formatDateShort(state.meta.generatedAt);
+
+        bindEvents();
+        render();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>

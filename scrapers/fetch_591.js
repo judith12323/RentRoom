@@ -1,0 +1,425 @@
+/**
+ * 591 房屋交易網實機爬蟲模組（台北市 region=1 / 新北市 region=3）
+ *
+ * 特色：
+ * - 不排除任何房型（獨立套房、分租套房、整層住家、雅房、其他皆保留）與樓層（頂加/地下室僅作特徵標註）
+ * - 優先支援 Playwright（若已安裝 Chromium），並內建高速 591 SSR HTML 解析引擎解析每頁 30 筆真實卡片
+ * - 每頁間隔 2~4 秒隨機延遲防封鎖，支援 180 天時間窗與 seen.json 增量停止
+ *
+ * 使用方式：
+ *   node scrapers/fetch_591.js --init --pages=2    # 抓取台北/新北各最新前 2 頁並寫入 data/listings.json
+ *   node scrapers/fetch_591.js --update --pages=2  # 日常增量更新
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import config, { REGION_CODES_591 } from '../config.js';
+import {
+  computeListingHash,
+  isWithinWindow,
+  launchStealthBrowser,
+  loadSeenMap,
+  parseRelativeTime,
+  parseScraperMode,
+  randomDelay,
+} from './browser_helper.js';
+import {
+  buildStructuredListing,
+  deduplicateCrossPlatform,
+  extractListingFeatures,
+} from '../utils/ai_filter.js';
+
+const PLATFORM = '591';
+const BASE_URL = 'https://rent.591.com.tw';
+
+const USER_AGENTS = [
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36',
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:132.0) Gecko/20100101 Firefox/132.0',
+];
+
+function stripHtml(html = '') {
+  return String(html)
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function parseNumber(raw, fallback = 0) {
+  if (typeof raw === 'number' && !Number.isNaN(raw)) return raw;
+  if (!raw) return fallback;
+  const m = String(raw).replace(/,/g, '').match(/-?\d+(?:\.\d+)?/);
+  return m ? Number(m[0]) : fallback;
+}
+
+/**
+ * 建立 591 列表頁 URL（依最新更新排序，自動套用 config.districts 指定行政區代碼如北投=9、淡水=50）
+ */
+function build591ListUrl(city, regionConf, pageNum) {
+  const params = new URLSearchParams({
+    region: String(regionConf.regionId),
+    price: `${config.filters.minRent}_${config.filters.maxRent}`,
+    sort: 'posttime_desc',
+    page: String(pageNum),
+  });
+
+  const targetDistricts = config.districts[city] || [];
+  const allSectionCount = Object.keys(regionConf.sections || {}).length;
+  if (targetDistricts.length > 0 && targetDistricts.length < allSectionCount) {
+    const sectionIds = targetDistricts
+      .map((d) => regionConf.sections[d])
+      .filter(Boolean);
+    if (sectionIds.length > 0) {
+      params.set('section', sectionIds.join(','));
+    }
+  }
+
+  return `${BASE_URL}/list?${params.toString()}`;
+}
+
+/**
+ * 解析 591 SSR HTML 中的所有 `<div class="item" data-id="...">` 物件卡片
+ */
+export function parse591SsrHtml(html, city) {
+  const chunks = html.split(/<div class="item" data-id="/);
+  if (chunks.length <= 1) return [];
+
+  const items = [];
+  for (const rawChunk of chunks.slice(1)) {
+    const idMatch = rawChunk.match(/^(\d+)/);
+    if (!idMatch) continue;
+    const externalId = idMatch[1];
+
+    // 截取至下一卡片邊界避免誤抓
+    const cardHtml = rawChunk.slice(0, 6500);
+
+    // 圖片
+    const imgMatch = cardHtml.match(/(?:data-src|src)="(https?:\/\/img\d*\.591\.com\.tw\/[^"]+)"/i);
+    const imageUrl = imgMatch ? imgMatch[1] : '';
+
+    // 標題與連結
+    const linkMatch = cardHtml.match(
+      /<a[^>]*class="[^"]*link[^"]*"[^>]*href="(https?:\/\/rent\.591\.com\.tw\/\d+[^"]*)"[^>]*title="([^"]*)"/i,
+    );
+    const titleFallback = cardHtml.match(/<div class="item-info-title"[^>]*>([\s\S]*?)<\/div>/i);
+    const url = linkMatch ? linkMatch[1] : `${BASE_URL}/${externalId}`;
+    const title = stripHtml(linkMatch ? linkMatch[2] : titleFallback ? titleFallback[1] : '');
+
+    // 標籤列表 (<div class="item-info-tag">...<span class="tag">...</span>)
+    const tagBlock = cardHtml.match(/<div class="item-info-tag"[^>]*>([\s\S]*?)<\/div>/i)?.[1] || '';
+    const tags = [...tagBlock.matchAll(/<span class="tag"[^>]*>([\s\S]*?)<\/span>/gi)]
+      .map((m) => stripHtml(m[1]))
+      .filter(Boolean);
+
+    // 房型 / 坪數 / 樓層（house-home 區塊）
+    const homeRow =
+      cardHtml.match(/<i class="[^"]*house-home[^"]*"[^>]*><\/i>([\s\S]*?)<\/div>\s*<div class="item-info-txt"/i)?.[1] ||
+      '';
+    const homeText = stripHtml(homeRow);
+    const roomTypeMatch = homeText.match(/獨立套房|分租套房|整層住家|雅房|車位|店面|辦公/);
+    const roomType = roomTypeMatch ? roomTypeMatch[0] : '其他';
+    const pingMatch = homeText.match(/(\d+(?:\.\d+)?)\s*坪/);
+    const ping = pingMatch ? Number(pingMatch[1]) : null;
+    const floorMatch = homeText.match(/(頂樓加蓋|B\d\/\d+F|\d+F\/\d+F|整棟|地下室)/i);
+    const floorText = floorMatch ? floorMatch[1] : '未標註';
+
+    // 行政區與地址（house-place 區塊，並以封面圖 alt 屬性作為備援）
+    const placeRow =
+      cardHtml.match(/<i class="[^"]*house-place[^"]*"[^>]*><\/i>([\s\S]*?)<\/div>\s*(?:<div|<\/div>)/i)?.[1] ||
+      '';
+    const imgAlt = cardHtml.match(/<img[^>]*alt="([^"]+)"/i)?.[1] || '';
+    const altPlaceMatch = imgAlt.match(/([\u4e00-\u9fa5]{2,3}區[-－][^\s]+)/);
+    const placeText = stripHtml(placeRow) || (altPlaceMatch ? altPlaceMatch[1] : '');
+    const distMatch = placeText.match(/([\u4e00-\u9fa5]{2,3}區)/);
+    const district = distMatch ? distMatch[1].replace(/臺/g, '台') : '';
+    const cleanRoad = placeText.replace(/^[\u4e00-\u9fa5]{2,3}區[-－\s]*/, '').trim();
+    const address = placeText
+      ? `${city}${district}${cleanRoad}`
+      : `${city}${district}`;
+
+    // 捷運資訊（house-metro 區塊）
+    const metroRow =
+      cardHtml.match(/<i class="[^"]*house-metro[^"]*"[^>]*><\/i>([\s\S]*?)<\/div>/i)?.[1] || '';
+    const mrtText = stripHtml(metroRow);
+
+    // 更新時間（role-name 區塊）
+    const roleRow =
+      cardHtml.match(/<div class="item-info-txt role-name[^"]*"[^>]*>([\s\S]*?)<\/div>/i)?.[1] || '';
+    const roleText = stripHtml(roleRow);
+    const timeMatch = roleText.match(
+      /(\d+\s*(?:分鐘|小時|天|週|個月)(?:內|前)?更新|\d+\s*(?:分鐘|小時|天|週|個月)前|剛剛|今天|昨天|\d{4}[-/]\d{1,2}[-/]\d{1,2})/,
+    );
+    const updatedText = timeMatch ? timeMatch[1] : '近期更新';
+    const updatedAt = parseRelativeTime(updatedText.replace(/內更新|更新/g, '前'));
+
+    // 租金與額外費用/管理費
+    const priceBlock =
+      cardHtml.match(/<div class="item-info-price"[^>]*>([\s\S]*?)<\/div>\s*(?:<!--|<\/div>)/i)?.[1] ||
+      cardHtml;
+    const priceMatch = priceBlock.match(/<strong[^>]*>([\s\S]*?)<\/strong>/i);
+    const rent = parseNumber(stripHtml(priceMatch ? priceMatch[1] : ''), 0);
+
+    const extraMatch = cardHtml.match(/<p class="extra-text"[^>]*>([\s\S]*?)<\/p>/i);
+    const extraText = extraMatch ? stripHtml(extraMatch[1]).replace(/^[（(]|[)）]$/g, '') : '';
+
+    let managementFee = null;
+    let managementFeeNote = extraText || '未標註';
+    if (/額外費用\s*([\d,]+)\s*元/.test(extraText)) {
+      managementFee = parseNumber(extraText.match(/額外費用\s*([\d,]+)/)?.[1], null);
+    } else if (/含管理費|免管理費/.test(`${extraText} ${title} ${tags.join(' ')}`)) {
+      managementFee = 0;
+      managementFeeNote = extraText || '含管理費/無';
+    }
+
+    const rawText = [title, roomType, floorText, placeText, mrtText, tags.join(' '), extraText, roleText]
+      .filter(Boolean)
+      .join(' | ');
+
+    const item = {
+      externalId,
+      uniqueKey: `${PLATFORM}:${externalId}`,
+      platform: PLATFORM,
+      platformLabel: '591',
+      url,
+      title,
+      city,
+      district,
+      address,
+      rent,
+      managementFee,
+      managementFeeNote,
+      roomType,
+      ping,
+      floorText,
+      mrtText,
+      tags,
+      imageUrl,
+      updatedAt,
+      updatedText,
+      fetchedAt: new Date().toISOString(),
+      rawText,
+    };
+
+    item.hash = computeListingHash(item);
+    items.push(item);
+  }
+
+  return items;
+}
+
+/**
+ * 執行 591 雙北抓取（優先 Playwright，若未安裝自動降級為 Node fetch SSR 解析）
+ */
+export async function fetch591({
+  mode = 'update',
+  maxPages,
+  seenMap = loadSeenMap(),
+} = {}) {
+  const pageLimit =
+    maxPages ||
+    (mode === 'init' ? config.scraper.initMaxPagesPerCity : config.scraper.updateMaxPagesPerCity);
+  const stopThreshold = config.scraper.consecutiveSeenStopThreshold;
+
+  let browserBundle = null;
+  let page = null;
+  try {
+    await import('playwright');
+    browserBundle = await launchStealthBrowser();
+    page = await browserBundle.context.newPage();
+    page.setDefaultTimeout(config.scraper.navigationTimeoutMs);
+    console.log('[591] 使用 Playwright Chromium 引擎抓取...');
+  } catch {
+    console.log('[591] 未偵測到 Playwright Chromium，使用 Node 原生 SSR 引擎抓取...');
+  }
+
+  const collected = [];
+  try {
+    for (let cIdx = 0; cIdx < config.cities.length; cIdx++) {
+      const city = config.cities[cIdx];
+      const regionConf = REGION_CODES_591[city];
+      if (!regionConf) continue;
+
+      if (cIdx > 0) {
+        const waited = await randomDelay();
+        console.log(`[591] 切換縣市前隨機延遲 ${waited}ms...`);
+      }
+
+      let consecutiveSeen = 0;
+      console.log(`[591:${city}] 開始抓取 (mode=${mode}, maxPages=${pageLimit})`);
+
+      for (let pageNum = 1; pageNum <= pageLimit; pageNum++) {
+        if (pageNum > 1) {
+          const waited = await randomDelay();
+          console.log(`[591:${city}] 隨機延遲 ${waited}ms 後抓取第 ${pageNum} 頁...`);
+        }
+
+        const url = build591ListUrl(city, regionConf, pageNum);
+        let html = '';
+
+        if (page) {
+          await page.goto(url, { waitUntil: 'domcontentloaded' });
+          await page.waitForSelector('.item[data-id]', { timeout: 10000 }).catch(() => null);
+          html = await page.content();
+        } else {
+          const ua = USER_AGENTS[Math.floor(Math.random() * USER_AGENTS.length)];
+          const res = await fetch(url, {
+            headers: {
+              'User-Agent': ua,
+              Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+              'Accept-Language': 'zh-TW,zh;q=0.9,en;q=0.8',
+              Cookie: `urlJumpIp=${regionConf.regionId}`,
+            },
+          });
+          if (!res.ok) throw new Error(`HTTP ${res.status} (${url})`);
+          html = await res.text();
+        }
+
+        const parsed = parse591SsrHtml(html, city);
+        console.log(`[591:${city}] 第 ${pageNum} 頁解析成功：${parsed.length} 筆`);
+        if (parsed.length === 0) break;
+
+        let shouldStop = false;
+        for (const item of parsed) {
+          // 180 天時間窗檢查
+          if (!isWithinWindow(item.updatedAt, config.windowDays)) {
+            console.log(`[591:${city}] 命中 ${config.windowDays} 天時間窗界線，停止翻頁。`);
+            shouldStop = true;
+            break;
+          }
+
+          // 預算範圍（不排除任何房型、樓層或身分）
+          if (item.rent > 0 && (item.rent < config.filters.minRent || item.rent > config.filters.maxRent)) {
+            continue;
+          }
+
+          const prev = seenMap[item.uniqueKey];
+          if (mode === 'update' && prev && prev.hash === item.hash && prev.rent === item.rent) {
+            consecutiveSeen += 1;
+            if (consecutiveSeen >= stopThreshold) {
+              console.log(`[591:${city}] 連續遇到 ${stopThreshold} 筆未異動舊物件，提前停止。`);
+              shouldStop = true;
+              break;
+            }
+            continue;
+          }
+
+          consecutiveSeen = 0;
+          collected.push(item);
+        }
+
+        if (shouldStop) break;
+      }
+    }
+  } finally {
+    if (browserBundle?.browser) {
+      await browserBundle.browser.close();
+    }
+  }
+
+  return collected;
+}
+
+/**
+ * 將抓取結果執行特徵提取（不強制排除任何物件）並寫入 data/listings.json 與 data/seen.json
+ */
+function saveOutputs(rawItems, mode, rootDir = process.cwd()) {
+  const structured = rawItems.map((raw) => {
+    const features = extractListingFeatures(raw);
+    return buildStructuredListing(raw, features);
+  });
+
+  const merged = deduplicateCrossPlatform(structured);
+  merged.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
+
+  const nowIso = new Date().toISOString();
+  const seenEntries = {};
+  for (const raw of rawItems) {
+    seenEntries[raw.uniqueKey] = {
+      platform: raw.platform,
+      externalId: raw.externalId,
+      rent: raw.rent,
+      hash: raw.hash,
+      updatedAt: raw.updatedAt,
+      lastSeenAt: nowIso,
+      passed: true,
+    };
+  }
+
+  const listingsPayload = {
+    meta: {
+      generatedAt: nowIso,
+      mode: `591_LIVE_${mode.toUpperCase()}`,
+      windowDays: config.windowDays,
+      minRent: config.filters.minRent,
+      maxRent: config.filters.maxRent,
+      totalCount: merged.length,
+    },
+    listings: merged,
+  };
+
+  const seenPayload = {
+    updatedAt: nowIso,
+    mode,
+    totalSeen: Object.keys(seenEntries).length,
+    entries: seenEntries,
+  };
+
+  const listingsPath = path.resolve(rootDir, config.paths.listingsFile);
+  const docsListingsPath = path.resolve(rootDir, 'docs/data/listings.json');
+  const seenPath = path.resolve(rootDir, config.paths.seenFile);
+  fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
+  fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
+  fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
+  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
+  fs.writeFileSync(seenPath, JSON.stringify(seenPayload, null, 2), 'utf-8');
+
+  return { merged, listingsPath, seenPath };
+}
+
+// CLI 直接執行入口
+const isDirect =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) ===
+    path.resolve(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+
+if (isDirect) {
+  const mode = parseScraperMode();
+  const pagesArg = process.argv.find((a) => a.startsWith('--pages='));
+  const maxPages = pagesArg ? Math.max(1, Number(pagesArg.split('=')[1]) || 2) : 2;
+  const seenMap = mode === 'init' ? {} : loadSeenMap();
+
+  console.log(
+    `\n=== 啟動 591 雙北實機抓取 (mode=${mode}, 每縣市前 ${maxPages} 頁, 預算 NT$${config.filters.minRent}~${config.filters.maxRent}) ===`,
+  );
+  fetch591({ mode, maxPages, seenMap })
+    .then((items) => {
+      if (items.length === 0) {
+        console.warn('⚠ 本次未抓取到任何 591 物件，保留現有 data/listings.json。');
+        process.exitCode = 1;
+        return;
+      }
+      const { merged, listingsPath } = saveOutputs(items, mode);
+      const tpCount = merged.filter((i) => i.city === '台北市').length;
+      const ntpCount = merged.filter((i) => i.city === '新北市').length;
+      const roomDist = merged.reduce((acc, i) => {
+        acc[i.roomType] = (acc[i.roomType] || 0) + 1;
+        return acc;
+      }, {});
+      console.log(
+        `\n✅ 成功抓取並寫入 ${merged.length} 筆真實 591 物件（台北市 ${tpCount} 筆 / 新北市 ${ntpCount} 筆）`,
+      );
+      console.log(`   房型分佈：${JSON.stringify(roomDist)}`);
+      console.log(`   檔案位置：${listingsPath}\n`);
+    })
+    .catch((err) => {
+      console.error('❌ 591 抓取失敗：', err);
+      process.exitCode = 1;
+    });
+}
+
+export default fetch591;

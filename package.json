@@ -1,0 +1,27 @@
+{
+  "name": "rent-radar-taipei",
+  "version": "0.1.0",
+  "description": "RENT_RADAR // 雙北多平台租屋監控系統 (Playwright + Gemini AI)",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "install:browsers": "npx playwright install chromium",
+    "scrape:591:init": "node scrapers/fetch_591.js --init",
+    "scrape:591:update": "node scrapers/fetch_591.js --update",
+    "scrape:rakuya:init": "node scrapers/fetch_rakuya.js --init",
+    "scrape:rakuya:update": "node scrapers/fetch_rakuya.js --update",
+    "scrape:ddroom:init": "node scrapers/fetch_ddroom.js --init",
+    "scrape:ddroom:update": "node scrapers/fetch_ddroom.js --update",
+    "scrape:housefun:init": "node scrapers/fetch_housefun.js --init",
+    "scrape:housefun:update": "node scrapers/fetch_housefun.js --update"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.0"
+  },
+  "author": "Shane.h",
+  "license": "MIT"
+}
