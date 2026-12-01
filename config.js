@@ -61,8 +61,8 @@ const config = {
 
   // === 3. 預算與房型設定（不主動排除任何房型、樓層或身分，僅供 AI / 規則提取特徵標籤）===
   filters: {
-    maxRent: 15000, // 月租上限（含管理費；若管理費另計且租金 <= maxRent 則保留並標註）
-    minRent: 1000,  // 月租下限（可從 1,000 元起篩選）
+    maxRent: 30000, // 月租上限（已調高至 30,000 元）
+    minRent: 1000,  // 月租下限（1,000 元起）
     includeManagementFeeInLimit: false,
     allowedRoomTypes: ['獨立套房', '分租套房', '整層住家', '雅房', '其他'],
     excludedRoomTypes: [],

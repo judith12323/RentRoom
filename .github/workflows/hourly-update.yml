@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       pages:
-        description: '每縣市抓取頁數（預設 2 頁，約 120 筆）'
+        description: '每縣市抓取頁數（預設 5 頁，約 300 筆並持續累積 180 天存量）'
         required: false
-        default: '2'
+        default: '5'
 
 permissions:
   contents: write
@@ -32,8 +32,8 @@ jobs:
 
       - name: Scrape latest 591 Taipei & New Taipei listings
         run: |
-          PAGES="${{ github.event.inputs.pages || '2' }}"
-          node scrapers/fetch_591.js --init --pages="$PAGES"
+          PAGES="${{ github.event.inputs.pages || '5' }}"
+          node scrapers/fetch_591.js --update --pages="$PAGES"
 
       - name: Commit and push updated listings
         run: |

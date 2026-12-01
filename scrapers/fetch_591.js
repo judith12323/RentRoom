@@ -325,19 +325,46 @@ export async function fetch591({
 }
 
 /**
- * 將抓取結果執行特徵提取（不強制排除任何物件）並寫入 data/listings.json 與 data/seen.json
+ * 將抓取結果執行特徵提取，並與既有 180 天存量合併（避免每小時排程覆蓋掉先前抓過的物件）
  */
 function saveOutputs(rawItems, mode, rootDir = process.cwd()) {
+  const listingsPath = path.resolve(rootDir, config.paths.listingsFile);
+  const docsListingsPath = path.resolve(rootDir, 'docs/data/listings.json');
+  const seenPath = path.resolve(rootDir, config.paths.seenFile);
+
+  let existingListings = [];
+  let existingSeen = {};
+  if (mode !== 'init') {
+    try {
+      if (fs.existsSync(listingsPath)) {
+        existingListings = JSON.parse(fs.readFileSync(listingsPath, 'utf-8')).listings || [];
+      }
+      if (fs.existsSync(seenPath)) {
+        existingSeen = JSON.parse(fs.readFileSync(seenPath, 'utf-8')).entries || {};
+      }
+    } catch {
+      existingListings = [];
+      existingSeen = {};
+    }
+  }
+
   const structured = rawItems.map((raw) => {
     const features = extractListingFeatures(raw);
     return buildStructuredListing(raw, features);
   });
 
-  const merged = deduplicateCrossPlatform(structured);
+  // 合併既有 180 天存量與本次新物件（去重並保留最新狀態）
+  const mergedAll = deduplicateCrossPlatform([...structured, ...existingListings]);
+  const merged = mergedAll.filter(
+    (item) =>
+      isWithinWindow(item.updatedAt, config.windowDays) &&
+      item.rent >= config.filters.minRent &&
+      item.rent <= config.filters.maxRent,
+  );
   merged.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime());
 
   const nowIso = new Date().toISOString();
-  const seenEntries = {};
+  const seenEntries = { ...existingSeen };
   for (const raw of rawItems) {
     seenEntries[raw.uniqueKey] = {
       platform: raw.platform,
@@ -369,9 +396,6 @@ function saveOutputs(rawItems, mode, rootDir = process.cwd()) {
     entries: seenEntries,
   };
 
-  const listingsPath = path.resolve(rootDir, config.paths.listingsFile);
-  const docsListingsPath = path.resolve(rootDir, 'docs/data/listings.json');
-  const seenPath = path.resolve(rootDir, config.paths.seenFile);
   fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
   fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
   fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
@@ -399,6 +423,10 @@ if (isDirect) {
   fetch591({ mode, maxPages, seenMap })
     .then((items) => {
       if (items.length === 0) {
+        if (mode === 'update') {
+          console.log('✅ 本次增量檢查無新上架或價格異動物件，維持現有清單。');
+          return;
+        }
         console.warn('⚠ 本次未抓取到任何 591 物件，保留現有 data/listings.json。');
         process.exitCode = 1;
         return;

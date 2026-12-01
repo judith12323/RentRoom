@@ -1437,7 +1437,7 @@
         <span class="crosshair ch-tr">+</span>
         <div class="hero-index-row">
           <span>^01 // GRID-BASED RENTAL MONITOR</span>
-          <span class="hero-index-badge">BUDGET ≤ NT$15,000</span>
+          <span class="hero-index-badge">BUDGET ≤ NT$30,000</span>
         </div>
 
         <div class="hero-display-wrap">
@@ -1549,17 +1549,17 @@
         <div class="filter-cell">
           <div class="cell-head">
             <span>^02 // 月租價格區間</span>
-            <span class="sub">NT$1,000 ~ 20,000</span>
+            <span class="sub">NT$1,000 ~ 30,000</span>
           </div>
           <div class="price-slider-wrap">
             <div class="price-readout">
               <span>最高月租上限</span>
-              <span class="price-big-val" id="priceMaxDisplay">NT$15,000</span>
+              <span class="price-big-val" id="priceMaxDisplay">NT$30,000</span>
             </div>
-            <input type="range" id="priceMaxSlider" class="flat-range" min="1000" max="20000" step="500" value="15000" />
+            <input type="range" id="priceMaxSlider" class="flat-range" min="1000" max="30000" step="500" value="30000" />
             <div class="price-readout" style="font-size:11px;margin-top:4px;">
               <span>最低：<strong id="priceMinDisplay" style="color:var(--ink);">NT$1,000</strong></span>
-              <input type="range" id="priceMinSlider" class="flat-range" min="1000" max="15000" step="500" value="1000" style="width:54%;" />
+              <input type="range" id="priceMinSlider" class="flat-range" min="1000" max="30000" step="500" value="1000" style="width:54%;" />
             </div>
           </div>
         </div>
@@ -1837,7 +1837,7 @@
           keyword: '',
           sort: 'updated_desc',
           minRent: 1000,
-          maxRent: 15000,
+          maxRent: 30000,
           platforms: new Set(['591', 'rakuya', 'ddroom', 'housefun']),
           roomTypes: new Set(['獨立套房', '分租套房', '整層住家', '雅房', '其他']),
           bonusTags: new Set(),
@@ -2169,7 +2169,7 @@
         state.filters.keyword = '';
         state.filters.sort = 'updated_desc';
         state.filters.minRent = 1000;
-        state.filters.maxRent = 15000;
+        state.filters.maxRent = 30000;
         state.filters.platforms = new Set(['591', 'rakuya', 'ddroom', 'housefun']);
         state.filters.roomTypes = new Set(['獨立套房', '分租套房', '整層住家', '雅房', '其他']);
         state.filters.bonusTags = new Set();
@@ -2178,9 +2178,9 @@
         $('searchInput').value = '';
         $('sortSelect').value = 'updated_desc';
         $('priceMinSlider').value = '1000';
-        $('priceMaxSlider').value = '15000';
+        $('priceMaxSlider').value = '30000';
         $('priceMinDisplay').textContent = 'NT$1,000';
-        $('priceMaxDisplay').textContent = 'NT$15,000';
+        $('priceMaxDisplay').textContent = 'NT$30,000';
 
         document.querySelectorAll('#platformChips .chip-toggle, #roomTypeChips .chip-toggle').forEach((el) => el.classList.add('selected'));
         document.querySelectorAll('#bonusChips .chip-toggle').forEach((el) => el.classList.remove('selected'));
