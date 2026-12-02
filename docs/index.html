@@ -492,7 +492,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 8px 12px;
       font-family: var(--font-mono);
       font-size: 10px;
       color: var(--sand);
@@ -1177,15 +1178,18 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
+      flex-wrap: wrap;
+      gap: 6px 8px;
       font-family: var(--font-mono);
       font-size: 11px;
       font-weight: 700;
+      min-width: 0;
     }
 
     .ai-score-val {
       color: var(--pop);
       font-size: 12px;
+      white-space: nowrap;
     }
 
     .ai-summary-text {
@@ -1432,6 +1436,11 @@
       .card-title { font-size: 15.5px; }
       .specs-strip { font-size: 11px; }
       .spec-cell { padding: 7px 6px; }
+      .ai-box { padding: 9px 10px; }
+      .ai-box .seg-bar { gap: 2px; }
+      .ai-box .seg-unit { width: 7px; height: 9px; }
+      .ai-score-row { font-size: 10.5px; }
+      .ai-score-val { font-size: 11.5px; }
       .card-timestamp { flex-wrap: wrap; gap: 4px; }
     }
   </style>
