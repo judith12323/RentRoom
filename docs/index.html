@@ -300,6 +300,8 @@
       -webkit-backdrop-filter: blur(22px) saturate(150%);
       box-shadow: var(--glass-specular);
       position: relative;
+      max-width: 100%;
+      min-width: 0;
     }
 
     /* 角落十字校準標記 (+) */
@@ -885,6 +887,9 @@
       box-shadow: var(--glass-specular);
       display: flex;
       flex-direction: column;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
       transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
     }
 
@@ -1014,6 +1019,7 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 14px;
+      min-width: 0;
     }
 
     .card-title {
@@ -1022,7 +1028,10 @@
       font-weight: 900;
       line-height: 1.42;
       color: var(--ink);
-      flex: 1;
+      flex: 1 1 0%;
+      min-width: 0;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     /* 扁平編輯式價格模組（無假陰影，精準垂直橘色導線） */
@@ -1031,6 +1040,7 @@
       text-align: right;
       padding-left: 12px;
       border-left: 3px solid var(--orange);
+      white-space: nowrap;
     }
 
     .price-currency {
@@ -1382,14 +1392,47 @@
     }
 
     @media (max-width: 720px) {
-      .hero-main { padding: 24px 18px 20px; }
-      .hero-globe-svg { width: 54px; height: 54px; }
+      .app-shell { padding: 14px 12px 48px; }
+      .top-nav-inner { padding: 10px 12px; }
+      .hero-main { padding: 20px 16px 18px; }
+      .hero-globe-svg { width: 50px; height: 50px; }
       .filter-matrix { grid-template-columns: 1fr; }
-      .filter-cell { border-right: none !important; }
-      .listings-grid { grid-template-columns: 1fr; }
+      .filter-cell { border-right: none !important; min-width: 0; padding: 14px; }
+      .results-toolbar { padding: 12px; }
+      .results-toolbar-controls { flex: 1 1 100%; justify-content: stretch; }
+      .results-toolbar-controls .input-flat,
+      .results-toolbar-controls .select-flat { flex: 1 1 100%; max-width: none; width: 100%; }
+      .listings-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
       .site-footer { grid-template-columns: 1fr; }
       .footer-disclaimer { border-right: none; border-bottom: 1px solid rgba(250, 243, 225, 0.16); }
       .footer-right { align-items: flex-start; }
+    }
+
+    @media (max-width: 560px) {
+      .hero-title { font-size: clamp(1.6rem, 7.2vw, 2.2rem); }
+      .telemetry-cell { padding: 14px 10px; }
+      .telemetry-num { font-size: 30px; }
+      .price-readout { flex-wrap: wrap; gap: 6px; }
+      .price-big-val { font-size: 24px; }
+      .card-top-bar { flex-wrap: wrap; padding: 9px 12px; }
+      .card-body { padding: 14px 12px 12px; gap: 12px; }
+      .card-title-row { flex-direction: column-reverse; align-items: stretch; gap: 10px; }
+      .price-block {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+        width: 100%;
+        padding: 7px 10px;
+        background: rgba(245, 231, 198, 0.45);
+        border-left: 3px solid var(--orange);
+        text-align: right;
+      }
+      .price-amount { font-size: 26px; }
+      .card-title { font-size: 15.5px; }
+      .specs-strip { font-size: 11px; }
+      .spec-cell { padding: 7px 6px; }
+      .card-timestamp { flex-wrap: wrap; gap: 4px; }
     }
   </style>
 </head>
