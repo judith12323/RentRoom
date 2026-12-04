@@ -1304,6 +1304,54 @@
       color: var(--ink-muted);
     }
 
+    /* 載入中畫面 */
+    .loading-state {
+      grid-column: 1 / -1;
+      position: relative;
+      border: 1px solid var(--hairline-strong);
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: var(--glass-specular);
+      padding: 68px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      text-align: center;
+    }
+
+    .loading-spinner {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: 4px solid rgba(28, 28, 28, 0.14);
+      border-top-color: var(--orange);
+      border-right-color: var(--pop);
+      animation: radarSpin 0.85s linear infinite;
+    }
+
+    @keyframes radarSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    .loading-title {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+    }
+
+    .loading-sub {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+    }
+
     /* 空狀態 */
     .empty-state {
       grid-column: 1 / -1;
@@ -1474,17 +1522,17 @@
         </span>
         <span>RENT_RADAR // TAIPEI</span>
         <div class="nav-meta-pills">
-          <span class="meta-tag" id="metaModeBadge">PREVIEW_MOCK_5</span>
-          <span class="meta-tag" id="metaUpdatedBadge">2026-12-01</span>
+          <span class="meta-tag" id="metaModeBadge">LOADING...</span>
+          <span class="meta-tag" id="metaUpdatedBadge">SYNCING</span>
         </div>
       </div>
 
       <nav class="nav-actions" aria-label="檢視切換與最愛備份">
         <button type="button" class="btn-liquid active" id="btnViewAll">
-          全部物件 (<span id="navAllCount">0</span>)
+          全部物件 (<span id="navAllCount">--</span>)
         </button>
         <button type="button" class="btn-liquid" id="btnViewFav">
-          ★ 僅看最愛 (<span id="navFavCount">0</span>)
+          ★ 僅看最愛 (<span id="navFavCount">--</span>)
         </button>
         <button type="button" class="btn-liquid sm" id="btnExportFav">
           ↓ 匯出 favorites.json
@@ -1559,17 +1607,17 @@
         <div class="telemetry-grid">
           <div class="telemetry-cell accent-orange">
             <span class="telemetry-idx">01</span>
-            <div class="telemetry-num" id="statTotal">0</div>
+            <div class="telemetry-num" id="statTotal">--</div>
             <div class="telemetry-label">有效物件</div>
           </div>
           <div class="telemetry-cell accent-pop">
             <span class="telemetry-idx">02</span>
-            <div class="telemetry-num" id="statMulti">0</div>
+            <div class="telemetry-num" id="statMulti">--</div>
             <div class="telemetry-label">跨平台同源</div>
           </div>
           <div class="telemetry-cell">
             <span class="telemetry-idx">03</span>
-            <div class="telemetry-num" id="statFav">0</div>
+            <div class="telemetry-num" id="statFav">--</div>
             <div class="telemetry-label">★ 我的最愛</div>
           </div>
         </div>
@@ -1688,7 +1736,7 @@
     <!-- 結果狀態列（含關鍵字檢索 & 排序） -->
     <div class="results-toolbar">
       <div class="results-count">
-        SHOWING <strong id="shownCount">0</strong> / <span id="totalPoolCount">0</span> LISTINGS
+        SHOWING <strong id="shownCount">--</strong> / <span id="totalPoolCount">--</span> LISTINGS
         <span id="activeFilterSummary" style="margin-left:10px;color:var(--pop);font-size:12px;"></span>
       </div>
       <div class="results-toolbar-controls">
@@ -1709,7 +1757,17 @@
     </div>
 
     <!-- 物件卡片網格 -->
-    <main class="listings-grid" id="listingsGrid" aria-live="polite"></main>
+    <main class="listings-grid" id="listingsGrid" aria-live="polite" aria-busy="true">
+      <div class="loading-state" role="status" aria-label="正在讀取雙北房源資料">
+        <span class="crosshair ch-tl">+</span>
+        <span class="crosshair ch-tr">+</span>
+        <span class="crosshair ch-bl">+</span>
+        <span class="crosshair ch-br">+</span>
+        <div class="loading-spinner" aria-hidden="true"></div>
+        <div class="loading-title">LOADING // 正在讀取雙北房源...</div>
+        <div class="loading-sub">SYNCING LISTINGS DATABASE · PLEASE WAIT</div>
+      </div>
+    </main>
 
     <!-- 霧黑建築網格頁尾 -->
     <footer class="site-footer">
@@ -1911,6 +1969,7 @@
       const state = {
         meta: {},
         rawListings: [],
+        isLoading: true,
         favorites: loadFavorites(),
         viewMode: 'all',
         filters: {
@@ -2208,7 +2267,26 @@
         `;
       }
 
+      function renderLoadingState() {
+        gridEl.setAttribute('aria-busy', 'true');
+        gridEl.innerHTML = `
+          <div class="loading-state" role="status" aria-label="正在讀取雙北房源資料">
+            <span class="crosshair ch-tl">+</span>
+            <span class="crosshair ch-tr">+</span>
+            <span class="crosshair ch-bl">+</span>
+            <span class="crosshair ch-br">+</span>
+            <div class="loading-spinner" aria-hidden="true"></div>
+            <div class="loading-title">LOADING // 正在讀取雙北房源...</div>
+            <div class="loading-sub">SYNCING LISTINGS DATABASE · PLEASE WAIT</div>
+          </div>`;
+      }
+
       function render() {
+        if (state.isLoading) {
+          renderLoadingState();
+          return;
+        }
+        gridEl.setAttribute('aria-busy', 'false');
         const { pool, filtered } = getFilteredListings();
         const favCount = Object.keys(state.favorites).length;
 
@@ -2436,10 +2514,13 @@
       }
 
       async function init() {
+        state.isLoading = true;
+        renderLoadingState();
+
         let payload = PREVIEW_MOCK_PAYLOAD;
 
         if (location.protocol !== 'file:') {
-          for (const url of ['../data/listings.json', './data/listings.json']) {
+          for (const url of ['./data/listings.json', '../data/listings.json']) {
             try {
               const res = await fetch(`${url}?t=${Date.now()}`, { cache: 'no-store' });
               if (res.ok) {
@@ -2457,6 +2538,7 @@
 
         state.meta = payload.meta || {};
         state.rawListings = payload.listings || [];
+        state.isLoading = false;
         $('metaModeBadge').textContent = state.meta.mode || 'PREVIEW_MOCK_5';
         $('metaUpdatedBadge').textContent = formatDateShort(state.meta.generatedAt);
 

@@ -1,9 +1,9 @@
-name: RENT_RADAR Hourly 591 Update
+name: RENT_RADAR Twice-Daily Listings Update
 
 on:
   schedule:
-    # 每小時自動執行一次（UTC 整點，即台灣時間每小時整點）
-    - cron: '0 * * * *'
+    # 每天台灣時間 12:00（中午）與 00:00（半夜）各自動抓取一次（UTC 04:00 與 16:00）
+    - cron: '0 4,16 * * *'
   workflow_dispatch:
     inputs:
       pages:
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: rent-radar-hourly-update
+  group: rent-radar-scheduled-update
   cancel-in-progress: false
 
 jobs:
@@ -44,6 +44,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No listing changes detected."
           else
-            git commit -m "chore(data): hourly 591 listings update"
+            git commit -m "chore(data): scheduled 12:00/00:00 listings update"
             git push
           fi
