@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T15:46:45.820Z",
+    "generatedAt": "2026-12-09T16:07:39.125Z",
     "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4195
+    "totalCount": 4196
   },
   "listings": [
     {
@@ -9646,6 +9646,50 @@
           "url": "https://www.dd-room.com/object/2g3ogd9emslg3ipy",
           "rent": 19900,
           "updatedAt": "2026-12-01T18:03:58.963Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_5e5515b547",
+      "title": "台水台電-華中橋中正橋2房-電梯大樓16F/18F",
+      "city": "新北市",
+      "district": "永和區",
+      "address": "新北市永和區",
+      "rent": 24900,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": null,
+      "floorText": "16F/18F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "附陽台",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "聯絡方式】請截圖私訊聯繫 或0989340064麥先生",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 76,
+      "aiSummary": "符合：可租補、台水台電、附陽台、可開伙；聯絡：聯絡方式】請截圖私訊聯繫 或0989340064麥先生",
+      "imageUrl": "https://scontent.ftpe7-4.fna.fbcdn.net/v/t39.30808-6/935831100_29961562360128600_160769327429065400_n.jpg?stp=dst-jpg_tt6&cstp=mx1477x1108&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=M40TaG796NEQ7kNvwHirooQ&_nc_oc=Adp3NWqAh7IudwBJxLVYENN4zG0cXDzA4R9GvkQKKQ5l-VKT8Vpek3uTPyYI0NgU4a5sLVOghAejr3CmAgpn-ycZ&_nc_zt=23&_nc_ht=scontent.ftpe7-4.fna&_nc_gid=BUj0u32I3WGrNCZjp8OZtQ&_nc_ss=7b3a8&oh=00_AQWbPV-BMRNObRIoaZ5Si27WJSldssaHj7WAzBXpVyJ0ig&oe=6B1F3845",
+      "updatedAt": "2026-12-09T16:06:04.800Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3763705087110355",
+          "url": "https://www.facebook.com/commerce/listing/3763705087110355/",
+          "rent": 24900,
+          "updatedAt": "2026-12-09T16:06:04.800Z"
         }
       ]
     },
@@ -34446,6 +34490,59 @@
       ]
     },
     {
+      "id": "rr_3f1beaaa40",
+      "title": "#大坪林捷運站 #租補後$9200",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區",
+      "rent": 9200,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": null,
+      "floorText": "4樓",
+      "mrtStation": "大坪林",
+      "mrtLines": [
+        "綠線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "台水台電",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "男女皆可",
+      "aiScore": 70,
+      "aiSummary": "符合：台水台電、可開伙、近捷運；捷運大坪林站(綠線)近站",
+      "imageUrl": "https://scontent.ftpe7-1.fna.fbcdn.net/v/t39.30808-6/932477463_30251455054447670_338247595641894258_n.jpg?stp=dst-jpg_tt6&cstp=mx1108x1107&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=dinq_nxc9-oQ7kNvwER_QK2&_nc_oc=AdopfYZ-LfSImNUMWmv9UVcvSXKFQgD2AbwUkrIaj9Ui6ZOY3bLz0bWG9CvZ9RCIBjhrUTFtlbuD2L3ZTm3QPlU4&_nc_zt=23&_nc_ht=scontent.ftpe7-1.fna&_nc_gid=A1NWuuuDgkpiP3yzH9BsAQ&_nc_ss=7b3a8&oh=00_AQV55f30unPyNEbyVJ7NZujpqSm0Tf6-5qgptbtMu2Vf4g&oe=6B1F5E40",
+      "updatedAt": "2026-12-09T16:06:04.800Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "4600577056821894",
+          "url": "https://www.facebook.com/groups/2032594816953477/posts/4600577056821894/",
+          "rent": 9200,
+          "updatedAt": "2026-12-09T16:06:04.800Z"
+        },
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3617298571770560",
+          "url": "https://www.facebook.com/groups/464870710346711/posts/3617298571770560/",
+          "rent": 9200,
+          "updatedAt": "2026-12-09T16:06:32.228Z"
+        }
+      ]
+    },
+    {
       "id": "rr_cc825087a6",
       "title": "北新路 捷運區公所3樓  可租補入籍",
       "city": "新北市",
@@ -49592,6 +49689,51 @@
           "url": "https://rent.591.com.tw/22328611",
           "rent": 19800,
           "updatedAt": "2026-11-10T18:15:44.892Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_b83d632ded",
+      "title": "#116417 一方｜捷運景美捷運站｜垃圾代收｜雅房出租",
+      "city": "台北市",
+      "district": "文山區",
+      "address": "台北市文山區",
+      "rent": 13500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": null,
+      "floorText": "2樓",
+      "mrtStation": "景美",
+      "mrtLines": [
+        "綠線"
+      ],
+      "mrtWalkMinutes": 5,
+      "bonusTags": [
+        "台水台電",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "line 給官方帳號",
+      "isBroker": false,
+      "identityNote": "男女皆可",
+      "aiScore": 69,
+      "aiSummary": "符合：台水台電、可開伙、近捷運；捷運景美站(綠線)步行約5分；聯絡：line 給官方帳號",
+      "imageUrl": "https://scontent.ftpe7-3.fna.fbcdn.net/v/t39.30808-6/932172643_29829888633271588_1186265097541204111_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=nLKC6pk5qroQ7kNvwFQUfJz&_nc_oc=Ados0s7_JYZmWX4qlOvU12dtAbdxYCgPA389oyaJQ0Y_oEbGx8BOcALI4RnZ_Ps01pbHyM3zKbaqxdkvMZZFuFbH&_nc_zt=23&_nc_ht=scontent.ftpe7-3.fna&_nc_gid=JFPej75-B-EvRNe85SCoQA&_nc_ss=7b3a8&oh=00_AQXz5dXlrt5R894NlY_et1nUVji3-6O22r4rI3VK_WwcPg&oe=6B1F60EE",
+      "updatedAt": "2026-12-09T16:05:37.367Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1885963619459409",
+          "url": "https://www.facebook.com/groups/180047493384372/posts/1885963619459409/",
+          "rent": 13500,
+          "updatedAt": "2026-12-09T16:05:37.367Z"
         }
       ]
     },
@@ -108585,50 +108727,6 @@
       ]
     },
     {
-      "id": "rr_e88c509001",
-      "title": "靜巷內的驚喜，超美套房便宜租",
-      "city": "新北市",
-      "district": "永和區",
-      "address": "新北市永和區保平路50巷",
-      "rent": 10000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺等",
-      "roomType": "分租套房",
-      "ping": 5,
-      "floorText": "3F/5F",
-      "mrtStation": "頂溪",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 64,
-      "aiSummary": "符合：可租補、近捷運；捷運頂溪站(橘線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2022/09/22/166382386102512509.jpg!510x400.jpg",
-      "updatedAt": "2026-12-06T22:09:51.461Z",
-      "updatedText": "25分鐘內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22470105",
-          "url": "https://rent.591.com.tw/22470105",
-          "rent": 10000,
-          "updatedAt": "2026-12-06T22:09:51.461Z"
-        }
-      ]
-    },
-    {
       "id": "rr_ccb2883ae0",
       "title": "🔥超稀有一房一廳/台電計價✨免爬高1樓/包網",
       "city": "台北市",
@@ -127177,50 +127275,6 @@
           "url": "https://rent.591.com.tw/22478257",
           "rent": 15000,
           "updatedAt": "2026-12-08T01:46:14.473Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_594477f1f0",
-      "title": "高樓層環景大採光套房!傢俱全含!報稅入籍!租補可!寵物可!",
-      "city": "新北市",
-      "district": "新店區",
-      "address": "新北市新店區中央路153號（新店區美河市）",
-      "rent": 29500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 1927,
-      "managementFeeNote": "額外費用 1,927元/月",
-      "roomType": "獨立套房",
-      "ping": 24.1,
-      "floorText": "12F/29F",
-      "mrtStation": "新店",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 62,
-      "aiSummary": "符合：可租補、近捷運；捷運新店站(綠線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/07/179663584406104009.jpg!510x400.jpg",
-      "updatedAt": "2026-12-08T00:46:00.733Z",
-      "updatedText": "4小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22478065",
-          "url": "https://rent.591.com.tw/22478065",
-          "rent": 29500,
-          "updatedAt": "2026-12-08T00:46:00.733Z"
         }
       ]
     },
