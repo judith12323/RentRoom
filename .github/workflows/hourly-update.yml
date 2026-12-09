@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       pages:
-        description: '每縣市抓取頁數（預設 5 頁，約 300 筆並持續累積 180 天存量）'
+        description: '每縣市/行政區抓取頁數（預設 2 頁，並持續累積 180 天存量）'
         required: false
-        default: '5'
+        default: '2'
 
 permissions:
   contents: write
@@ -30,11 +30,19 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Scrape latest 591 & DD-ROOM Taipei & New Taipei listings
+      - name: Install dependencies & Playwright Chromium
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Scrape 591, DD-ROOM, Rakuya & HouseFun (incl. 13 sparse districts)
         run: |
           PAGES="${{ github.event.inputs.pages || '2' }}"
-          node scrapers/fetch_591.js --update --by-district --pages="$PAGES"
-          node scrapers/fetch_ddroom.js --update --pages=5
+          node scrapers/fetch_591.js --update --by-district --pages="$PAGES" || echo "⚠ 591 抓取出現異常，繼續後續平台"
+          node scrapers/fetch_ddroom.js --update --pages=5 || echo "⚠ 租租通抓取出現異常，繼續後續平台"
+          node scrapers/fetch_rakuya.js --update --pages="$PAGES" || echo "⚠ 樂屋網抓取出現異常，繼續後續平台"
+          node scrapers/fetch_housefun.js --update --pages="$PAGES" || echo "⚠ 好房網抓取出現異常，繼續後續平台"
+          node utils/location_normalizer.js
 
       - name: Commit and push updated listings
         run: |
@@ -44,6 +52,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No listing changes detected."
           else
-            git commit -m "chore(data): scheduled 12:00/00:00 listings update"
+            git commit -m "chore(data): scheduled 12:00/00:00 multi-platform listings update"
             git push
           fi

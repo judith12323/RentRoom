@@ -20,9 +20,9 @@ import {
 } from './browser_helper.js';
 import {
   buildStructuredListing,
-  deduplicateCrossPlatform,
   extractListingFeatures,
 } from '../utils/ai_filter.js';
+import { mergeAndSaveListings } from '../utils/listings_store.js';
 
 const PLATFORM = 'ddroom';
 const DDROOM_API = 'https://api.dd-room.com/api/v1/search';
@@ -218,83 +218,14 @@ export async function fetchDdroom({
 }
 
 function mergeAndSaveDdroom(rawItems, mode, rootDir = process.cwd()) {
-  const listingsPath = path.resolve(rootDir, config.paths.listingsFile);
-  const docsListingsPath = path.resolve(rootDir, 'docs/data/listings.json');
-  const seenPath = path.resolve(rootDir, config.paths.seenFile);
-
-  let existingListings = [];
-  let existingSeen = {};
-  try {
-    if (fs.existsSync(listingsPath)) {
-      existingListings = JSON.parse(fs.readFileSync(listingsPath, 'utf-8')).listings || [];
-    }
-    if (fs.existsSync(seenPath)) {
-      existingSeen = JSON.parse(fs.readFileSync(seenPath, 'utf-8')).entries || {};
-    }
-  } catch {
-    existingListings = [];
-    existingSeen = {};
-  }
-
   const structured = rawItems.map((raw) => buildStructuredListing(raw, extractListingFeatures(raw)));
-  const valid = deduplicateCrossPlatform([...existingListings, ...structured]).filter(
-    (item) =>
-      isWithinWindow(item.updatedAt, config.windowDays) &&
-      item.rent >= config.filters.minRent &&
-      item.rent <= config.filters.maxRent,
-  );
-  valid.sort((a, b) => {
-    const scoreDiff = (b.aiScore || 0) - (a.aiScore || 0);
-    if (scoreDiff !== 0) return scoreDiff;
-    return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
+  const { merged } = mergeAndSaveListings({
+    structuredItems: structured,
+    rawItemsForSeen: rawItems,
+    mode,
+    metaMode: `MULTI_LIVE_${mode.toUpperCase()}`,
+    rootDir,
   });
-
-  const distBuckets = new Map();
-  const merged = [];
-  for (const item of valid) {
-    const key = `${item.city}:${item.district || '其他'}`;
-    const cnt = distBuckets.get(key) || 0;
-    if (cnt < 150) {
-      distBuckets.set(key, cnt + 1);
-      merged.push(item);
-    }
-  }
-
-  const nowIso = new Date().toISOString();
-  const seenEntries = { ...existingSeen };
-  for (const raw of rawItems) {
-    seenEntries[raw.uniqueKey] = {
-      platform: raw.platform,
-      externalId: raw.externalId,
-      rent: raw.rent,
-      hash: raw.hash,
-      updatedAt: raw.updatedAt,
-      lastSeenAt: nowIso,
-      passed: true,
-    };
-  }
-
-  const listingsPayload = {
-    meta: {
-      generatedAt: nowIso,
-      mode: `MULTI_LIVE_${mode.toUpperCase()}`,
-      windowDays: config.windowDays,
-      minRent: config.filters.minRent,
-      maxRent: config.filters.maxRent,
-      totalCount: merged.length,
-    },
-    listings: merged,
-  };
-
-  fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
-  fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
-  fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
-  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload), 'utf-8');
-  fs.writeFileSync(
-    seenPath,
-    JSON.stringify({ updatedAt: nowIso, mode, totalSeen: Object.keys(seenEntries).length, entries: seenEntries }, null, 2),
-    'utf-8',
-  );
   return merged;
 }
 

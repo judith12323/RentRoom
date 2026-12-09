@@ -8,6 +8,7 @@
  */
 import crypto from 'node:crypto';
 import config from '../config.js';
+import { normalizeLocation } from './location_normalizer.js';
 
 const GEMINI_API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
 
@@ -118,10 +119,38 @@ export function extractListingFeatures(item) {
     .filter(Boolean)
     .join(' ');
 
-  // 尊重 config.filters.excludedKeywords / excludedRoomTypes（若使用者日後想加回硬性排除）
+  // 針對 FB 社團貼文做規則層預篩：剔除求租文、已出租文、純廣告文
   let pass = true;
   let rejectReason = '';
-  if (Array.isArray(config.filters.excludedRoomTypes) && config.filters.excludedRoomTypes.includes(item.roomType)) {
+  let postType = 'rental_offer';
+
+  if (item.platform === 'fb') {
+    const fbBody = `${item.title || ''} ${item.rawText || ''}`;
+    if (/(?:已出租|已租出|已成交|租出去了|已收訂|已下架|感謝社團.*已租|此房已租)/.test(fbBody)) {
+      pass = false;
+      postType = 'rented_out';
+      rejectReason = '已出租/已成交貼文';
+    } else if (
+      /(?:^|\n|\s)(?:【?求租】?|【?徵租】?|【?徵房】?|想找房|想租|誠徵.*(?:套房|雅房|整層|兩房|三房)|預算.*(?:求租|找房|徵)|尋租)/.test(
+        fbBody,
+      ) &&
+      !/(?:出租|招租|屋主自租|代租|可入住)/.test(fbBody)
+    ) {
+      pass = false;
+      postType = 'seeking';
+      rejectReason = '求租/找房貼文';
+    } else if (
+      /(?:搬家公司|冷氣清洗|貸款|二胎|借錢|急徵員工|徵才|高薪兼職|代購|團購|課程招生|出售二手|免費估價)/.test(fbBody) &&
+      !/(?:月租|租金|押金|看房|獨立套房|整層住家)/.test(fbBody)
+    ) {
+      pass = false;
+      postType = 'ad_or_irrelevant';
+      rejectReason = '非租屋廣告文';
+    }
+  }
+
+  // 尊重 config.filters.excludedKeywords / excludedRoomTypes（若使用者日後想加回硬性排除）
+  if (pass && Array.isArray(config.filters.excludedRoomTypes) && config.filters.excludedRoomTypes.includes(item.roomType)) {
     pass = false;
     rejectReason = `排除房型：${item.roomType}`;
   }
@@ -184,20 +213,32 @@ export function extractListingFeatures(item) {
   if (featureNotes.length > 0) summaryParts.push(`特徵註記：${featureNotes.join('、')}`);
   if (contactInfo) summaryParts.push(`聯絡：${contactInfo}`);
 
-  return {
-    pass,
-    rejectReason,
-    title: item.title,
+  const normLoc = normalizeLocation({
     city: item.city,
     district: item.district,
     address: item.address,
+    title: item.title,
+    mrtStation: mrt.station,
+    rawText: fullText,
+    fallbackCity: item.defaultCity || '',
+    fallbackDistrict: item.defaultDistrict || '',
+  });
+
+  return {
+    pass,
+    postType,
+    rejectReason,
+    title: item.title,
+    city: normLoc.city || item.city,
+    district: normLoc.district || item.district,
+    address: normLoc.address || item.address,
     rent: item.rent,
     ping: item.ping,
     floorText: item.floorText,
     roomType: item.roomType,
     contactInfo,
     isBroker,
-    isBrokerSpam: false,
+    isBrokerSpam: postType === 'ad_or_irrelevant',
     bonusTags: uniqueBonus,
     featureNotes,
     mrtStation: mrt.station || '',
@@ -207,7 +248,7 @@ export function extractListingFeatures(item) {
     aiScore,
     aiSummary:
       summaryParts.join('；') ||
-      `${item.district || item.city}${item.roomType || '物件'}，月租 $${Number(item.rent || 0).toLocaleString('zh-TW')}。`,
+      `${normLoc.district || normLoc.city || item.district || item.city}${item.roomType || '物件'}，月租 $${Number(item.rent || 0).toLocaleString('zh-TW')}。`,
   };
 }
 
@@ -240,12 +281,16 @@ async function callGeminiBatch(batch) {
     rawText: item.rawText,
   }));
 
-  const prompt = `你是台灣北投／淡水雙北租屋資訊結構化專家。請將以下這批來自 591、租租通或 FB 租屋社團的原始資料整理成標準 JSON Array。
+  const prompt = `你是台灣雙北租屋資訊結構化專家。請將以下這批來自 591、樂屋網、租租通、好房網或 FB 租屋社團的原始資料整理成標準 JSON Array。
 
 【規則】
 1. ${excludedNote}
-2. 若為 FB 社團雜亂貼文，請從 rawText 精準萃取出：乾淨標題(title)、縣市(city)、行政區(district)、路段地址(address)、月租整數(rent)、坪數(ping)、樓層(floorText)、房型(roomType)、聯絡方式(contactInfo，如 LINE/電話)。
-3. 判斷是否為「純廣告/徵房客求租文/明顯仲介重複洗版廣告」(isBrokerSpam: true/false)。
+2. 嚴格過濾非有效出租貼文：
+   - 若為「求租文 / 徵房文 / 找房文」（房客發問找房子）：設 postType="seeking", pass=false, rejectReason="求租文"。
+   - 若為「已出租 / 已成交 / 租出去了 / 已收訂」：設 postType="rented_out", pass=false, rejectReason="已出租"。
+   - 若為「純廣告文 / 搬家清潔貸款買賣 / 與租屋無關 / 仲介純招生洗版廣告」：設 postType="ad_or_irrelevant", isBrokerSpam=true, pass=false, rejectReason="廣告文"。
+   - 僅當為真實招租中的出租物件時，設 postType="rental_offer", pass=true。
+3. 若為 FB 社團雜亂貼文，請從 rawText 精準萃取出：乾淨標題(title)、縣市(city：台北市或新北市)、正式行政區(district：必須是雙北 41 個正式行政區之一，嚴禁填社區名或特區名，若貼文未提則沿用輸入的預設區域)、路段地址(address)、月租整數(rent)、坪數(ping)、樓層(floorText)、房型(roomType)、聯絡方式(contactInfo，如 LINE/電話)。
 4. bonusTags 僅能從以下 6 個字串挑選：["可租補", "台水台電", "近捷運", "附陽台", "獨立洗衣機", "可開伙"]。
 5. featureNotes 僅標註不排除：["頂樓加蓋", "地下室", "無對外窗", "木板隔間"]。
 6. aiScore（0~100 整數）：基礎 40 分 + 可租補10 + 台水台電10 + 近捷運10 + 附陽台7 + 獨立洗衣機7 + 可開伙6 + CP值屋況 0~10 分。
@@ -253,11 +298,13 @@ async function callGeminiBatch(batch) {
 回傳 JSON Array，每筆格式：
 {
   "key": "輸入的 key",
+  "postType": "rental_offer",
   "pass": true,
+  "rejectReason": "",
   "isBrokerSpam": false,
   "title": "精簡標題",
   "city": "台北市或新北市",
-  "district": "如 北投區 / 淡水區",
+  "district": "雙北41個正式行政區之一，如 深坑區 / 瑞芳區 / 大安區",
   "address": "完整路段地址",
   "rent": 12000,
   "ping": 8.5,
@@ -345,14 +392,28 @@ export async function analyzeListingsBatch(rawItems = [], { logger = console } =
             ...(Array.isArray(ai.bonusTags) ? ai.bonusTags.filter((t) => allowedBonus.has(t)) : []),
           ]),
         ];
-        resultMap.set(item.uniqueKey, {
-          ...base,
-          pass: ai.pass !== false && !ai.isBrokerSpam,
-          isBrokerSpam: Boolean(ai.isBrokerSpam),
-          title: ai.title || base.title,
+        const postType = ai.postType || base.postType || 'rental_offer';
+        const isOffer = postType === 'rental_offer';
+        const normLoc = normalizeLocation({
           city: ai.city || base.city,
           district: ai.district || base.district,
           address: ai.address || base.address,
+          title: ai.title || base.title,
+          mrtStation: ai.mrtStation || base.mrtStation,
+          rawText: item.rawText,
+          fallbackCity: item.defaultCity || item.city,
+          fallbackDistrict: item.defaultDistrict || item.district,
+        });
+        resultMap.set(item.uniqueKey, {
+          ...base,
+          postType,
+          pass: ai.pass !== false && !ai.isBrokerSpam && isOffer,
+          rejectReason: ai.rejectReason || (!isOffer ? postType : base.rejectReason),
+          isBrokerSpam: Boolean(ai.isBrokerSpam || postType === 'ad_or_irrelevant'),
+          title: ai.title || base.title,
+          city: normLoc.city || ai.city || base.city,
+          district: normLoc.district || ai.district || base.district,
+          address: normLoc.address || ai.address || base.address,
           rent: typeof ai.rent === 'number' && ai.rent > 0 ? ai.rent : base.rent,
           ping: typeof ai.ping === 'number' && ai.ping > 0 ? ai.ping : base.ping,
           floorText: ai.floorText || base.floorText,
@@ -381,15 +442,30 @@ export async function analyzeListingsBatch(rawItems = [], { logger = console } =
 }
 
 export function buildStructuredListing(raw, features = extractListingFeatures(raw)) {
-  const seed = `${features.city || raw.city}|${features.district || raw.district}|${features.address || raw.address || raw.title}|${raw.externalId}`;
+  const normLoc = normalizeLocation({
+    city: features.city || raw.city,
+    district: features.district || raw.district,
+    address: features.address || raw.address,
+    title: features.title || raw.title,
+    mrtStation: features.mrtStation,
+    rawText: raw.rawText || '',
+    fallbackCity: raw.defaultCity || raw.city,
+    fallbackDistrict: raw.defaultDistrict || raw.district,
+  });
+
+  const city = normLoc.city || features.city || raw.city || '';
+  const district = normLoc.district || features.district || raw.district || '';
+  const address = normLoc.address || features.address || raw.address || `${city}${district}`;
+
+  const seed = `${city}|${district}|${address || raw.title}|${raw.externalId}`;
   const id = `rr_${crypto.createHash('sha1').update(seed).digest('hex').slice(0, 10)}`;
 
   return {
     id,
     title: features.title || raw.title || '未命名物件',
-    city: features.city || raw.city || '',
-    district: features.district || raw.district || '',
-    address: features.address || raw.address || `${raw.city || ''}${raw.district || ''}`,
+    city,
+    district,
+    address,
     rent: Number(features.rent || raw.rent || 0),
     previousRent: raw.previousRent || null,
     priceChanged: Boolean(raw.priceChanged),

@@ -1688,6 +1688,7 @@
             <button type="button" class="chip-toggle selected" data-platform="rakuya">樂屋網</button>
             <button type="button" class="chip-toggle selected" data-platform="ddroom">租租通</button>
             <button type="button" class="chip-toggle selected" data-platform="housefun">好房網</button>
+            <button type="button" class="chip-toggle selected" data-platform="fb">FB社團</button>
           </div>
           <div class="chip-grid" id="roomTypeChips">
             <button type="button" class="chip-toggle room-chip selected" data-room="獨立套房">獨立套房</button>
@@ -1964,6 +1965,7 @@
         rakuya: '樂屋網',
         ddroom: '租租通',
         housefun: '好房網',
+        fb: 'FB社團',
       };
 
       const state = {
@@ -1977,7 +1979,7 @@
           sort: 'score_desc',
           minRent: 1000,
           maxRent: 30000,
-          platforms: new Set(['591', 'rakuya', 'ddroom', 'housefun']),
+          platforms: new Set(['591', 'rakuya', 'ddroom', 'housefun', 'fb']),
           roomTypes: new Set(['獨立套房', '分租套房', '整層住家', '雅房', '其他']),
           bonusTags: new Set(),
           districts: new Set(),
@@ -2351,7 +2353,7 @@
         state.filters.sort = 'score_desc';
         state.filters.minRent = 1000;
         state.filters.maxRent = 30000;
-        state.filters.platforms = new Set(['591', 'rakuya', 'ddroom', 'housefun']);
+        state.filters.platforms = new Set(['591', 'rakuya', 'ddroom', 'housefun', 'fb']);
         state.filters.roomTypes = new Set(['獨立套房', '分租套房', '整層住家', '雅房', '其他']);
         state.filters.bonusTags = new Set();
         state.filters.districts = new Set();

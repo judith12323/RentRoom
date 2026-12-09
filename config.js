@@ -56,7 +56,7 @@ const config = {
     initMaxPagesPerCity: 30, // 模式 A (--init) 每縣市最大翻頁上限
     updateMaxPagesPerCity: 8, // 模式 B (--update) 每縣市最大翻頁上限
     consecutiveSeenStopThreshold: 5, // 日常增量連續遇到 N 筆未異動舊物件即停止翻頁
-    enabledPlatforms: ['591', 'rakuya', 'ddroom', 'housefun'],
+    enabledPlatforms: ['591', 'rakuya', 'ddroom', 'housefun', 'fb'],
   },
 
   // === 3. 預算與房型設定（不主動排除任何房型、樓層或身分，僅供 AI / 規則提取特徵標籤）===

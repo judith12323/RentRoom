@@ -24,9 +24,10 @@ import {
 } from './browser_helper.js';
 import {
   buildStructuredListing,
-  deduplicateCrossPlatform,
   extractListingFeatures,
 } from '../utils/ai_filter.js';
+import { normalizeLocation } from '../utils/location_normalizer.js';
+import { mergeAndSaveListings } from '../utils/listings_store.js';
 
 const PLATFORM = '591';
 const BASE_URL = 'https://rent.591.com.tw';
@@ -133,19 +134,23 @@ export function parse591SsrHtml(html, city) {
     const floorMatch = homeText.match(/(頂樓加蓋|B\d\/\d+F|\d+F\/\d+F|整棟|地下室)/i);
     const floorText = floorMatch ? floorMatch[1] : '未標註';
 
-    // 行政區與地址（house-place 區塊，並以封面圖 alt 屬性作為備援）
+    // 行政區與地址（house-place 區塊，並以封面圖 alt 屬性作為備援；嚴格對應雙北 41 正式行政區）
     const placeRow =
       cardHtml.match(/<i class="[^"]*house-place[^"]*"[^>]*><\/i>([\s\S]*?)<\/div>\s*(?:<div|<\/div>)/i)?.[1] ||
       '';
     const imgAlt = cardHtml.match(/<img[^>]*alt="([^"]+)"/i)?.[1] || '';
     const altPlaceMatch = imgAlt.match(/([\u4e00-\u9fa5]{2,3}區[-－][^\s]+)/);
     const placeText = stripHtml(placeRow) || (altPlaceMatch ? altPlaceMatch[1] : '');
-    const distMatch = placeText.match(/([\u4e00-\u9fa5]{2,3}區)/);
-    const district = distMatch ? distMatch[1].replace(/臺/g, '台') : '';
-    const cleanRoad = placeText.replace(/^[\u4e00-\u9fa5]{2,3}區[-－\s]*/, '').trim();
-    const address = placeText
-      ? `${city}${district}${cleanRoad}`
-      : `${city}${district}`;
+    const normLoc = normalizeLocation({
+      city,
+      address: placeText,
+      title,
+      rawText: `${placeText} ${imgAlt}`,
+      fallbackCity: city,
+    });
+    const resolvedCity = normLoc.city || city;
+    const district = normLoc.district || '';
+    const address = normLoc.address || `${resolvedCity}${district}`;
 
     // 捷運資訊（house-metro 區塊）
     const metroRow =
@@ -192,7 +197,7 @@ export function parse591SsrHtml(html, city) {
       platformLabel: '591',
       url,
       title,
-      city,
+      city: resolvedCity,
       district,
       address,
       rent,
@@ -217,17 +222,10 @@ export function parse591SsrHtml(html, city) {
   return items;
 }
 
-// 雙北租屋主力行政區（--by-district 模式下每區各抓完整頁數，避免單區房源過少）
-const MAJOR_DISTRICTS = {
-  台北市: [
-    '中正區', '大同區', '中山區', '松山區', '大安區', '萬華區',
-    '信義區', '士林區', '北投區', '內湖區', '南港區', '文山區',
-  ],
-  新北市: [
-    '板橋區', '三重區', '中和區', '永和區', '新莊區', '新店區',
-    '土城區', '蘆洲區', '樹林區', '汐止區', '三峽區', '淡水區',
-    '五股區', '泰山區', '林口區', '鶯歌區',
-  ],
+// 雙北完整 41 行政區（含新北外圍 13 個稀缺區，--by-district 模式下每區皆逐區抓取）
+const ALL_DISTRICTS = {
+  台北市: [...config.districts['台北市']],
+  新北市: [...config.districts['新北市']],
 };
 
 /**
@@ -262,7 +260,7 @@ export async function fetch591({
     const regionConf = REGION_CODES_591[city];
     if (!regionConf) continue;
     if (byDistrict) {
-      const dists = (MAJOR_DISTRICTS[city] || config.districts[city] || []).filter((d) =>
+      const dists = (ALL_DISTRICTS[city] || config.districts[city] || []).filter((d) =>
         (config.districts[city] || []).includes(d),
       );
       for (const dist of dists) {
@@ -367,101 +365,19 @@ export async function fetch591({
  * 將抓取結果執行特徵提取，並與既有 180 天存量合併（避免每小時排程覆蓋掉先前抓過的物件）
  */
 function saveOutputs(rawItems, mode, rootDir = process.cwd()) {
-  const listingsPath = path.resolve(rootDir, config.paths.listingsFile);
-  const docsListingsPath = path.resolve(rootDir, 'docs/data/listings.json');
-  const seenPath = path.resolve(rootDir, config.paths.seenFile);
-
-  let existingListings = [];
-  let existingSeen = {};
-  if (mode !== 'init') {
-    try {
-      if (fs.existsSync(listingsPath)) {
-        existingListings = JSON.parse(fs.readFileSync(listingsPath, 'utf-8')).listings || [];
-      }
-      if (fs.existsSync(seenPath)) {
-        existingSeen = JSON.parse(fs.readFileSync(seenPath, 'utf-8')).entries || {};
-      }
-    } catch {
-      existingListings = [];
-      existingSeen = {};
-    }
-  }
-
   const structured = rawItems.map((raw) => {
     const features = extractListingFeatures(raw);
     return buildStructuredListing(raw, features);
   });
 
-  // 合併既有 180 天存量與本次新物件，並依 AI 評估分數高→低排序（每區優先保留高分前 150 筆，確保每主力區 ≥100 筆高分精選）
-  const mergedAll = deduplicateCrossPlatform([...structured, ...existingListings]);
-  const valid = mergedAll.filter(
-    (item) =>
-      isWithinWindow(item.updatedAt, config.windowDays) &&
-      item.rent >= config.filters.minRent &&
-      item.rent <= config.filters.maxRent,
-  );
-
-  // 全域先依 AI 分數高→低、同分依最新更新排序
-  valid.sort((a, b) => {
-    const scoreDiff = (b.aiScore || 0) - (a.aiScore || 0);
-    if (scoreDiff !== 0) return scoreDiff;
-    return new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime();
-  });
-
-  // 逐區高分優先保留（每區保留最高分前 150 筆，控制檔案精實同時確保每區超過 100 筆）
-  const perDistrictLimit = 150;
-  const distBuckets = new Map();
-  const merged = [];
-  for (const item of valid) {
-    const key = `${item.city}:${item.district || '其他'}`;
-    const cnt = distBuckets.get(key) || 0;
-    if (cnt < perDistrictLimit) {
-      distBuckets.set(key, cnt + 1);
-      merged.push(item);
-    }
-  }
-
-  const nowIso = new Date().toISOString();
-  const seenEntries = { ...existingSeen };
-  for (const raw of rawItems) {
-    seenEntries[raw.uniqueKey] = {
-      platform: raw.platform,
-      externalId: raw.externalId,
-      rent: raw.rent,
-      hash: raw.hash,
-      updatedAt: raw.updatedAt,
-      lastSeenAt: nowIso,
-      passed: true,
-    };
-  }
-
-  const listingsPayload = {
-    meta: {
-      generatedAt: nowIso,
-      mode: `591_LIVE_${mode.toUpperCase()}`,
-      windowDays: config.windowDays,
-      minRent: config.filters.minRent,
-      maxRent: config.filters.maxRent,
-      totalCount: merged.length,
-    },
-    listings: merged,
-  };
-
-  const seenPayload = {
-    updatedAt: nowIso,
+  return mergeAndSaveListings({
+    structuredItems: structured,
+    rawItemsForSeen: rawItems,
     mode,
-    totalSeen: Object.keys(seenEntries).length,
-    entries: seenEntries,
-  };
-
-  fs.mkdirSync(path.dirname(listingsPath), { recursive: true });
-  fs.mkdirSync(path.dirname(docsListingsPath), { recursive: true });
-  // docs/data/listings.json 採緊湊 JSON 格式加速 GitHub Pages 載入
-  fs.writeFileSync(listingsPath, JSON.stringify(listingsPayload, null, 2), 'utf-8');
-  fs.writeFileSync(docsListingsPath, JSON.stringify(listingsPayload), 'utf-8');
-  fs.writeFileSync(seenPath, JSON.stringify(seenPayload, null, 2), 'utf-8');
-
-  return { merged, listingsPath, seenPath };
+    metaMode: `591_LIVE_${mode.toUpperCase()}`,
+    replaceExisting: mode === 'init',
+    rootDir,
+  });
 }
 
 // CLI 直接執行入口
