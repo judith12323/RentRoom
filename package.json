@@ -19,6 +19,8 @@
     "scrape:fb": "node scrapers/fetch_fb_local.js",
     "scrape:fb:sync": "node scrapers/fetch_fb_local.js --sync-groups",
     "scrape:fb:sparse": "node scrapers/fetch_fb_local.js --sparse-only",
+    "schedule:fb:install": "powershell -ExecutionPolicy Bypass -File scripts/register_fb_schedule.ps1",
+    "schedule:fb:remove": "powershell -ExecutionPolicy Bypass -File scripts/register_fb_schedule.ps1 -Unregister",
     "normalize:districts": "node utils/location_normalizer.js"
   },
   "dependencies": {

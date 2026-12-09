@@ -532,6 +532,20 @@ export function deduplicateCrossPlatform(listings = []) {
       ),
     );
 
+    // 1b. 同為 FB 社團跨社團重複貼文折疊（同區 + 同租金 + 同標題視為同一物件，合併多個社團連結）
+    if (!existing && incomingSrc?.platform === 'fb') {
+      const cleanTitle = (item.title || '').replace(/\s+/g, '');
+      if (cleanTitle.length >= 8) {
+        existing = merged.find(
+          (m) =>
+            (m.sources || []).some((s) => s.platform === 'fb') &&
+            m.district === item.district &&
+            m.rent === item.rent &&
+            (m.title || '').replace(/\s+/g, '') === cleanTitle,
+        );
+      }
+    }
+
     // 2. 跨平台同源比對（不同平台：例如 591 + 租租通 + FB社團）
     if (!existing && incomingSrc) {
       existing = merged.find((m) => {

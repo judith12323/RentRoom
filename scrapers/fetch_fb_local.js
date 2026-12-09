@@ -331,8 +331,9 @@ async function isLoginOrCheckpointPage(page) {
 
 /**
  * 自動前往 https://www.facebook.com/groups/joins/ 匯入已加入的租屋相關社團至 fb_groups.json
+ * 可傳入既有 BrowserContext 共用同一瀏覽器視窗，避免連續開啟兩次 Chrome。
  */
-export async function syncJoinedFbGroups({ rootDir = process.cwd() } = {}) {
+export async function syncJoinedFbGroups({ rootDir = process.cwd(), existingContext = null } = {}) {
   const fbConf = loadFbConfig(rootDir);
 
   console.log('\n=== 啟動 FB 已加入社團自動匯入 (--sync-groups) ===');
@@ -340,7 +341,8 @@ export async function syncJoinedFbGroups({ rootDir = process.cwd() } = {}) {
   console.log(`   Profile Directory: ${fbConf.profileDirectory}`);
   console.log(`   目標頁面         : ${FB_JOINS_URL}\n`);
 
-  const context = await openChromeProfileContext(fbConf);
+  const ownContext = !existingContext;
+  const context = existingContext || (await openChromeProfileContext(fbConf));
   let allJoined = [];
 
   try {
@@ -412,7 +414,9 @@ export async function syncJoinedFbGroups({ rootDir = process.cwd() } = {}) {
       await randomDelay(2200, 3800);
     }
   } finally {
-    await context.close();
+    if (ownContext) {
+      await context.close();
+    }
   }
 
   const matched = [];
@@ -542,70 +546,132 @@ function parseFbTimestamp(rawText = '', now = new Date()) {
 }
 
 /**
- * 嘗試展開頁面中折疊的「查看更多 / See more」貼文內容
+ * 嘗試展開目前可視範圍內折疊的「查看更多 / 顯示更多 / See more」貼文內容
  */
 async function expandSeeMoreButtons(page) {
-  await page.evaluate(() => {
-    const candidates = Array.from(document.querySelectorAll('div[role="button"], span[role="button"]'));
-    for (const el of candidates) {
-      const txt = (el.textContent || '').trim();
-      if (txt === '查看更多' || txt === '顯示更多' || txt === 'See more') {
-        try {
-          el.click();
-        } catch {
-          // 忽略點擊失敗
+  const clicked = await page
+    .evaluate(() => {
+      let count = 0;
+      const feedRoot = document.querySelector('[role="feed"]') || document;
+      const candidates = Array.from(feedRoot.querySelectorAll('div[role="button"], span[role="button"]'));
+      for (const el of candidates) {
+        // 不點留言區的「查看更多」
+        if (el.closest('[role="article"]')) continue;
+        const txt = (el.textContent || '').trim();
+        if (txt === '查看更多' || txt === '顯示更多' || txt === 'See more') {
+          const rect = el.getBoundingClientRect();
+          if (rect.top >= -200 && rect.bottom <= window.innerHeight + 300) {
+            try {
+              el.click();
+              count += 1;
+            } catch {
+              // 忽略點擊失敗
+            }
+          }
         }
       }
-    }
-  }).catch(() => null);
+      return count;
+    })
+    .catch(() => 0);
+
+  if (clicked > 0) {
+    await new Promise((r) => setTimeout(r, 700));
+  }
 }
 
 /**
- * 從目前載入的 FB 社團 DOM 中擷取貼文內容、發布時間、貼文網址與封面圖
+ * 從目前可視的 FB 社團 [role="feed"] > div 主貼文卡片擷取貼文內容、發布時間、貼文網址與封面圖
+ * （Facebook 2025/2026 Comet DOM 將主貼文放在 [role="feed"] 的直接子 div，而 [role="article"] 多用於留言）
  */
 async function extractGroupPosts(page, group) {
   return page.evaluate((groupInfo) => {
-    const feedRoot = document.querySelector('[role="feed"]') || document;
-    const articles = Array.from(feedRoot.querySelectorAll('[role="article"]'));
+    const feedRoot = document.querySelector('[role="feed"]');
+    const cards = feedRoot
+      ? Array.from(feedRoot.children)
+      : Array.from(document.querySelectorAll('[role="article"]'));
+
+    const groupSlugMatch = (groupInfo.url || '').match(/\/groups\/([^/?#]+)/i);
+    const groupSlug = groupSlugMatch ? groupSlugMatch[1] : '';
+
     const posts = [];
     const seenKeys = new Set();
 
-    for (const article of articles) {
-      if (article.parentElement && article.parentElement.closest('[role="article"]')) {
-        continue;
+    for (const card of cards) {
+      // 略過排序列或空白虛擬化佔位容器
+      const rawCardText = (card.innerText || '').trim();
+      if (!rawCardText || rawCardText.length < 25) continue;
+
+      // 1. 擷取主貼文內文（排除留言區 [role="article"] 內部文字）
+      const msgEls = Array.from(
+        card.querySelectorAll('[data-ad-preview="message"], [data-ad-comet-preview="message"]'),
+      ).filter((el) => !el.closest('[role="article"]'));
+
+      let bodyLines = msgEls
+        .map((el) => (el.innerText || el.textContent || '').trim())
+        .filter(Boolean);
+
+      if (bodyLines.join('\n').length < 20) {
+        const dirAutos = Array.from(card.querySelectorAll('div[dir="auto"]'))
+          .filter((el) => !el.closest('[role="article"]'))
+          .map((el) => (el.innerText || '').trim())
+          .filter(
+            (t) =>
+              t.length >= 10 &&
+              !/^(Facebook\s*)+$/i.test(t) &&
+              !/^(讚|留言|分享|查看更多|顯示更多|撰寫留言|所有留言|最相關|最新動態|社團動態消息排序方式)/.test(t),
+          );
+        bodyLines = [...new Set(dirAutos)];
       }
 
-      const links = Array.from(article.querySelectorAll('a[href]'));
+      // 去除彼此包含的重複子區塊，保留最完整的段落
+      const dedupLines = [];
+      for (const line of bodyLines) {
+        const cleaned = line.replace(/(?:…|\.\.\.)?\s*(?:查看更多|顯示更多|See more)\s*$/g, '').trim();
+        if (cleaned.length < 10) continue;
+        if (dedupLines.some((existing) => existing.includes(cleaned))) continue;
+        dedupLines.push(cleaned);
+      }
+
+      const bodyText = dedupLines.join('\n').trim();
+      if (!bodyText || bodyText.length < 20) continue;
+
+      // 2. 擷取貼文網址與 postId（支援直接 permalink、留言連結反推主貼文、相簿 pcb/gm ID、商品刊登）
+      const links = Array.from(card.querySelectorAll('a[href]'));
+      let postId = '';
       let postUrl = '';
       let publishedText = '';
 
       for (const a of links) {
         const href = a.getAttribute('href') || '';
-        const isPermalink =
-          /\/groups\/[^/]+\/(?:posts|permalink)\/\d+/i.test(href) ||
-          /multi_permalinks=\d+/i.test(href) ||
-          /story_fbid=\d+/i.test(href) ||
-          /\/permalink\.php\?/i.test(href);
-
-        if (isPermalink) {
-          try {
-            const u = new URL(href, location.origin);
-            u.searchParams.delete('__cft__[0]');
-            u.searchParams.delete('__tn__');
-            postUrl = u.toString();
-          } catch {
-            postUrl = href;
+        const directPost = href.match(/\/groups\/([^/?#]+)\/(?:posts|permalink)\/(\d+)/i);
+        if (directPost) {
+          postId = directPost[2];
+          postUrl = `https://www.facebook.com/groups/${directPost[1]}/posts/${postId}/`;
+          // 僅當非留言連結時取該連結的時間文字
+          if (!/comment_id=/i.test(href)) {
+            const label = (a.getAttribute('aria-label') || a.textContent || '').trim();
+            if (label && label.length <= 35 && !/^Facebook$/i.test(label)) {
+              publishedText = label;
+            }
+            break;
           }
-          const label = (a.getAttribute('aria-label') || a.textContent || '').trim();
-          if (label && label.length <= 40) {
-            publishedText = label;
-          }
-          break;
+        }
+        const commerce = href.match(/\/commerce\/listing\/(\d+)/i);
+        if (!postId && commerce) {
+          postId = commerce[1];
+          postUrl = `https://www.facebook.com/commerce/listing/${postId}/`;
+        }
+        const pcbMatch = href.match(/(?:pcb|gm)\.(\d{10,20})/i);
+        if (!postId && pcbMatch && groupSlug) {
+          postId = pcbMatch[1];
+          postUrl = `https://www.facebook.com/groups/${groupSlug}/posts/${postId}/`;
         }
       }
 
+      // 3. 嘗試找發布時間（排除留言內 [role="article"] 的時間）
       if (!publishedText) {
         for (const a of links) {
+          if (a.closest('[role="article"]')) continue;
           const txt = (a.getAttribute('aria-label') || a.textContent || '').trim();
           if (
             /^(\d+\s*(?:分鐘|小時|天|週|周)|剛剛|昨天|昨日|\d{1,2}月\d{1,2}日|\d{4}年\d{1,2}月\d{1,2}日|\d+[mhdw]|Just now|Yesterday)/i.test(
@@ -618,26 +684,11 @@ async function extractGroupPosts(page, group) {
         }
       }
 
-      const messageEls = Array.from(
-        article.querySelectorAll('[data-ad-preview="message"], [data-ad-comet-preview="message"]'),
-      );
-      let bodyText = messageEls
-        .map((el) => (el.innerText || el.textContent || '').trim())
-        .filter(Boolean)
-        .join('\n')
-        .trim();
-
-      if (bodyText.length < 25) {
-        const dirAutos = Array.from(article.querySelectorAll('div[dir="auto"]'))
-          .map((el) => (el.innerText || '').trim())
-          .filter((t) => t.length >= 12 && !/^(讚|留言|分享|查看更多|顯示更多|撰寫留言|所有留言)/.test(t));
-        bodyText = [...new Set(dirAutos)].join('\n').trim();
-      }
-
-      if (!bodyText || bodyText.length < 20) continue;
-
+      // 4. 擷取第一張貼文照片（排除留言與頭貼小圖）
       let imageUrl = '';
-      const imgs = Array.from(article.querySelectorAll('img[src*="scontent"]'));
+      const imgs = Array.from(card.querySelectorAll('img[src*="scontent"]')).filter(
+        (img) => !img.closest('[role="article"]'),
+      );
       for (const img of imgs) {
         const w = img.naturalWidth || img.width || 0;
         const h = img.naturalHeight || img.height || 0;
@@ -647,16 +698,12 @@ async function extractGroupPosts(page, group) {
         }
       }
 
-      const idMatch =
-        postUrl.match(/\/(?:posts|permalink)\/(\d+)/i) ||
-        postUrl.match(/multi_permalinks=(\d+)/i) ||
-        postUrl.match(/story_fbid=(\d+)/i);
-      const dedupKey = idMatch ? idMatch[1] : bodyText.slice(0, 120);
+      const dedupKey = postId || bodyText.replace(/\s+/g, '').slice(0, 100);
       if (seenKeys.has(dedupKey)) continue;
       seenKeys.add(dedupKey);
 
       posts.push({
-        postId: idMatch ? idMatch[1] : '',
+        postId,
         url: postUrl || groupInfo.url,
         publishedText: publishedText || '近期發布',
         bodyText: bodyText.slice(0, 2000),
@@ -744,33 +791,18 @@ function buildRawFbItem(post, group) {
 
 /**
  * 執行本地端 FB 社團貼文抓取（使用本機 Chrome Persistent Context）
+ * 預設每次抓取前皆會先共用同一個瀏覽器視窗掃描 /groups/joins/，自動匯入您新加入的租屋社團（可加 --no-sync 跳過）。
  */
 export async function fetchFbLocal({
   sparseOnly = false,
   force = false,
   dryRun = false,
-  autoSyncIfEmpty = true,
+  syncBeforeScrape = true,
   rootDir = process.cwd(),
 } = {}) {
   let fbConf = loadFbConfig(rootDir);
 
-  // 若 fb_groups.json 尚未填入任何社團網址，自動先執行一次 --sync-groups 匯入已加入社團
-  if (fbConf.groups.length === 0 && autoSyncIfEmpty) {
-    console.log('ℹ 偵測到 fb_groups.json 尚無已填社團網址，自動先同步您已加入的 FB 租屋社團...');
-    await syncJoinedFbGroups({ rootDir });
-    fbConf = loadFbConfig(rootDir);
-  }
-
-  const targetGroups = sparseOnly
-    ? fbConf.groups.filter((g) => g.priority === 'sparse')
-    : fbConf.groups;
-
-  if (targetGroups.length === 0) {
-    console.log('ℹ fb_groups.json 目前沒有符合條件的啟用社團網址，本次不執行貼文抓取。');
-    return { fetchedRaw: 0, passedCount: 0, rejectedCount: 0, mergedCount: 0 };
-  }
-
-  console.log(`\n=== 啟動本地 FB 租屋社團抓取（目標社團：${targetGroups.length} 個）===`);
+  console.log(`\n=== 啟動本地 FB 租屋社團抓取（自動同步新社團：${syncBeforeScrape ? '開啟' : '關閉'}）===`);
   console.log(`   Chrome User Data : ${fbConf.userDataDir}`);
   console.log(`   Profile Directory: ${fbConf.profileDirectory}`);
   console.log(
@@ -782,6 +814,25 @@ export async function fetchFbLocal({
   const rawCollected = [];
 
   try {
+    if (syncBeforeScrape || fbConf.groups.length === 0) {
+      try {
+        await syncJoinedFbGroups({ rootDir, existingContext: context });
+        fbConf = loadFbConfig(rootDir);
+      } catch (err) {
+        console.warn(`⚠ [FB] 同步已加入社團失敗（沿用現有 fb_groups.json 繼續）：${err.message}`);
+      }
+    }
+
+    const targetGroups = sparseOnly
+      ? fbConf.groups.filter((g) => g.priority === 'sparse')
+      : fbConf.groups;
+
+    if (targetGroups.length === 0) {
+      console.log('ℹ fb_groups.json 目前沒有符合條件的啟用社團網址，本次不執行貼文抓取。');
+      return { fetchedRaw: 0, passedCount: 0, rejectedCount: 0, mergedCount: 0 };
+    }
+
+    console.log(`\n[FB] 準備開始抓取 ${targetGroups.length} 個社團最新貼文...`);
     const page = context.pages()[0] || (await context.newPage());
     page.setDefaultTimeout(config.scraper.navigationTimeoutMs);
 
@@ -795,9 +846,13 @@ export async function fetchFbLocal({
         console.log(`[FB] 切換下一個社團前隨機等待 ${(waitMs / 1000).toFixed(1)} 秒...`);
       }
 
-      console.log(`[FB:${group.city}${group.district || '跨區'}] 開啟社團「${group.name}」：${group.url}`);
-      await page.goto(group.url, { waitUntil: 'domcontentloaded' });
-      await randomDelay(2500, 4000);
+      const targetUrl = group.url.includes('?')
+        ? group.url
+        : `${group.url.replace(/\/?$/, '/')}?sorting_setting=CHRONOLOGICAL`;
+
+      console.log(`[FB:${group.city}${group.district || '跨區'}] 開啟社團「${group.name}」：${targetUrl}`);
+      await page.goto(targetUrl, { waitUntil: 'domcontentloaded' });
+      await randomDelay(3000, 4500);
 
       if (await isLoginOrCheckpointPage(page)) {
         console.warn(
@@ -810,18 +865,34 @@ export async function fetchFbLocal({
       const scrollTimes =
         Math.floor(Math.random() * (maxScrolls - minScrolls + 1)) + minScrolls;
 
-      for (let s = 1; s <= scrollTimes; s++) {
+      // Facebook 動態流有虛擬化回收機制，必須在「每次滾動後」立即展開並累計擷取可視貼文
+      const groupPostsMap = new Map();
+      const collectVisible = async () => {
         await expandSeeMoreButtons(page);
+        const batch = await extractGroupPosts(page, group);
+        for (const p of batch) {
+          const k = p.postId || p.bodyText.replace(/\s+/g, '').slice(0, 100);
+          const prev = groupPostsMap.get(k);
+          if (!prev || p.bodyText.length > prev.bodyText.length || (!prev.postId && p.postId)) {
+            groupPostsMap.set(k, p);
+          }
+        }
+      };
+
+      await collectVisible();
+      for (let s = 1; s <= scrollTimes; s++) {
         await page.evaluate(() => {
-          window.scrollBy({ top: Math.floor(window.innerHeight * 0.9), behavior: 'smooth' });
+          window.scrollBy({ top: Math.floor(window.innerHeight * 0.95), behavior: 'smooth' });
         });
         const waited = await randomDelay(delayMinMs, delayMaxMs);
-        console.log(`   ↳ 第 ${s}/${scrollTimes} 次向下滾動完成（等待 ${(waited / 1000).toFixed(1)}s）`);
+        await collectVisible();
+        console.log(
+          `   ↳ 第 ${s}/${scrollTimes} 次向下滾動完成（等待 ${(waited / 1000).toFixed(1)}s，累計擷取 ${groupPostsMap.size} 則主貼文）`,
+        );
       }
 
-      await expandSeeMoreButtons(page);
-      const posts = await extractGroupPosts(page, group);
-      console.log(`   ↳ 頁面擷取到 ${posts.length} 則貼文`);
+      const posts = [...groupPostsMap.values()];
+      console.log(`   ↳ 本社團共擷取到 ${posts.length} 則主貼文`);
 
       let skippedSeen = 0;
       for (const post of posts) {
@@ -920,13 +991,14 @@ const isDirect =
 
 if (isDirect) {
   const syncOnly = process.argv.includes('--sync-groups');
+  const noSync = process.argv.includes('--no-sync');
   const sparseOnly = process.argv.includes('--sparse-only');
   const force = process.argv.includes('--force');
   const dryRun = process.argv.includes('--dry-run');
 
   const runner = syncOnly
     ? syncJoinedFbGroups()
-    : fetchFbLocal({ sparseOnly, force, dryRun });
+    : fetchFbLocal({ sparseOnly, force, dryRun, syncBeforeScrape: !noSync });
 
   runner.catch((err) => {
     console.error('❌ [FB] 執行失敗：', err.message);
