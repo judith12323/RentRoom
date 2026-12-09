@@ -1,8 +1,8 @@
 {
   "_comment": "請填入您已手動加入的雙北 FB 租屋社團網址（url 為空字串的項目會自動略過）。同一個行政區若有多個社團，可填入 urls 陣列或直接複製一筆物件。",
   "chromeProfile": {
-    "userDataDir": "C:\\Users\\judyj\\AppData\\Local\\Google\\Chrome\\User Data",
-    "profileDirectory": "Profile 5"
+    "userDataDir": "data/fb_profile",
+    "profileDirectory": "Default"
   },
   "scrollSettings": {
     "minScrolls": 4,
@@ -11,48 +11,391 @@
     "delayMaxMs": 6000
   },
   "groups": [
-    { "city": "新北市", "district": "石碇區", "priority": "sparse", "name": "新北石碇租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "坪林區", "priority": "sparse", "name": "新北坪林租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "石門區", "priority": "sparse", "name": "新北石門租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "八里區", "priority": "sparse", "name": "新北八里租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "平溪區", "priority": "sparse", "name": "新北平溪租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "雙溪區", "priority": "sparse", "name": "新北雙溪租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "貢寮區", "priority": "sparse", "name": "新北貢寮租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "烏來區", "priority": "sparse", "name": "新北烏來租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "瑞芳區", "priority": "sparse", "name": "新北瑞芳租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "深坑區", "priority": "sparse", "name": "新北深坑租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "三芝區", "priority": "sparse", "name": "新北三芝租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "金山區", "priority": "sparse", "name": "新北金山租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "萬里區", "priority": "sparse", "name": "新北萬里租屋社團", "url": "", "enabled": true },
-
-    { "city": "新北市", "district": "板橋區", "priority": "normal", "name": "新北板橋租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "三重區", "priority": "normal", "name": "新北三重租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "中和區", "priority": "normal", "name": "新北中和租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "永和區", "priority": "normal", "name": "新北永和租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "新莊區", "priority": "normal", "name": "新北新莊租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "新店區", "priority": "normal", "name": "新北新店租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "土城區", "priority": "normal", "name": "新北土城租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "蘆洲區", "priority": "normal", "name": "新北蘆洲租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "樹林區", "priority": "normal", "name": "新北樹林租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "汐止區", "priority": "normal", "name": "新北汐止租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "鶯歌區", "priority": "normal", "name": "新北鶯歌租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "三峽區", "priority": "normal", "name": "新北三峽租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "淡水區", "priority": "normal", "name": "新北淡水租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "五股區", "priority": "normal", "name": "新北五股租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "泰山區", "priority": "normal", "name": "新北泰山租屋社團", "url": "", "enabled": true },
-    { "city": "新北市", "district": "林口區", "priority": "normal", "name": "新北林口租屋社團", "url": "", "enabled": true },
-
-    { "city": "台北市", "district": "中正區", "priority": "normal", "name": "台北中正租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "大同區", "priority": "normal", "name": "台北大同租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "中山區", "priority": "normal", "name": "台北中山租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "松山區", "priority": "normal", "name": "台北松山租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "大安區", "priority": "normal", "name": "台北大安租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "萬華區", "priority": "normal", "name": "台北萬華租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "信義區", "priority": "normal", "name": "台北信義租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "士林區", "priority": "normal", "name": "台北士林租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "北投區", "priority": "normal", "name": "台北北投租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "內湖區", "priority": "normal", "name": "台北內湖租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "南港區", "priority": "normal", "name": "台北南港租屋社團", "url": "", "enabled": true },
-    { "city": "台北市", "district": "文山區", "priority": "normal", "name": "台北文山租屋社團", "url": "", "enabled": true }
-  ]
+    {
+      "city": "新北市",
+      "district": "石碇區",
+      "priority": "sparse",
+      "name": "新北石碇租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "坪林區",
+      "priority": "sparse",
+      "name": "新北坪林租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "石門區",
+      "priority": "sparse",
+      "name": "新北石門租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "八里區",
+      "priority": "sparse",
+      "name": "新北八里租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "平溪區",
+      "priority": "sparse",
+      "name": "新北平溪租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "雙溪區",
+      "priority": "sparse",
+      "name": "新北雙溪租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "貢寮區",
+      "priority": "sparse",
+      "name": "新北貢寮租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "烏來區",
+      "priority": "sparse",
+      "name": "新北烏來租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "瑞芳區",
+      "priority": "sparse",
+      "name": "新北瑞芳租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "深坑區",
+      "priority": "sparse",
+      "name": "新北深坑租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "三芝區",
+      "priority": "sparse",
+      "name": "新北三芝租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "金山區",
+      "priority": "sparse",
+      "name": "新北金山租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "萬里區",
+      "priority": "sparse",
+      "name": "新北萬里租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "板橋區",
+      "priority": "normal",
+      "name": "新北板橋租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "三重區",
+      "priority": "normal",
+      "name": "新北三重租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "中和區",
+      "priority": "normal",
+      "name": "新北中和租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "永和區",
+      "priority": "normal",
+      "name": "新北永和租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "新莊區",
+      "priority": "normal",
+      "name": "新北新莊租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "新店區",
+      "priority": "normal",
+      "name": "新北新店租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "土城區",
+      "priority": "normal",
+      "name": "新北土城租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "蘆洲區",
+      "priority": "normal",
+      "name": "新北蘆洲租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "樹林區",
+      "priority": "normal",
+      "name": "新北樹林租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "汐止區",
+      "priority": "normal",
+      "name": "新北汐止租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "鶯歌區",
+      "priority": "normal",
+      "name": "新北鶯歌租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "三峽區",
+      "priority": "normal",
+      "name": "新北三峽租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "淡水區",
+      "priority": "normal",
+      "name": "八里.淡水 租屋好房東",
+      "enabled": true,
+      "urls": [
+        "https://www.facebook.com/groups/1581118651953977/",
+        "https://www.facebook.com/groups/466073980128024/",
+        "https://www.facebook.com/groups/2113625089103409/",
+        "https://www.facebook.com/groups/1120388168001094/",
+        "https://www.facebook.com/groups/jack168888/"
+      ]
+    },
+    {
+      "city": "新北市",
+      "district": "五股區",
+      "priority": "normal",
+      "name": "新北五股租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "泰山區",
+      "priority": "normal",
+      "name": "新北泰山租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "林口區",
+      "priority": "normal",
+      "name": "新北林口租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "中正區",
+      "priority": "normal",
+      "name": "台北中正租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "大同區",
+      "priority": "normal",
+      "name": "台北大同租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "中山區",
+      "priority": "normal",
+      "name": "台北中山租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "松山區",
+      "priority": "normal",
+      "name": "台北松山租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "大安區",
+      "priority": "normal",
+      "name": "台北大安租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "萬華區",
+      "priority": "normal",
+      "name": "中和、永和、板橋、萬華區，招租出租租屋資訊",
+      "url": "https://www.facebook.com/groups/227082894440964/",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "信義區",
+      "priority": "normal",
+      "name": "台北信義租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "士林區",
+      "priority": "normal",
+      "name": "台北士林租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "北投區",
+      "priority": "normal",
+      "name": "北投租屋好方便",
+      "enabled": true,
+      "urls": [
+        "https://www.facebook.com/groups/1660561107530680/",
+        "https://www.facebook.com/groups/588170939674863/"
+      ]
+    },
+    {
+      "city": "台北市",
+      "district": "內湖區",
+      "priority": "normal",
+      "name": "台北內湖租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "南港區",
+      "priority": "normal",
+      "name": "台北南港租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "文山區",
+      "priority": "normal",
+      "name": "台北文山租屋社團",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "",
+      "priority": "general",
+      "name": "台北租屋、出租專屬平台 2.0",
+      "url": "https://www.facebook.com/groups/459966811445588/",
+      "enabled": true
+    },
+    {
+      "city": "雙北",
+      "district": "",
+      "priority": "general",
+      "name": "雙北租屋｜台北租屋｜新北租屋｜寵物租屋｜出租求租合租平台",
+      "url": "https://www.facebook.com/groups/180047493384372/",
+      "enabled": true
+    },
+    {
+      "city": "雙北",
+      "district": "",
+      "priority": "general",
+      "name": "大台北找租出租屋",
+      "url": "https://www.facebook.com/groups/2032594816953477/",
+      "enabled": true
+    },
+    {
+      "city": "台北市",
+      "district": "",
+      "priority": "general",
+      "name": "台北租屋、出租專屬社團",
+      "url": "https://www.facebook.com/groups/464870710346711/",
+      "enabled": true
+    },
+    {
+      "city": "新北市",
+      "district": "",
+      "priority": "general",
+      "name": "新北市租屋網",
+      "url": "https://www.facebook.com/groups/456364951230694/",
+      "enabled": true
+    },
+    {
+      "city": "雙北",
+      "district": "",
+      "priority": "general",
+      "name": "大台北租屋網🌞房東盡量PO",
+      "url": "https://www.facebook.com/groups/305665579858865/",
+      "enabled": true
+    }
+  ],
+  "lastSyncedAt": "2026-12-09T15:17:23.620Z"
 }

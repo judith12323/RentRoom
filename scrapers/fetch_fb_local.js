@@ -131,7 +131,10 @@ export function loadFbConfig(rootDir = process.cwd()) {
     raw?.chromeProfile?.profileDirectory ||
     DEFAULT_PROFILE_DIR;
 
-  // 若使用者把完整路徑（含 Profile X）誤填到 userDataDir，自動安全拆分
+  // 若使用者把完整路徑（含 Profile X）誤填到 userDataDir，自動安全拆分並解析相對路徑
+  if (!path.isAbsolute(userDataDir)) {
+    userDataDir = path.resolve(rootDir, userDataDir);
+  }
   const baseName = path.basename(userDataDir);
   if (/^(?:Profile\s+\d+|Default)$/i.test(baseName)) {
     profileDirectory = baseName;
@@ -188,17 +191,36 @@ export function loadFbConfig(rootDir = process.cwd()) {
  */
 async function openChromeProfileContext(fbConf) {
   const { chromium } = await import('playwright');
+  const isDefaultSystemChromeDir = /\\AppData\\Local\\Google\\Chrome\\User Data\\?$/i.test(
+    fbConf.userDataDir,
+  );
+
+  console.log('[FB] 正在啟動 Chrome 瀏覽器...');
   try {
-    return await chromium.launchPersistentContext(fbConf.userDataDir, {
+    const context = await chromium.launchPersistentContext(fbConf.userDataDir, {
       channel: 'chrome',
       headless: false,
-      args: [`--profile-directory=${fbConf.profileDirectory}`],
+      timeout: 25000,
+      args: [
+        `--profile-directory=${fbConf.profileDirectory}`,
+        '--new-window',
+        '--window-position=100,60',
+        '--window-size=1280,860',
+      ],
       locale: 'zh-TW',
       timezoneId: 'Asia/Taipei',
-      viewport: { width: 1366, height: 900 },
+      viewport: null,
     });
+    console.log('[FB] Chrome 已就緒。');
+    return context;
   } catch (err) {
     const msg = String(err?.message || err);
+    if (/Timeout 25000ms exceeded/i.test(msg) && isDefaultSystemChromeDir) {
+      throw new Error(
+        `Chrome 啟動逾時：Chrome 136+ 官方安全政策已禁止 Playwright 直接連線系統預設目錄（${fbConf.userDataDir}）。\n` +
+          `請改將 .env 的 CHROME_USER_DATA_DIR 設為專案獨立目錄（例如：${path.resolve(process.cwd(), 'data/fb_profile')}）、CHROME_PROFILE_DIR=Default，並於首次開啟時手動登入一次 FB 即可。`,
+      );
+    }
     if (
       /SingletonLock|user data directory is already in use|Target page, context or browser has been closed|ProcessSingleton/i.test(
         msg,
@@ -292,6 +314,22 @@ async function extractJoinedGroupsFromPage(page) {
 }
 
 /**
+ * 偵測目前頁面是否處於未登入或安全驗證狀態（同時檢查網址與頁內登入表單 DOM）
+ */
+async function isLoginOrCheckpointPage(page) {
+  const url = page.url();
+  if (/\/login|\/checkpoint/i.test(url)) return true;
+  return page
+    .evaluate(() => {
+      const hasPassInput = Boolean(document.querySelector('input[type="password"], input[name="pass"]'));
+      const hasEmailInput = Boolean(document.querySelector('input[name="email"]'));
+      const hasLoginForm = Boolean(document.querySelector('form[action*="login"], button[name="login"]'));
+      return hasPassInput && (hasEmailInput || hasLoginForm);
+    })
+    .catch(() => false);
+}
+
+/**
  * 自動前往 https://www.facebook.com/groups/joins/ 匯入已加入的租屋相關社團至 fb_groups.json
  */
 export async function syncJoinedFbGroups({ rootDir = process.cwd() } = {}) {
@@ -308,15 +346,32 @@ export async function syncJoinedFbGroups({ rootDir = process.cwd() } = {}) {
   try {
     const page = context.pages()[0] || (await context.newPage());
     page.setDefaultTimeout(config.scraper.navigationTimeoutMs);
+    await page.bringToFront().catch(() => null);
 
     await page.goto(FB_JOINS_URL, { waitUntil: 'domcontentloaded' });
+    await page.bringToFront().catch(() => null);
     await randomDelay(3000, 4500);
 
-    const currentUrl = page.url();
-    if (/\/login|\/checkpoint/i.test(currentUrl)) {
-      throw new Error(
-        `偵測到 Facebook 登入或安全驗證頁（${currentUrl}），請先手動在 Chrome ${fbConf.profileDirectory} 登入後再執行。`,
+    if (await isLoginOrCheckpointPage(page)) {
+      console.log(
+        `⚠ 偵測到尚未登入 Facebook（${page.url()}）。請直接在開啟的 Chrome 視窗中手動完成登入，登入後腳本會自動繼續（最多等待 5 分鐘）...`,
       );
+      const deadline = Date.now() + 300_000;
+      while (Date.now() < deadline) {
+        await new Promise((r) => setTimeout(r, 3000));
+        if (!(await isLoginOrCheckpointPage(page)) && /facebook\.com/i.test(page.url())) {
+          console.log('✅ 偵測到登入完成！準備自動掃描已加入社團清單...');
+          await randomDelay(2500, 3500);
+          break;
+        }
+      }
+      if (await isLoginOrCheckpointPage(page)) {
+        throw new Error('等待手動登入逾時（5 分鐘），請完成登入後再重試 --sync-groups。');
+      }
+      if (!/\/groups\/joins/i.test(page.url())) {
+        await page.goto(FB_JOINS_URL, { waitUntil: 'domcontentloaded' });
+        await randomDelay(3000, 4500);
+      }
     }
 
     let prevCount = 0;
@@ -744,10 +799,9 @@ export async function fetchFbLocal({
       await page.goto(group.url, { waitUntil: 'domcontentloaded' });
       await randomDelay(2500, 4000);
 
-      const currentUrl = page.url();
-      if (/\/login|\/checkpoint/i.test(currentUrl)) {
+      if (await isLoginOrCheckpointPage(page)) {
         console.warn(
-          `⚠ [FB] 偵測到 Facebook 登入或安全驗證頁（${currentUrl}），請先手動在該 Chrome Profile 登入後再執行。本次中止抓取。`,
+          `⚠ [FB] 偵測到 Facebook 登入或安全驗證頁（${page.url()}），請先手動在該 Chrome Profile 登入後再執行。本次中止抓取。`,
         );
         break;
       }
