@@ -2,16 +2,18 @@
  * 本地端 Facebook 租屋社團抓取腳本（複用本機已登入的 Chrome Profile Session）
  *
  * 特色：
- * - 不包含任何自動登入或自動加社團邏輯，僅讀取您已手動加入的社團貼文
+ * - 不包含任何自動登入或自動加社團邏輯，僅讀取您已手動加入的社團與貼文
  * - 使用 Playwright launchPersistentContext 並依規範拆分 User Data 目錄與 --profile-directory=Profile X
- * - 讀取根目錄 fb_groups.json（含雙北 41 區預設行政區對照），每個社團隨機間隔 3~6 秒向下滾動 4~5 次
+ * - 支援 --sync-groups：自動開啟 https://www.facebook.com/groups/joins/ 匯入您已加入的雙北租屋社團至 fb_groups.json
+ * - 當 fb_groups.json 尚未填入任何網址時，執行抓貼文也會自動先同步已加入社團
  * - 呼叫專案現有 Gemini API（utils/ai_filter.js）過濾求租文、廣告文、已出租貼文，並轉為標準格式合併寫入 data/listings.json
  *
  * 使用前提醒：
  *   1. 請先關閉所有 Chrome 視窗（避免 Chrome 鎖定 User Data 目錄）
- *   2. 請確認 .env 已設定 GEMINI_API_KEY，並在 fb_groups.json 填入已加入的社團網址
+ *   2. 請確認 .env 已設定 CHROME_USER_DATA_DIR / CHROME_PROFILE_DIR 與 GEMINI_API_KEY
  *
  * 使用方式：
+ *   node scrapers/fetch_fb_local.js --sync-groups       # 自動從 FB 已加入社團頁匯入租屋社團至 fb_groups.json
  *   node scrapers/fetch_fb_local.js                     # 抓取 fb_groups.json 中所有已填網址的社團
  *   node scrapers/fetch_fb_local.js --sparse-only       # 僅抓取標記為 sparse 的 13 個稀缺區社團
  *   node scrapers/fetch_fb_local.js --force             # 忽略 seen.json 重新送 AI 分析
@@ -21,8 +23,26 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import config from '../config.js';
+import {
+  computeListingHash,
+  isWithinWindow,
+  loadSeenMap,
+  parseRelativeTime,
+  randomDelay,
+} from './browser_helper.js';
+import {
+  analyzeListingsBatch,
+  buildStructuredListing,
+} from '../utils/ai_filter.js';
+import {
+  DISTRICT_TO_CITY,
+  findOfficialDistrictInText,
+  normalizeListingLocation,
+  OFFICIAL_DISTRICTS,
+} from '../utils/location_normalizer.js';
+import { mergeAndSaveListings } from '../utils/listings_store.js';
 
-// 輕量載入專案根目錄 .env（不強依賴 dotenv 套件，即使尚未完整安裝也能讀取 GEMINI_API_KEY）
+// 輕量載入專案根目錄 .env（不強依賴 dotenv 套件，即使尚未完整安裝也能讀取環境變數）
 function loadLocalEnv(rootDir = process.cwd()) {
   const envPath = path.resolve(rootDir, '.env');
   if (!fs.existsSync(envPath)) return;
@@ -44,23 +64,51 @@ function loadLocalEnv(rootDir = process.cwd()) {
   }
 }
 loadLocalEnv();
-import {
-  computeListingHash,
-  isWithinWindow,
-  loadSeenMap,
-  parseRelativeTime,
-  randomDelay,
-} from './browser_helper.js';
-import {
-  analyzeListingsBatch,
-  buildStructuredListing,
-} from '../utils/ai_filter.js';
-import { normalizeListingLocation } from '../utils/location_normalizer.js';
-import { mergeAndSaveListings } from '../utils/listings_store.js';
 
 const PLATFORM = 'fb';
 const DEFAULT_USER_DATA_DIR = 'C:\\Users\\judyj\\AppData\\Local\\Google\\Chrome\\User Data';
 const DEFAULT_PROFILE_DIR = 'Profile 5';
+const FB_JOINS_URL = 'https://www.facebook.com/groups/joins/';
+
+const DISTRICT_STEM_REGEX = new RegExp(
+  OFFICIAL_DISTRICTS.map((d) => d.replace(/區$/, '')).join('|'),
+);
+
+/**
+ * 判斷社團名稱是否與雙北租屋／房屋／套房／雅房相關
+ */
+export function isRentalRelatedGroup(groupName = '') {
+  const name = String(groupName || '').replace(/臺/g, '台').trim();
+  if (!name) return false;
+
+  // 明確排除非租屋的買賣/純交友/純美食社團（除非同時含租屋字眼）
+  const hasRentalCore =
+    /租屋|租房|出租|招租|分租|合租|套房|雅房|找房|租賃|房東|房客|屋主自租|包租|代管|找室友|室友|社宅|社會住宅|租補|愛租|租屋網|租房子/.test(
+      name,
+    );
+  if (hasRentalCore) return true;
+
+  const hasHousingWord = /房屋|房子|住宅|公寓|華廈|不動產|好房/.test(name);
+  const hasTaipeiRegion = /雙北|台北|新北|大台北/.test(name) || DISTRICT_STEM_REGEX.test(name);
+  return hasHousingWord && hasTaipeiRegion;
+}
+
+/**
+ * 根據社團名稱推斷預設縣市與正式行政區
+ */
+export function inferGroupLocation(groupName = '') {
+  const name = String(groupName || '').replace(/臺/g, '台').trim();
+  const district = findOfficialDistrictInText(name);
+  if (district && DISTRICT_TO_CITY[district]) {
+    return { city: DISTRICT_TO_CITY[district], district };
+  }
+
+  const hasTaipei = /台北/.test(name) && !/大台北/.test(name);
+  const hasNewTaipei = /新北/.test(name);
+  if (hasTaipei && !hasNewTaipei) return { city: '台北市', district: '' };
+  if (hasNewTaipei && !hasTaipei) return { city: '新北市', district: '' };
+  return { city: '雙北', district: '' };
+}
 
 /**
  * 解析 fb_groups.json 設定檔，並將 Chrome Profile 路徑依 Playwright 規範正確拆分：
@@ -127,10 +175,281 @@ export function loadFbConfig(rootDir = process.cwd()) {
 
   return {
     configPath,
+    rawJson: raw,
     userDataDir,
     profileDirectory,
     scrollSettings,
     groups,
+  };
+}
+
+/**
+ * 共用啟動本機 Chrome Persistent Context（拆分 User Data 與 --profile-directory）
+ */
+async function openChromeProfileContext(fbConf) {
+  const { chromium } = await import('playwright');
+  try {
+    return await chromium.launchPersistentContext(fbConf.userDataDir, {
+      channel: 'chrome',
+      headless: false,
+      args: [`--profile-directory=${fbConf.profileDirectory}`],
+      locale: 'zh-TW',
+      timezoneId: 'Asia/Taipei',
+      viewport: { width: 1366, height: 900 },
+    });
+  } catch (err) {
+    const msg = String(err?.message || err);
+    if (
+      /SingletonLock|user data directory is already in use|Target page, context or browser has been closed|ProcessSingleton/i.test(
+        msg,
+      )
+    ) {
+      throw new Error(
+        `無法開啟 Chrome Profile（${fbConf.profileDirectory}），因 Chrome 正在使用同一個 User Data 目錄。請先「完全關閉所有 Chrome 視窗」（含右下角系統匣常駐 Chrome）後再執行。\n原始錯誤：${msg}`,
+      );
+    }
+    throw err;
+  }
+}
+
+/**
+ * 從 https://www.facebook.com/groups/joins/ 頁面擷取所有已加入的社團名稱與標準網址
+ */
+async function extractJoinedGroupsFromPage(page) {
+  return page.evaluate(() => {
+    const RESERVED = new Set([
+      'feed', 'discover', 'joins', 'create', 'notifications',
+      'search', 'browse', 'pending', 'category', 'your_groups', 'manage',
+    ]);
+    const GENERIC_LABELS = /^(查看社團|檢視社團|view group|已加入|joined|造訪社團|visit group|管理|manage|更多|more)$/i;
+
+    const bySlug = new Map();
+    const links = Array.from(document.querySelectorAll('a[href*="/groups/"]'));
+
+    for (const a of links) {
+      const rawHref = a.getAttribute('href') || '';
+      let pathname = '';
+      try {
+        pathname = new URL(rawHref, location.origin).pathname;
+      } catch {
+        continue;
+      }
+
+      const match = pathname.match(/^\/groups\/([^/?#]+)\/?$/);
+      if (!match) continue;
+      const slug = match[1];
+      if (!slug || RESERVED.has(slug.toLowerCase())) continue;
+
+      const canonicalUrl = `https://www.facebook.com/groups/${slug}/`;
+
+      // 優先讀取連結自身或 aria-label 的文字，過濾掉按鈕雜字與更新時間
+      const candidates = [
+        (a.getAttribute('aria-label') || '').trim(),
+        (a.innerText || a.textContent || '').trim(),
+      ];
+
+      let bestName = '';
+      for (const raw of candidates) {
+        if (!raw) continue;
+        const lines = raw
+          .split(/\r?\n/)
+          .map((l) => l.trim())
+          .filter(
+            (l) =>
+              l.length >= 2 &&
+              !GENERIC_LABELS.test(l) &&
+              !/^(上次造訪|last visited|上次活躍|last active|\d+\s*(?:則|篇|位|個|小時|天|週|分鐘))/i.test(l),
+          );
+        if (lines.length > 0) {
+          bestName = lines[0];
+          break;
+        }
+      }
+
+      // 若此連結本身是圖片或「查看社團」按鈕，往上找同張卡片裡的社團標題
+      if (!bestName) {
+        const card = a.closest('[role="listitem"], [role="article"], div');
+        if (card) {
+          const siblingLinks = Array.from(card.querySelectorAll(`a[href*="/groups/${slug}"]`));
+          for (const sl of siblingLinks) {
+            const txt = (sl.innerText || sl.getAttribute('aria-label') || '').trim().split(/\r?\n/)[0]?.trim() || '';
+            if (txt.length >= 2 && !GENERIC_LABELS.test(txt)) {
+              bestName = txt;
+              break;
+            }
+          }
+        }
+      }
+
+      const existing = bySlug.get(slug);
+      if (!existing || (!existing.name && bestName) || (bestName.length > (existing.name || '').length && bestName.length <= 80)) {
+        bySlug.set(slug, { slug, name: bestName, url: canonicalUrl });
+      }
+    }
+
+    return [...bySlug.values()].filter((g) => g.name && g.name.length >= 2);
+  });
+}
+
+/**
+ * 自動前往 https://www.facebook.com/groups/joins/ 匯入已加入的租屋相關社團至 fb_groups.json
+ */
+export async function syncJoinedFbGroups({ rootDir = process.cwd() } = {}) {
+  const fbConf = loadFbConfig(rootDir);
+
+  console.log('\n=== 啟動 FB 已加入社團自動匯入 (--sync-groups) ===');
+  console.log(`   Chrome User Data : ${fbConf.userDataDir}`);
+  console.log(`   Profile Directory: ${fbConf.profileDirectory}`);
+  console.log(`   目標頁面         : ${FB_JOINS_URL}\n`);
+
+  const context = await openChromeProfileContext(fbConf);
+  let allJoined = [];
+
+  try {
+    const page = context.pages()[0] || (await context.newPage());
+    page.setDefaultTimeout(config.scraper.navigationTimeoutMs);
+
+    await page.goto(FB_JOINS_URL, { waitUntil: 'domcontentloaded' });
+    await randomDelay(3000, 4500);
+
+    const currentUrl = page.url();
+    if (/\/login|\/checkpoint/i.test(currentUrl)) {
+      throw new Error(
+        `偵測到 Facebook 登入或安全驗證頁（${currentUrl}），請先手動在 Chrome ${fbConf.profileDirectory} 登入後再執行。`,
+      );
+    }
+
+    let prevCount = 0;
+    let stableRounds = 0;
+    const maxScrolls = 12;
+
+    for (let s = 1; s <= maxScrolls; s++) {
+      const current = await extractJoinedGroupsFromPage(page);
+      console.log(`   ↳ 第 ${s} 次掃描：累計偵測到 ${current.length} 個已加入社團`);
+
+      if (current.length === prevCount && s >= 3) {
+        stableRounds += 1;
+        if (stableRounds >= 2) {
+          allJoined = current;
+          break;
+        }
+      } else {
+        stableRounds = 0;
+        prevCount = current.length;
+        allJoined = current;
+      }
+
+      // 同時向下滾動主視窗與內部可捲動容器（FB 社團清單有時在內層容器捲動）
+      await page.evaluate(() => {
+        window.scrollBy({ top: Math.floor(window.innerHeight * 0.95), behavior: 'smooth' });
+        const scrollables = Array.from(document.querySelectorAll('div')).filter((el) => {
+          const style = window.getComputedStyle(el);
+          return (
+            (style.overflowY === 'auto' || style.overflowY === 'scroll') &&
+            el.scrollHeight > el.clientHeight + 120
+          );
+        });
+        for (const el of scrollables) {
+          el.scrollTop += Math.floor(el.clientHeight * 0.9);
+        }
+      });
+
+      await randomDelay(2200, 3800);
+    }
+  } finally {
+    await context.close();
+  }
+
+  const matched = [];
+  const skipped = [];
+  for (const g of allJoined) {
+    if (isRentalRelatedGroup(g.name)) {
+      const loc = inferGroupLocation(g.name);
+      matched.push({ ...g, ...loc });
+    } else {
+      skipped.push(g);
+    }
+  }
+
+  console.log(
+    `\n[FB Sync] 共偵測 ${allJoined.length} 個已加入社團，其中符合租屋／雙北房屋條件共 ${matched.length} 個（略過 ${skipped.length} 個非租屋社團）。`,
+  );
+
+  // 合併寫入 fb_groups.json（保留原有 41 個正式行政區結構與已填網址）
+  const json = structuredClone(fbConf.rawJson);
+  if (!Array.isArray(json.groups)) json.groups = [];
+
+  const existingUrls = new Set();
+  for (const entry of json.groups) {
+    if (typeof entry.url === 'string' && entry.url.trim()) {
+      existingUrls.add(entry.url.trim().replace(/\/+$/, ''));
+    }
+    if (Array.isArray(entry.urls)) {
+      for (const u of entry.urls) {
+        if (typeof u === 'string' && u.trim()) existingUrls.add(u.trim().replace(/\/+$/, ''));
+      }
+    }
+  }
+
+  let addedCount = 0;
+  for (const g of matched) {
+    const normUrl = g.url.replace(/\/+$/, '');
+    if (existingUrls.has(normUrl)) continue;
+    existingUrls.add(normUrl);
+    addedCount += 1;
+
+    if (g.district) {
+      const targetEntry = json.groups.find((e) => e.district === g.district);
+      if (targetEntry) {
+        const hasUrl = typeof targetEntry.url === 'string' && targetEntry.url.trim().length > 0;
+        if (!hasUrl && (!Array.isArray(targetEntry.urls) || targetEntry.urls.length === 0)) {
+          targetEntry.url = g.url;
+          targetEntry.name = g.name;
+          targetEntry.enabled = true;
+        } else {
+          // 該區已有一筆網址 -> 轉為 urls 陣列支援同區多社團
+          const nextUrls = new Set();
+          if (hasUrl) nextUrls.add(targetEntry.url.trim());
+          if (Array.isArray(targetEntry.urls)) {
+            for (const u of targetEntry.urls) if (u) nextUrls.add(u.trim());
+          }
+          nextUrls.add(g.url);
+          targetEntry.urls = [...nextUrls];
+          delete targetEntry.url;
+          targetEntry.enabled = true;
+        }
+        continue;
+      }
+    }
+
+    // 跨區型社團（如大台北／雙北／全台北市／全新北市租屋社團）另列於清單末端
+    json.groups.push({
+      city: g.city,
+      district: g.district || '',
+      priority: 'general',
+      name: g.name,
+      url: g.url,
+      enabled: true,
+    });
+  }
+
+  json.lastSyncedAt = new Date().toISOString();
+  fs.writeFileSync(fbConf.configPath, JSON.stringify(json, null, 2) + '\n', 'utf-8');
+
+  if (matched.length > 0) {
+    console.log('\n📋 已匯入／比對之租屋社團清單：');
+    for (const g of matched) {
+      console.log(`   - [${g.city}${g.district || '跨區'}] ${g.name} -> ${g.url}`);
+    }
+  }
+  console.log(`\n✅ fb_groups.json 更新完成（本次新增 ${addedCount} 個社團網址）。`);
+
+  return {
+    totalJoined: allJoined.length,
+    matchedCount: matched.length,
+    addedCount,
+    matched,
+    skipped,
   };
 }
 
@@ -141,7 +460,6 @@ function parseFbTimestamp(rawText = '', now = new Date()) {
   const text = String(rawText || '').trim();
   if (!text) return now.toISOString();
 
-  // 例：「2026年12月8日」或「12月8日 下午3:20」
   const fullZhDate = text.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
   if (fullZhDate) {
     return new Date(Number(fullZhDate[1]), Number(fullZhDate[2]) - 1, Number(fullZhDate[3])).toISOString();
@@ -155,7 +473,6 @@ function parseFbTimestamp(rawText = '', now = new Date()) {
     return candidate.toISOString();
   }
 
-  // 英文簡寫：5m, 2h, 3d, 1w, Just now, Yesterday
   if (/just now/i.test(text)) return now.toISOString();
   if (/yesterday/i.test(text)) return new Date(now.getTime() - 86400_000).toISOString();
   const enMatch = text.match(/^(\d+)\s*([mhdw])$/i);
@@ -166,7 +483,6 @@ function parseFbTimestamp(rawText = '', now = new Date()) {
     return new Date(now.getTime() - n * mult).toISOString();
   }
 
-  // 補上中文簡短格式：「2小時」「3天」「15分鐘」
   return parseRelativeTime(text, now);
 }
 
@@ -200,12 +516,10 @@ async function extractGroupPosts(page, group) {
     const seenKeys = new Set();
 
     for (const article of articles) {
-      // 排除留言區的巢狀 article（留言通常位於主要貼文 article 內部）
       if (article.parentElement && article.parentElement.closest('[role="article"]')) {
         continue;
       }
 
-      // 擷取貼文網址與發布時間
       const links = Array.from(article.querySelectorAll('a[href]'));
       let postUrl = '';
       let publishedText = '';
@@ -221,7 +535,6 @@ async function extractGroupPosts(page, group) {
         if (isPermalink) {
           try {
             const u = new URL(href, location.origin);
-            // 移除追蹤參數，保留乾淨貼文網址
             u.searchParams.delete('__cft__[0]');
             u.searchParams.delete('__tn__');
             postUrl = u.toString();
@@ -236,7 +549,6 @@ async function extractGroupPosts(page, group) {
         }
       }
 
-      // 若未從 permalink 拿到時間，從短文字連結尋找時間格式
       if (!publishedText) {
         for (const a of links) {
           const txt = (a.getAttribute('aria-label') || a.textContent || '').trim();
@@ -251,7 +563,6 @@ async function extractGroupPosts(page, group) {
         }
       }
 
-      // 擷取貼文內文（優先取 FB 內文容器 [data-ad-preview="message"] / [data-ad-comet-preview="message"]）
       const messageEls = Array.from(
         article.querySelectorAll('[data-ad-preview="message"], [data-ad-comet-preview="message"]'),
       );
@@ -261,7 +572,6 @@ async function extractGroupPosts(page, group) {
         .join('\n')
         .trim();
 
-      // 備援：取 div[dir="auto"] 並排除互動按鈕字樣
       if (bodyText.length < 25) {
         const dirAutos = Array.from(article.querySelectorAll('div[dir="auto"]'))
           .map((el) => (el.innerText || '').trim())
@@ -271,7 +581,6 @@ async function extractGroupPosts(page, group) {
 
       if (!bodyText || bodyText.length < 20) continue;
 
-      // 擷取第一張貼文照片（排除頭貼小圖）
       let imageUrl = '';
       const imgs = Array.from(article.querySelectorAll('img[src*="scontent"]'));
       for (const img of imgs) {
@@ -309,16 +618,16 @@ async function extractGroupPosts(page, group) {
  */
 function buildRawFbItem(post, group) {
   const text = post.bodyText;
-  const firstLine = text
-    .split(/\r?\n/)
-    .map((l) => l.trim())
-    .find((l) => l.length >= 4) || `${group.district || group.city} FB 社團租屋`;
+  const firstLine =
+    text
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .find((l) => l.length >= 4) || `${group.district || group.city} FB 社團租屋`;
 
   const externalId =
     post.postId ||
     crypto.createHash('sha1').update(`${group.url}|${text.slice(0, 240)}`).digest('hex').slice(0, 14);
 
-  // 嘗試從貼文初抓月租（支援「租金 12000」「$13,500」「1.2萬」「12k」）
   let rent = 0;
   const rentMatch =
     text.match(/(?:租金|月租|房租|價格|價錢|價位|NT\$?|＄|\$)\s*[:：約]?\s*([\d,]{4,6})\b/i) ||
@@ -356,9 +665,9 @@ function buildRawFbItem(post, group) {
     platformLabel: 'FB社團',
     url: post.url,
     title: firstLine.slice(0, 60),
-    city: group.city,
+    city: group.city === '雙北' ? '' : group.city,
     district: group.district,
-    address: `${group.city}${group.district}`,
+    address: group.district ? `${group.city}${group.district}` : '',
     rent,
     roomType,
     ping,
@@ -370,7 +679,7 @@ function buildRawFbItem(post, group) {
     updatedText: post.publishedText || '近期發布',
     fetchedAt: new Date().toISOString(),
     rawText: `[社團：${group.name} / 預設區域：${group.city}${group.district}]\n${text}`,
-    defaultCity: group.city,
+    defaultCity: group.city === '雙北' ? '' : group.city,
     defaultDistrict: group.district,
   };
 
@@ -385,15 +694,24 @@ export async function fetchFbLocal({
   sparseOnly = false,
   force = false,
   dryRun = false,
+  autoSyncIfEmpty = true,
   rootDir = process.cwd(),
 } = {}) {
-  const fbConf = loadFbConfig(rootDir);
+  let fbConf = loadFbConfig(rootDir);
+
+  // 若 fb_groups.json 尚未填入任何社團網址，自動先執行一次 --sync-groups 匯入已加入社團
+  if (fbConf.groups.length === 0 && autoSyncIfEmpty) {
+    console.log('ℹ 偵測到 fb_groups.json 尚無已填社團網址，自動先同步您已加入的 FB 租屋社團...');
+    await syncJoinedFbGroups({ rootDir });
+    fbConf = loadFbConfig(rootDir);
+  }
+
   const targetGroups = sparseOnly
     ? fbConf.groups.filter((g) => g.priority === 'sparse')
     : fbConf.groups;
 
   if (targetGroups.length === 0) {
-    console.log('ℹ fb_groups.json 尚未填入任何啟用中的社團網址，請先填入您已加入的 FB 社團 URL。');
+    console.log('ℹ fb_groups.json 目前沒有符合條件的啟用社團網址，本次不執行貼文抓取。');
     return { fetchedRaw: 0, passedCount: 0, rejectedCount: 0, mergedCount: 0 };
   }
 
@@ -404,27 +722,7 @@ export async function fetchFbLocal({
     `   滾動設定         : 每社團 ${fbConf.scrollSettings.minScrolls}~${fbConf.scrollSettings.maxScrolls} 次，每次隨機間隔 ${fbConf.scrollSettings.delayMinMs / 1000}~${fbConf.scrollSettings.delayMaxMs / 1000} 秒\n`,
   );
 
-  const { chromium } = await import('playwright');
-  let context;
-  try {
-    context = await chromium.launchPersistentContext(fbConf.userDataDir, {
-      channel: 'chrome',
-      headless: false,
-      args: [`--profile-directory=${fbConf.profileDirectory}`],
-      locale: 'zh-TW',
-      timezoneId: 'Asia/Taipei',
-      viewport: { width: 1366, height: 900 },
-    });
-  } catch (err) {
-    const msg = String(err?.message || err);
-    if (/SingletonLock|user data directory is already in use|Target page, context or browser has been closed/i.test(msg)) {
-      throw new Error(
-        `無法開啟 Chrome Profile，請先「完全關閉所有 Chrome 視窗」（含背景常駐圖示）後再執行。\n原始錯誤：${msg}`,
-      );
-    }
-    throw err;
-  }
-
+  const context = await openChromeProfileContext(fbConf);
   const seenMap = force ? {} : loadSeenMap(rootDir);
   const rawCollected = [];
 
@@ -442,11 +740,10 @@ export async function fetchFbLocal({
         console.log(`[FB] 切換下一個社團前隨機等待 ${(waitMs / 1000).toFixed(1)} 秒...`);
       }
 
-      console.log(`[FB:${group.city}${group.district}] 開啟社團「${group.name}」：${group.url}`);
+      console.log(`[FB:${group.city}${group.district || '跨區'}] 開啟社團「${group.name}」：${group.url}`);
       await page.goto(group.url, { waitUntil: 'domcontentloaded' });
       await randomDelay(2500, 4000);
 
-      // 偵測是否未登入或遇到驗證畫面：直接提示並停止，不做任何自動登入或繞過
       const currentUrl = page.url();
       if (/\/login|\/checkpoint/i.test(currentUrl)) {
         console.warn(
@@ -568,11 +865,16 @@ const isDirect =
     path.resolve(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 
 if (isDirect) {
+  const syncOnly = process.argv.includes('--sync-groups');
   const sparseOnly = process.argv.includes('--sparse-only');
   const force = process.argv.includes('--force');
   const dryRun = process.argv.includes('--dry-run');
 
-  fetchFbLocal({ sparseOnly, force, dryRun }).catch((err) => {
+  const runner = syncOnly
+    ? syncJoinedFbGroups()
+    : fetchFbLocal({ sparseOnly, force, dryRun });
+
+  runner.catch((err) => {
     console.error('❌ [FB] 執行失敗：', err.message);
     process.exitCode = 1;
   });

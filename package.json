@@ -17,6 +17,7 @@
     "scrape:housefun:init": "node scrapers/fetch_housefun.js --init",
     "scrape:housefun:update": "node scrapers/fetch_housefun.js --update",
     "scrape:fb": "node scrapers/fetch_fb_local.js",
+    "scrape:fb:sync": "node scrapers/fetch_fb_local.js --sync-groups",
     "scrape:fb:sparse": "node scrapers/fetch_fb_local.js --sparse-only",
     "normalize:districts": "node utils/location_normalizer.js"
   },
