@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T10:55:22.040Z",
+  "updatedAt": "2026-12-17T20:24:08.718Z",
   "mode": "update",
-  "totalSeen": 18936,
+  "totalSeen": 19206,
   "entries": {
     "591:22440963": {
       "platform": "591",
@@ -2959,9 +2959,9 @@
       "platform": "591",
       "externalId": "22434266",
       "rent": 13900,
-      "hash": "647d9a25bd8e54c5",
-      "updatedAt": "2026-12-17T06:46:37.576Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "4884606f1f5c9637",
+      "updatedAt": "2026-12-17T15:15:49.950Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22434024": {
@@ -102490,9 +102490,9 @@
       "platform": "591",
       "externalId": "22448834",
       "rent": 25000,
-      "hash": "1f06a9287359ea39",
-      "updatedAt": "2026-12-02T10:46:47.690Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "1de4023d8af94667",
+      "updatedAt": "2026-12-02T20:15:57.903Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22438790": {
@@ -102625,9 +102625,9 @@
       "platform": "591",
       "externalId": "22489253",
       "rent": 28000,
-      "hash": "7418c6b6c9ce69bb",
-      "updatedAt": "2026-12-16T20:54:18.533Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "1ef1c2cd93273d23",
+      "updatedAt": "2026-12-17T17:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22489252": {
@@ -102652,9 +102652,9 @@
       "platform": "591",
       "externalId": "22487775",
       "rent": 27000,
-      "hash": "c92da8903b64885e",
-      "updatedAt": "2026-12-16T10:47:06.343Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "d8393b1fd94e361b",
+      "updatedAt": "2026-12-17T13:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22487570": {
@@ -102688,9 +102688,9 @@
       "platform": "591",
       "externalId": "22485596",
       "rent": 21500,
-      "hash": "c10530d200f58cc0",
-      "updatedAt": "2026-12-17T00:47:06.344Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "8467c4042690c975",
+      "updatedAt": "2026-12-17T00:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22489966": {
@@ -102904,9 +102904,9 @@
       "platform": "591",
       "externalId": "22446184",
       "rent": 10000,
-      "hash": "9bcfacf4f8d97649",
-      "updatedAt": "2026-12-17T10:34:21.042Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "3fc088648f7b5298",
+      "updatedAt": "2026-12-17T10:16:18.909Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22435714": {
@@ -102949,9 +102949,9 @@
       "platform": "591",
       "externalId": "22421019",
       "rent": 19000,
-      "hash": "ca80259a49ca67ab",
-      "updatedAt": "2026-11-27T10:47:21.042Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "b81e5c7812736dd0",
+      "updatedAt": "2026-11-27T20:16:18.909Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22413108": {
@@ -102985,9 +102985,9 @@
       "platform": "591",
       "externalId": "22395621",
       "rent": 24000,
-      "hash": "404e47e23977fd00",
-      "updatedAt": "2026-12-17T02:47:21.042Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "4f00b6d8856ee4da",
+      "updatedAt": "2026-12-17T03:16:18.909Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22389471": {
@@ -103030,9 +103030,9 @@
       "platform": "591",
       "externalId": "22321638",
       "rent": 30000,
-      "hash": "abbccfd24afd5cd6",
-      "updatedAt": "2026-12-11T22:54:31.885Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "f48e515ff288b88b",
+      "updatedAt": "2026-12-11T20:16:18.909Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22338826": {
@@ -103120,9 +103120,9 @@
       "platform": "591",
       "externalId": "22485063",
       "rent": 22000,
-      "hash": "7696f2ee2109cfea",
-      "updatedAt": "2026-12-08T10:47:49.643Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "62c98903b47a2de1",
+      "updatedAt": "2026-12-08T20:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22473260": {
@@ -103174,9 +103174,9 @@
       "platform": "591",
       "externalId": "22455115",
       "rent": 20000,
-      "hash": "17664d88f41084cd",
-      "updatedAt": "2026-12-03T10:47:49.643Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "d5381df01ede172c",
+      "updatedAt": "2026-12-03T20:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22447583": {
@@ -103192,9 +103192,9 @@
       "platform": "591",
       "externalId": "22433560",
       "rent": 15000,
-      "hash": "0074100850e5ee01",
-      "updatedAt": "2026-12-11T10:47:49.643Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "3a5ffc75e01eafc1",
+      "updatedAt": "2026-12-11T20:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22432221": {
@@ -103210,9 +103210,9 @@
       "platform": "591",
       "externalId": "22418529",
       "rent": 20000,
-      "hash": "af2e066118f16ab4",
-      "updatedAt": "2026-11-26T22:54:59.536Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "2d7c18666d658b46",
+      "updatedAt": "2026-11-26T20:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22416402": {
@@ -103228,9 +103228,9 @@
       "platform": "591",
       "externalId": "21648720",
       "rent": 11500,
-      "hash": "83ce91da7bab3a6b",
-      "updatedAt": "2026-12-17T10:47:49.643Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "ea58c55575f60ef6",
+      "updatedAt": "2026-12-15T20:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:20067472": {
@@ -103417,9 +103417,9 @@
       "platform": "591",
       "externalId": "22161965",
       "rent": 20000,
-      "hash": "25d72b42f538e01f",
-      "updatedAt": "2026-12-17T03:47:49.643Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "02e3d67a3d9b2f08",
+      "updatedAt": "2026-12-17T03:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22322921": {
@@ -103651,9 +103651,9 @@
       "platform": "591",
       "externalId": "22464149",
       "rent": 20000,
-      "hash": "7513af388a10e828",
-      "updatedAt": "2026-12-17T07:48:17.426Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "869d581ce426182a",
+      "updatedAt": "2026-12-17T07:17:13.927Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22463513": {
@@ -103984,9 +103984,9 @@
       "platform": "591",
       "externalId": "22487285",
       "rent": 8000,
-      "hash": "b30e6b65b8843989",
-      "updatedAt": "2026-12-17T10:49:00.869Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "b40d2dbb438ceeda",
+      "updatedAt": "2026-12-15T20:17:46.227Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22477466": {
@@ -104002,9 +104002,9 @@
       "platform": "591",
       "externalId": "22476700",
       "rent": 8000,
-      "hash": "da5ace952aaa5863",
-      "updatedAt": "2026-12-06T22:55:58.650Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "2616da20904bff2a",
+      "updatedAt": "2026-12-06T20:17:46.227Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22455423": {
@@ -104056,9 +104056,9 @@
       "platform": "591",
       "externalId": "22406533",
       "rent": 10000,
-      "hash": "7fb5a280572d0fec",
-      "updatedAt": "2026-11-24T10:49:00.870Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "72c887b80f9687b7",
+      "updatedAt": "2026-11-24T20:17:46.227Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22290748": {
@@ -104128,9 +104128,9 @@
       "platform": "591",
       "externalId": "22476048",
       "rent": 9500,
-      "hash": "2e0e061b7903a98b",
-      "updatedAt": "2026-12-17T00:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "393fb4a1d5205e07",
+      "updatedAt": "2026-12-17T01:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22396861": {
@@ -104155,9 +104155,9 @@
       "platform": "591",
       "externalId": "22455658",
       "rent": 8000,
-      "hash": "bdaa062b44be1b17",
-      "updatedAt": "2026-12-17T10:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "21954d2984234005",
+      "updatedAt": "2026-12-15T20:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:21813298": {
@@ -104182,9 +104182,9 @@
       "platform": "591",
       "externalId": "22449625",
       "rent": 9000,
-      "hash": "59cfed1c95eca5d5",
-      "updatedAt": "2026-12-02T10:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "c9213a0f6159439e",
+      "updatedAt": "2026-12-02T20:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22432538": {
@@ -104200,9 +104200,9 @@
       "platform": "591",
       "externalId": "22345123",
       "rent": 7000,
-      "hash": "e521724eb8ae9e72",
-      "updatedAt": "2026-12-10T10:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "42b3a016e602d1aa",
+      "updatedAt": "2026-12-10T20:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22344823": {
@@ -104236,27 +104236,27 @@
       "platform": "591",
       "externalId": "21342594",
       "rent": 30000,
-      "hash": "55248134a33d574c",
-      "updatedAt": "2026-12-17T10:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "e2d0e73eb405505f",
+      "updatedAt": "2026-12-15T20:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:21896818": {
       "platform": "591",
       "externalId": "21896818",
       "rent": 12000,
-      "hash": "e4c54d2625c13260",
-      "updatedAt": "2026-12-17T10:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "7cfc39ea53727f38",
+      "updatedAt": "2026-12-15T20:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22382492": {
       "platform": "591",
       "externalId": "22382492",
       "rent": 10000,
-      "hash": "df38c8e909b10f97",
-      "updatedAt": "2026-12-17T10:49:03.452Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "901fea903e50b2d9",
+      "updatedAt": "2026-12-15T20:17:48.826Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22387257": {
@@ -104272,9 +104272,9 @@
       "platform": "591",
       "externalId": "22219139",
       "rent": 10300,
-      "hash": "bd50e6961f4e55eb",
-      "updatedAt": "2026-12-17T05:49:03.452Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "dba3a831e1e128c3",
+      "updatedAt": "2026-12-17T05:17:48.826Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22357671": {
@@ -104308,9 +104308,9 @@
       "platform": "591",
       "externalId": "22333836",
       "rent": 10300,
-      "hash": "112765ed68c29215",
-      "updatedAt": "2026-12-17T05:49:03.452Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "f53b6d856835b115",
+      "updatedAt": "2026-12-17T05:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22332013": {
@@ -112705,9 +112705,9 @@
       "platform": "591",
       "externalId": "22495407",
       "rent": 23000,
-      "hash": "54150b8d6a44cbdb",
-      "updatedAt": "2026-12-09T22:54:18.533Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "14c0ee5c1c997e70",
+      "updatedAt": "2026-12-09T20:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22494406": {
@@ -112731,19 +112731,19 @@
     "591:22493614": {
       "platform": "591",
       "externalId": "22493614",
-      "rent": 15000,
-      "hash": "fc92d1650c1604b3",
-      "updatedAt": "2026-12-10T07:17:41.749Z",
-      "lastSeenAt": "2026-12-10T19:19:25.817Z",
+      "rent": 13000,
+      "hash": "b6496cfe0da7a41f",
+      "updatedAt": "2026-12-17T13:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22493075": {
       "platform": "591",
       "externalId": "22493075",
       "rent": 21900,
-      "hash": "9fde1e0f05579728",
-      "updatedAt": "2026-12-12T10:47:06.343Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "98c9ad4ccb2b85ca",
+      "updatedAt": "2026-12-12T20:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22492643": {
@@ -112903,9 +112903,9 @@
       "platform": "591",
       "externalId": "22494074",
       "rent": 27500,
-      "hash": "bd3e9636b725ef4d",
-      "updatedAt": "2026-12-17T00:48:20.793Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "5978672b7668f0c3",
+      "updatedAt": "2026-12-17T00:17:16.716Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22493796": {
@@ -114667,9 +114667,9 @@
       "platform": "591",
       "externalId": "22499862",
       "rent": 13000,
-      "hash": "da87c95cef188ced",
-      "updatedAt": "2026-12-11T07:23:00.293Z",
-      "lastSeenAt": "2026-12-11T20:26:50.234Z",
+      "hash": "d8baf57edf8c0180",
+      "updatedAt": "2026-12-17T19:39:57.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22499394": {
@@ -119887,9 +119887,9 @@
       "platform": "591",
       "externalId": "22502428",
       "rent": 22000,
-      "hash": "521e538e96f072ae",
-      "updatedAt": "2026-12-14T10:46:15.266Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "0a85339056e6632d",
+      "updatedAt": "2026-12-14T20:15:34.459Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22501715": {
@@ -119914,9 +119914,9 @@
       "platform": "591",
       "externalId": "22501147",
       "rent": 25000,
-      "hash": "8fc3f95714c3ecf0",
-      "updatedAt": "2026-12-17T08:46:15.266Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "f79ec4eb9b2507ad",
+      "updatedAt": "2026-12-17T09:15:34.459Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22500484": {
@@ -120094,9 +120094,9 @@
       "platform": "591",
       "externalId": "22500463",
       "rent": 27170,
-      "hash": "139bfce4fe0cb35e",
-      "updatedAt": "2026-12-17T01:46:18.973Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "fcf277f1d5ae1f40",
+      "updatedAt": "2026-12-17T02:15:39.725Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:16458724": {
@@ -120319,9 +120319,9 @@
       "platform": "591",
       "externalId": "22501636",
       "rent": 19000,
-      "hash": "c85fb4e6a8f4076f",
-      "updatedAt": "2026-12-13T10:46:31.291Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "6867e2163a38602e",
+      "updatedAt": "2026-12-13T20:15:44.775Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22453559": {
@@ -121084,9 +121084,9 @@
       "platform": "591",
       "externalId": "22471335",
       "rent": 16000,
-      "hash": "e6f8116028bcdc47",
-      "updatedAt": "2026-12-12T22:54:15.858Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "721f35da28cc6a31",
+      "updatedAt": "2026-12-13T20:16:05.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22498325": {
@@ -121102,18 +121102,18 @@
       "platform": "591",
       "externalId": "22497707",
       "rent": 29000,
-      "hash": "813b2bf48d68970b",
-      "updatedAt": "2026-12-10T10:47:06.342Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "bd3ee43265c46e11",
+      "updatedAt": "2026-12-10T20:16:05.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22497641": {
       "platform": "591",
       "externalId": "22497641",
       "rent": 24000,
-      "hash": "58148e3f7409d4fb",
-      "updatedAt": "2026-12-17T01:47:06.342Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "82e199ab9b5d3b13",
+      "updatedAt": "2026-12-17T02:16:05.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22497611": {
@@ -121129,9 +121129,9 @@
       "platform": "591",
       "externalId": "22497259",
       "rent": 22000,
-      "hash": "e171c1a14ff45f85",
-      "updatedAt": "2026-12-10T10:47:06.342Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "522b42346ef93654",
+      "updatedAt": "2026-12-10T20:16:05.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22497224": {
@@ -127347,10 +127347,10 @@
     "591:22505998": {
       "platform": "591",
       "externalId": "22505998",
-      "rent": 17000,
-      "hash": "4179290705b64e6c",
-      "updatedAt": "2026-12-12T13:13:20.365Z",
-      "lastSeenAt": "2026-12-12T19:15:41.015Z",
+      "rent": 16000,
+      "hash": "39cbb8ac221803ad",
+      "updatedAt": "2026-12-17T16:15:34.459Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22147482": {
@@ -127582,9 +127582,9 @@
       "platform": "591",
       "externalId": "22504862",
       "rent": 15000,
-      "hash": "8eab9d915ad8e1c4",
-      "updatedAt": "2026-12-11T10:46:31.291Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "c8ca9147cf4fb2b9",
+      "updatedAt": "2026-12-11T20:15:44.774Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22504500": {
@@ -128230,9 +128230,9 @@
       "platform": "591",
       "externalId": "22503346",
       "rent": 22500,
-      "hash": "aaecd3d27bab3fb5",
-      "updatedAt": "2026-12-11T10:47:06.340Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "50618a88398d2fa5",
+      "updatedAt": "2026-12-11T20:16:05.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22502718": {
@@ -128274,10 +128274,10 @@
     "591:22504543": {
       "platform": "591",
       "externalId": "22504543",
-      "rent": 8800,
-      "hash": "b5fa3d66470927c8",
-      "updatedAt": "2026-12-16T07:03:38.460Z",
-      "lastSeenAt": "2026-12-16T15:05:33.604Z",
+      "rent": 8000,
+      "hash": "e2360e2c50b7ed20",
+      "updatedAt": "2026-12-17T11:16:11.252Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22503584": {
@@ -128473,9 +128473,9 @@
       "platform": "591",
       "externalId": "22505900",
       "rent": 1500,
-      "hash": "5d9c45beb599dff1",
-      "updatedAt": "2026-12-11T22:54:59.535Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "5e8474052e407130",
+      "updatedAt": "2026-12-11T20:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22506525": {
@@ -130075,9 +130075,9 @@
       "platform": "591",
       "externalId": "22506586",
       "rent": 17000,
-      "hash": "206043c5bee6ddfa",
-      "updatedAt": "2026-12-13T12:45:03.311Z",
-      "lastSeenAt": "2026-12-13T18:49:13.983Z",
+      "hash": "f2f8ba29022eefef",
+      "updatedAt": "2026-12-17T19:28:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22510479": {
@@ -133819,9 +133819,9 @@
       "platform": "591",
       "externalId": "22508214",
       "rent": 21000,
-      "hash": "4b648db7ecfaea03",
-      "updatedAt": "2026-12-17T06:45:54.836Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "574d1db056207b89",
+      "updatedAt": "2026-12-17T20:09:17.779Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22507763": {
@@ -134548,9 +134548,9 @@
       "platform": "591",
       "externalId": "22506740",
       "rent": 29500,
-      "hash": "ae1a56ff14b52c97",
-      "updatedAt": "2026-12-17T10:46:31.291Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "008bd606c672eac8",
+      "updatedAt": "2026-12-15T20:15:44.774Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22510265": {
@@ -135115,9 +135115,9 @@
       "platform": "591",
       "externalId": "22508247",
       "rent": 23000,
-      "hash": "782e24b770dec1bf",
-      "updatedAt": "2026-12-16T23:47:12.082Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "d8bb697fba3cea5a",
+      "updatedAt": "2026-12-17T00:16:11.252Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22507641": {
@@ -140154,10 +140154,10 @@
     "591:22517326": {
       "platform": "591",
       "externalId": "22517326",
-      "rent": 10000,
-      "hash": "37e46050cc05ca7c",
-      "updatedAt": "2026-12-14T14:19:49.351Z",
-      "lastSeenAt": "2026-12-14T20:23:01.185Z",
+      "rent": 12500,
+      "hash": "9c697bbf4798c970",
+      "updatedAt": "2026-12-17T15:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22517287": {
@@ -142747,18 +142747,18 @@
       "platform": "591",
       "externalId": "22513079",
       "rent": 13000,
-      "hash": "0f492a5387bc4043",
-      "updatedAt": "2026-12-13T10:46:12.614Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "3bb181e9109f5034",
+      "updatedAt": "2026-12-13T20:15:34.458Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22512936": {
       "platform": "591",
       "externalId": "22512936",
       "rent": 19400,
-      "hash": "66304f8f3a2c7fd7",
-      "updatedAt": "2026-12-17T00:46:12.618Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "34c309105d1b02e5",
+      "updatedAt": "2026-12-17T01:15:34.458Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22512754": {
@@ -143143,9 +143143,9 @@
       "platform": "591",
       "externalId": "22516491",
       "rent": 26800,
-      "hash": "50ea53a9b36f9cad",
-      "updatedAt": "2026-12-17T07:46:31.290Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "503b31cb7c2cfc68",
+      "updatedAt": "2026-12-17T15:15:44.774Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22516367": {
@@ -143161,18 +143161,18 @@
       "platform": "591",
       "externalId": "22516270",
       "rent": 20000,
-      "hash": "c3d5a22f382a1a2e",
-      "updatedAt": "2026-12-17T10:46:31.290Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "4abb4ebaf48bd468",
+      "updatedAt": "2026-12-17T13:15:44.774Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22513427": {
       "platform": "591",
       "externalId": "22513427",
       "rent": 28000,
-      "hash": "0187e5bb53a34d1e",
-      "updatedAt": "2026-12-17T06:46:31.290Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "389983a3e90dcd55",
+      "updatedAt": "2026-12-17T07:15:44.774Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22513144": {
@@ -143890,9 +143890,9 @@
       "platform": "591",
       "externalId": "22515358",
       "rent": 20000,
-      "hash": "cb0c769bfd297368",
-      "updatedAt": "2026-12-13T10:47:03.046Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "ddb14265b6ae116f",
+      "updatedAt": "2026-12-13T20:16:02.941Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22514846": {
@@ -143908,18 +143908,18 @@
       "platform": "591",
       "externalId": "22513116",
       "rent": 27500,
-      "hash": "a5073352f74b40b3",
-      "updatedAt": "2026-12-17T10:47:03.046Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "6fc1c9ff6d7ec1fc",
+      "updatedAt": "2026-12-15T20:16:02.941Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22508699": {
       "platform": "591",
       "externalId": "22508699",
       "rent": 27500,
-      "hash": "dcb88f117401212c",
-      "updatedAt": "2026-12-17T01:47:03.047Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "04544120c1c95dbc",
+      "updatedAt": "2026-12-17T02:16:02.941Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:19998421": {
@@ -143953,9 +143953,9 @@
       "platform": "591",
       "externalId": "22516561",
       "rent": 22000,
-      "hash": "5fe694ed802ec089",
-      "updatedAt": "2026-12-13T22:54:21.337Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "15c34793fec3d38b",
+      "updatedAt": "2026-12-13T20:16:11.252Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22515845": {
@@ -144205,9 +144205,9 @@
       "platform": "591",
       "externalId": "22514069",
       "rent": 15000,
-      "hash": "780cbef31e2810a1",
-      "updatedAt": "2026-12-13T10:47:21.041Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "4f39ab2c523fd83d",
+      "updatedAt": "2026-12-13T20:16:18.909Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22515188": {
@@ -144241,9 +144241,9 @@
       "platform": "591",
       "externalId": "22513588",
       "rent": 20000,
-      "hash": "a1bd0686317add43",
-      "updatedAt": "2026-12-13T10:48:17.429Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "09f79def4baed388",
+      "updatedAt": "2026-12-13T20:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22513533": {
@@ -144268,9 +144268,9 @@
       "platform": "591",
       "externalId": "22513299",
       "rent": 28800,
-      "hash": "5fe32a248b2e789b",
-      "updatedAt": "2026-12-13T10:48:17.429Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "702e6c6cd60df903",
+      "updatedAt": "2026-12-13T20:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22513225": {
@@ -144331,18 +144331,18 @@
       "platform": "591",
       "externalId": "22511895",
       "rent": 8000,
-      "hash": "1be5822de6f602fb",
-      "updatedAt": "2026-12-14T10:49:03.452Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "9521f776b2ce26b4",
+      "updatedAt": "2026-12-14T20:17:48.826Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:20556920": {
       "platform": "591",
       "externalId": "20556920",
       "rent": 8500,
-      "hash": "922948fab0c90fac",
-      "updatedAt": "2026-12-13T10:49:03.453Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "f9f3c8f26dae5454",
+      "updatedAt": "2026-12-13T20:17:48.827Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "ddroom:m3frg1yvgygxwk7r": {
@@ -151675,9 +151675,9 @@
       "platform": "591",
       "externalId": "22522661",
       "rent": 22000,
-      "hash": "8a6372145afd75ba",
-      "updatedAt": "2026-12-14T22:53:33.373Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "hash": "632e1cd854fa3af6",
+      "updatedAt": "2026-12-14T20:15:32.269Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22522133": {
@@ -152044,9 +152044,9 @@
       "platform": "591",
       "externalId": "22520337",
       "rent": 29500,
-      "hash": "d4b3cee2c1cbabdc",
-      "updatedAt": "2026-12-14T10:46:27.659Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "1934dce9e04a9274",
+      "updatedAt": "2026-12-14T20:15:42.382Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22520251": {
@@ -152062,9 +152062,9 @@
       "platform": "591",
       "externalId": "22520121",
       "rent": 19000,
-      "hash": "08e86e823d0684b6",
-      "updatedAt": "2026-12-14T10:46:27.659Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "9733213a4e1be4b7",
+      "updatedAt": "2026-12-14T20:15:42.383Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22519811": {
@@ -152080,9 +152080,9 @@
       "platform": "591",
       "externalId": "22519767",
       "rent": 30000,
-      "hash": "ba62ff6a10a3eb7c",
-      "updatedAt": "2026-12-17T10:46:31.288Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "bce4f28ec4db7128",
+      "updatedAt": "2026-12-15T20:15:44.773Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22518942": {
@@ -152341,9 +152341,9 @@
       "platform": "591",
       "externalId": "22518624",
       "rent": 23000,
-      "hash": "e3cd40454dbb2514",
-      "updatedAt": "2026-12-17T01:46:37.576Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "5618f2a7c70659de",
+      "updatedAt": "2026-12-17T01:15:49.950Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22518628": {
@@ -152917,9 +152917,9 @@
       "platform": "591",
       "externalId": "22520727",
       "rent": 24000,
-      "hash": "e1d0b8f261f2ba6a",
-      "updatedAt": "2026-12-17T10:47:03.046Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "5c886b7fe281a22b",
+      "updatedAt": "2026-12-15T20:16:02.941Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22520195": {
@@ -152935,9 +152935,9 @@
       "platform": "591",
       "externalId": "22520087",
       "rent": 24000,
-      "hash": "50a8abc420b1e80e",
-      "updatedAt": "2026-12-17T01:47:03.046Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "683151d0f973e904",
+      "updatedAt": "2026-12-17T02:16:02.941Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22524090": {
@@ -153052,9 +153052,9 @@
       "platform": "591",
       "externalId": "22523525",
       "rent": 24000,
-      "hash": "cd4bdc349144f067",
-      "updatedAt": "2026-12-15T14:05:02.282Z",
-      "lastSeenAt": "2026-12-16T00:06:54.188Z",
+      "hash": "7e43840445055b24",
+      "updatedAt": "2026-12-17T13:16:16.084Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22523293": {
@@ -153205,9 +153205,9 @@
       "platform": "591",
       "externalId": "22518693",
       "rent": 19000,
-      "hash": "21d934a811277595",
-      "updatedAt": "2026-12-17T02:48:17.429Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "65df35e4a69657f8",
+      "updatedAt": "2026-12-17T02:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22519446": {
@@ -156499,9 +156499,9 @@
       "platform": "591",
       "externalId": "22527343",
       "rent": 21999,
-      "hash": "8e576d0bd044e98a",
-      "updatedAt": "2026-12-17T00:44:46.603Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "3abdd5f6b67a16ac",
+      "updatedAt": "2026-12-17T00:14:18.887Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22527333": {
@@ -160198,9 +160198,9 @@
       "platform": "591",
       "externalId": "22527066",
       "rent": 10500,
-      "hash": "225d3f722dfdb1e3",
-      "updatedAt": "2026-12-16T23:46:06.268Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "4937a90cb284a988",
+      "updatedAt": "2026-12-16T23:15:29.716Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22527052": {
@@ -160558,9 +160558,9 @@
       "platform": "591",
       "externalId": "22526034",
       "rent": 20000,
-      "hash": "a7be98f5dde6e601",
-      "updatedAt": "2026-12-17T10:46:27.656Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "7bb175b3c4eed602",
+      "updatedAt": "2026-12-15T20:15:42.382Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22524822": {
@@ -160585,9 +160585,9 @@
       "platform": "591",
       "externalId": "22524553",
       "rent": 25000,
-      "hash": "83d4f018e0d271da",
-      "updatedAt": "2026-12-17T10:46:27.656Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "252467d264267074",
+      "updatedAt": "2026-12-15T20:15:42.382Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22528224": {
@@ -160621,9 +160621,9 @@
       "platform": "591",
       "externalId": "22527038",
       "rent": 30000,
-      "hash": "d0ab8b2b6a32185e",
-      "updatedAt": "2026-12-17T10:46:34.752Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "a76a225cfb67c9db",
+      "updatedAt": "2026-12-15T20:15:47.517Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22527027": {
@@ -161404,9 +161404,9 @@
       "platform": "591",
       "externalId": "22528217",
       "rent": 25000,
-      "hash": "83ba8b3340761578",
-      "updatedAt": "2026-12-17T10:47:09.368Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "e3ab6017b95b64b2",
+      "updatedAt": "2026-12-15T20:16:08.519Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22527892": {
@@ -161719,9 +161719,9 @@
       "platform": "591",
       "externalId": "22524501",
       "rent": 12000,
-      "hash": "2fd87c58b370c30d",
-      "updatedAt": "2026-12-17T10:47:17.707Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "0bfd599cbf04ec80",
+      "updatedAt": "2026-12-15T20:16:16.084Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22524445": {
@@ -161773,9 +161773,9 @@
       "platform": "591",
       "externalId": "22529345",
       "rent": 15000,
-      "hash": "e863a9293e105d56",
-      "updatedAt": "2026-12-17T03:48:17.428Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "f3e5246a6abb672e",
+      "updatedAt": "2026-12-17T03:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22527868": {
@@ -161791,18 +161791,18 @@
       "platform": "591",
       "externalId": "22524838",
       "rent": 19000,
-      "hash": "d3e2db5a83ce332e",
-      "updatedAt": "2026-12-17T10:48:17.428Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "5772ebe22df06069",
+      "updatedAt": "2026-12-15T20:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22524652": {
       "platform": "591",
       "externalId": "22524652",
       "rent": 15000,
-      "hash": "40199a9cadfa17aa",
-      "updatedAt": "2026-12-17T00:48:17.428Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "ffc2beb13b6884cc",
+      "updatedAt": "2026-12-17T00:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22524581": {
@@ -161818,27 +161818,27 @@
       "platform": "591",
       "externalId": "22524513",
       "rent": 24500,
-      "hash": "b59a0275050b80cd",
-      "updatedAt": "2026-12-17T10:48:17.429Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "3cd295cbb1ee7080",
+      "updatedAt": "2026-12-15T20:17:13.928Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22527251": {
       "platform": "591",
       "externalId": "22527251",
       "rent": 7000,
-      "hash": "a7700283d850a5c0",
-      "updatedAt": "2026-12-17T10:49:03.452Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "b71e36eec2807a0f",
+      "updatedAt": "2026-12-15T20:17:48.826Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22525622": {
       "platform": "591",
       "externalId": "22525622",
       "rent": 6300,
-      "hash": "c57a6b6487c65875",
-      "updatedAt": "2026-12-17T10:49:03.452Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "e01d6d34bfd9f5d5",
+      "updatedAt": "2026-12-15T20:17:48.826Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "ddroom:iatgei6sopp4zcfq": {
@@ -162816,19 +162816,19 @@
     "591:22529615": {
       "platform": "591",
       "externalId": "22529615",
-      "rent": 16500,
-      "hash": "7b5fc6c2ac8db74a",
-      "updatedAt": "2026-12-16T14:52:17.787Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "rent": 16000,
+      "hash": "5c520edee42664d3",
+      "updatedAt": "2026-12-17T15:14:16.568Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22529818": {
       "platform": "591",
       "externalId": "22529818",
-      "rent": 22500,
-      "hash": "1d307de49aac6923",
-      "updatedAt": "2026-12-16T15:52:22.700Z",
-      "lastSeenAt": "2026-12-16T22:56:14.204Z",
+      "rent": 22000,
+      "hash": "eecdee003b97d03f",
+      "updatedAt": "2026-12-17T20:14:18.886Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22529694": {
@@ -163878,10 +163878,10 @@
     "591:22533741": {
       "platform": "591",
       "externalId": "22533741",
-      "rent": 18000,
-      "hash": "cdcb6b57613d3e0a",
-      "updatedAt": "2026-12-17T08:43:52.759Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "rent": 17500,
+      "hash": "cc9f68cd11ff228e",
+      "updatedAt": "2026-12-17T15:13:34.817Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533739": {
@@ -163959,10 +163959,10 @@
     "591:22532388": {
       "platform": "591",
       "externalId": "22532388",
-      "rent": 18000,
-      "hash": "8589627abc6222de",
-      "updatedAt": "2026-12-17T10:34:52.761Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "rent": 17500,
+      "hash": "98a1749446308214",
+      "updatedAt": "2026-12-17T18:13:34.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22531565": {
@@ -164257,18 +164257,18 @@
       "platform": "591",
       "externalId": "22533513",
       "rent": 13800,
-      "hash": "3e8b58d741ea2116",
-      "updatedAt": "2026-12-17T07:44:06.276Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "03754136443b31c5",
+      "updatedAt": "2026-12-17T08:13:49.088Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533474": {
       "platform": "591",
       "externalId": "22533474",
-      "rent": 13000,
-      "hash": "bb98ea08daa08908",
-      "updatedAt": "2026-12-17T07:44:06.276Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "rent": 14000,
+      "hash": "a0af185a20631e49",
+      "updatedAt": "2026-12-17T08:13:49.088Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533441": {
@@ -164698,9 +164698,9 @@
       "platform": "591",
       "externalId": "22533273",
       "rent": 10999,
-      "hash": "d582f885ef6f51f4",
-      "updatedAt": "2026-12-17T07:44:11.705Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "a6a2139d792d3984",
+      "updatedAt": "2026-12-17T07:13:54.550Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533204": {
@@ -164923,9 +164923,9 @@
       "platform": "591",
       "externalId": "22534268",
       "rent": 25000,
-      "hash": "65b677e3bb318627",
-      "updatedAt": "2026-12-17T10:39:19.433Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "6641b9a498ef993c",
+      "updatedAt": "2026-12-17T10:14:00.377Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22534193": {
@@ -165913,27 +165913,27 @@
       "platform": "591",
       "externalId": "22527775",
       "rent": 28000,
-      "hash": "62ac86ea872ea123",
-      "updatedAt": "2026-12-17T00:44:46.602Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "624332bf5b331057",
+      "updatedAt": "2026-12-17T00:14:18.886Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22516215": {
       "platform": "591",
       "externalId": "22516215",
       "rent": 27500,
-      "hash": "1d59edce2377e445",
-      "updatedAt": "2026-12-17T07:44:49.503Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "131ecc9d49f4dde0",
+      "updatedAt": "2026-12-17T08:14:21.274Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22534226": {
       "platform": "591",
       "externalId": "22534226",
-      "rent": 13500,
-      "hash": "9e91be005699e2b8",
-      "updatedAt": "2026-12-17T10:30:52.775Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "rent": 12000,
+      "hash": "833ccc0b1afaf72c",
+      "updatedAt": "2026-12-17T13:14:23.960Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22534049": {
@@ -166336,9 +166336,9 @@
       "platform": "591",
       "externalId": "22531584",
       "rent": 18000,
-      "hash": "f98cce3f08c0d5fa",
-      "updatedAt": "2026-12-17T03:45:06.286Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "2dd0bc606fd13c4c",
+      "updatedAt": "2026-12-17T04:14:35.484Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22531527": {
@@ -167002,9 +167002,9 @@
       "platform": "591",
       "externalId": "22533845",
       "rent": 13999,
-      "hash": "2fc8f88efa61faaa",
-      "updatedAt": "2026-12-17T08:45:21.677Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "78050c7e1af830cf",
+      "updatedAt": "2026-12-17T09:14:49.397Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533837": {
@@ -168081,10 +168081,10 @@
     "591:22533013": {
       "platform": "591",
       "externalId": "22533013",
-      "rent": 21000,
-      "hash": "c6790445f79380f9",
-      "updatedAt": "2026-12-17T06:45:43.558Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "rent": 22000,
+      "hash": "19683228fd8b1d9a",
+      "updatedAt": "2026-12-17T07:15:12.963Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22532989": {
@@ -168586,9 +168586,9 @@
       "platform": "591",
       "externalId": "22530517",
       "rent": 17000,
-      "hash": "c189da0d1ca2e465",
-      "updatedAt": "2026-12-17T05:45:50.983Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "8ea627d2e1a9b84d",
+      "updatedAt": "2026-12-17T05:15:17.778Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22530513": {
@@ -168667,9 +168667,9 @@
       "platform": "591",
       "externalId": "22533431",
       "rent": 29500,
-      "hash": "c0361135403b64e9",
-      "updatedAt": "2026-12-17T08:45:58.923Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "698caa052985d578",
+      "updatedAt": "2026-12-17T15:15:21.341Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533352": {
@@ -168748,9 +168748,9 @@
       "platform": "591",
       "externalId": "22532432",
       "rent": 30000,
-      "hash": "d7992dc357f1c123",
-      "updatedAt": "2026-12-17T05:45:58.924Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "fb3ab596c9da49c0",
+      "updatedAt": "2026-12-17T06:15:21.342Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22532358": {
@@ -168892,9 +168892,9 @@
       "platform": "591",
       "externalId": "22531549",
       "rent": 28000,
-      "hash": "cde02291a63c342c",
-      "updatedAt": "2026-12-17T03:46:06.266Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "81a64eb77d9ba49f",
+      "updatedAt": "2026-12-17T03:15:26.734Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22531528": {
@@ -169270,9 +169270,9 @@
       "platform": "591",
       "externalId": "22530999",
       "rent": 16000,
-      "hash": "9b2a161cda255e42",
-      "updatedAt": "2026-12-17T02:46:27.655Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "7e9ba84fcec86528",
+      "updatedAt": "2026-12-17T02:15:42.382Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22530899": {
@@ -169288,9 +169288,9 @@
       "platform": "591",
       "externalId": "22530792",
       "rent": 25000,
-      "hash": "51726e6d9ecda0b5",
-      "updatedAt": "2026-12-17T01:46:27.655Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "7f33f4c40fde8cf1",
+      "updatedAt": "2026-12-17T02:15:42.382Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22530702": {
@@ -169324,9 +169324,9 @@
       "platform": "591",
       "externalId": "22533546",
       "rent": 23000,
-      "hash": "deaab45707e6d714",
-      "updatedAt": "2026-12-17T07:46:34.751Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "8ece649cf696f75e",
+      "updatedAt": "2026-12-17T08:15:47.517Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533275": {
@@ -169423,9 +169423,9 @@
       "platform": "591",
       "externalId": "22530587",
       "rent": 23000,
-      "hash": "6128726592f056f9",
-      "updatedAt": "2026-12-17T01:46:34.751Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "04abf0d69a91b6a4",
+      "updatedAt": "2026-12-17T01:15:47.517Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22530396": {
@@ -169495,9 +169495,9 @@
       "platform": "591",
       "externalId": "22530361",
       "rent": 23000,
-      "hash": "737b656e3907b2b9",
-      "updatedAt": "2026-12-17T00:46:34.752Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "1abdcce1afe5a3a3",
+      "updatedAt": "2026-12-17T00:15:47.517Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22534305": {
@@ -169801,9 +169801,9 @@
       "platform": "591",
       "externalId": "22531062",
       "rent": 21000,
-      "hash": "1426582e7d76601e",
-      "updatedAt": "2026-12-17T02:46:44.569Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "99add8ad784f67cb",
+      "updatedAt": "2026-12-17T02:15:55.717Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22530996": {
@@ -169954,27 +169954,27 @@
       "platform": "591",
       "externalId": "22532943",
       "rent": 20000,
-      "hash": "60d4e4aa10917652",
-      "updatedAt": "2026-12-17T07:47:03.045Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "975d2f28e5380461",
+      "updatedAt": "2026-12-17T13:16:02.940Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22532752": {
       "platform": "591",
       "externalId": "22532752",
       "rent": 28500,
-      "hash": "304c49856b8f1881",
-      "updatedAt": "2026-12-17T06:47:03.045Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "7768aa64b9bc664f",
+      "updatedAt": "2026-12-17T13:16:02.940Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22532299": {
       "platform": "591",
       "externalId": "22532299",
       "rent": 20000,
-      "hash": "c3251f772180aecf",
-      "updatedAt": "2026-12-17T06:47:03.045Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "9f457a3d18193172",
+      "updatedAt": "2026-12-17T06:16:02.940Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22531753": {
@@ -169990,9 +169990,9 @@
       "platform": "591",
       "externalId": "22531741",
       "rent": 20000,
-      "hash": "35dc8f50bc3e5b7b",
-      "updatedAt": "2026-12-17T03:47:03.045Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "0c70f45f812d0346",
+      "updatedAt": "2026-12-17T04:16:02.940Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22531730": {
@@ -170233,9 +170233,9 @@
       "platform": "591",
       "externalId": "22531464",
       "rent": 10800,
-      "hash": "37d46507de26104e",
-      "updatedAt": "2026-12-17T03:47:49.642Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "13f3d8d7a25a7b0d",
+      "updatedAt": "2026-12-17T03:16:46.103Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22533561": {
@@ -170269,9 +170269,9 @@
       "platform": "591",
       "externalId": "22531197",
       "rent": 17000,
-      "hash": "c3b49c1791756a93",
-      "updatedAt": "2026-12-17T02:48:17.426Z",
-      "lastSeenAt": "2026-12-17T10:49:17.300Z",
+      "hash": "bc429f2702d1f4e5",
+      "updatedAt": "2026-12-17T03:17:13.927Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
       "passed": true
     },
     "591:22531162": {
@@ -170425,6 +170425,2436 @@
       "hash": "2752cec1349ba4d8",
       "updatedAt": "2026-12-17T10:54:13.428Z",
       "lastSeenAt": "2026-12-17T10:55:22.040Z",
+      "passed": true
+    },
+    "591:22535306": {
+      "platform": "591",
+      "externalId": "22535306",
+      "rent": 17500,
+      "hash": "85eccc533faffb81",
+      "updatedAt": "2026-12-17T14:13:34.817Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535222": {
+      "platform": "591",
+      "externalId": "22535222",
+      "rent": 17500,
+      "hash": "65f4f86e1b0eabc4",
+      "updatedAt": "2026-12-17T14:13:34.817Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534498": {
+      "platform": "591",
+      "externalId": "22534498",
+      "rent": 3500,
+      "hash": "57db27506e90e246",
+      "updatedAt": "2026-12-17T11:13:34.817Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534441": {
+      "platform": "591",
+      "externalId": "22534441",
+      "rent": 9500,
+      "hash": "25e16249fb6812a9",
+      "updatedAt": "2026-12-17T12:13:34.817Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534430": {
+      "platform": "591",
+      "externalId": "22534430",
+      "rent": 12800,
+      "hash": "983112c6bbdf1d3b",
+      "updatedAt": "2026-12-17T15:13:34.817Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535500": {
+      "platform": "591",
+      "externalId": "22535500",
+      "rent": 19999,
+      "hash": "bbb7cf1ba9d70bec",
+      "updatedAt": "2026-12-17T15:13:41.153Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535202": {
+      "platform": "591",
+      "externalId": "22535202",
+      "rent": 22000,
+      "hash": "d0669662657a0eb1",
+      "updatedAt": "2026-12-17T14:13:41.153Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534355": {
+      "platform": "591",
+      "externalId": "22534355",
+      "rent": 15500,
+      "hash": "dc230efbdf2f66a2",
+      "updatedAt": "2026-12-17T16:13:41.154Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534300": {
+      "platform": "591",
+      "externalId": "22534300",
+      "rent": 16999,
+      "hash": "c051041334e7023c",
+      "updatedAt": "2026-12-17T18:13:41.154Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535715": {
+      "platform": "591",
+      "externalId": "22535715",
+      "rent": 20000,
+      "hash": "9c376e5bdd550018",
+      "updatedAt": "2026-12-17T17:13:46.151Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535705": {
+      "platform": "591",
+      "externalId": "22535705",
+      "rent": 24000,
+      "hash": "6f78ee0eece4c66f",
+      "updatedAt": "2026-12-17T18:13:46.151Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535657": {
+      "platform": "591",
+      "externalId": "22535657",
+      "rent": 23000,
+      "hash": "6d0b87f880348367",
+      "updatedAt": "2026-12-17T16:13:46.151Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535622": {
+      "platform": "591",
+      "externalId": "22535622",
+      "rent": 12500,
+      "hash": "8d965586f31115ab",
+      "updatedAt": "2026-12-17T16:13:46.151Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535352": {
+      "platform": "591",
+      "externalId": "22535352",
+      "rent": 6600,
+      "hash": "d69f0fadb4a2d0f3",
+      "updatedAt": "2026-12-17T15:13:46.151Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535324": {
+      "platform": "591",
+      "externalId": "22535324",
+      "rent": 13999,
+      "hash": "5dbfe63cd9ed4cae",
+      "updatedAt": "2026-12-17T19:19:46.151Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535122": {
+      "platform": "591",
+      "externalId": "22535122",
+      "rent": 18000,
+      "hash": "4beab23495235eb2",
+      "updatedAt": "2026-12-17T17:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534969": {
+      "platform": "591",
+      "externalId": "22534969",
+      "rent": 4000,
+      "hash": "542fef676bc67883",
+      "updatedAt": "2026-12-17T13:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534874": {
+      "platform": "591",
+      "externalId": "22534874",
+      "rent": 24000,
+      "hash": "024b6b5188ef8d77",
+      "updatedAt": "2026-12-17T12:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534759": {
+      "platform": "591",
+      "externalId": "22534759",
+      "rent": 25999,
+      "hash": "3ea4f063c9bfa9c9",
+      "updatedAt": "2026-12-17T12:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534676": {
+      "platform": "591",
+      "externalId": "22534676",
+      "rent": 3500,
+      "hash": "68102b005ce2e70f",
+      "updatedAt": "2026-12-17T12:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22503985": {
+      "platform": "591",
+      "externalId": "22503985",
+      "rent": 21500,
+      "hash": "8d4b3291b6b16290",
+      "updatedAt": "2026-12-17T14:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534632": {
+      "platform": "591",
+      "externalId": "22534632",
+      "rent": 16000,
+      "hash": "1069351f03270166",
+      "updatedAt": "2026-12-17T11:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534531": {
+      "platform": "591",
+      "externalId": "22534531",
+      "rent": 20000,
+      "hash": "0852e4612d060c11",
+      "updatedAt": "2026-12-17T11:13:46.152Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535698": {
+      "platform": "591",
+      "externalId": "22535698",
+      "rent": 14500,
+      "hash": "f2b53e6213c6fa2e",
+      "updatedAt": "2026-12-17T17:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535558": {
+      "platform": "591",
+      "externalId": "22535558",
+      "rent": 14500,
+      "hash": "af55d239dcc438a8",
+      "updatedAt": "2026-12-17T15:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535288": {
+      "platform": "591",
+      "externalId": "22535288",
+      "rent": 22000,
+      "hash": "403f739039e76a9e",
+      "updatedAt": "2026-12-17T14:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535272": {
+      "platform": "591",
+      "externalId": "22535272",
+      "rent": 16000,
+      "hash": "9256212a061712a8",
+      "updatedAt": "2026-12-17T14:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535225": {
+      "platform": "591",
+      "externalId": "22535225",
+      "rent": 22000,
+      "hash": "3353318629330ab9",
+      "updatedAt": "2026-12-17T14:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534602": {
+      "platform": "591",
+      "externalId": "22534602",
+      "rent": 24000,
+      "hash": "d57751dddb272420",
+      "updatedAt": "2026-12-17T11:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534558": {
+      "platform": "591",
+      "externalId": "22534558",
+      "rent": 28000,
+      "hash": "b25ffa42cf529e16",
+      "updatedAt": "2026-12-17T15:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534406": {
+      "platform": "591",
+      "externalId": "22534406",
+      "rent": 25897,
+      "hash": "94409bffb61b3422",
+      "updatedAt": "2026-12-17T19:14:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534362": {
+      "platform": "591",
+      "externalId": "22534362",
+      "rent": 17497,
+      "hash": "4097c6d39e831b9e",
+      "updatedAt": "2026-12-17T18:13:52.067Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22533376": {
+      "platform": "591",
+      "externalId": "22533376",
+      "rent": 14500,
+      "hash": "1008980ccbe2e21e",
+      "updatedAt": "2026-12-17T14:13:54.550Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535679": {
+      "platform": "591",
+      "externalId": "22535679",
+      "rent": 17800,
+      "hash": "ce43a2b790c39530",
+      "updatedAt": "2026-12-17T17:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535648": {
+      "platform": "591",
+      "externalId": "22535648",
+      "rent": 18000,
+      "hash": "d921464bff0bcc6a",
+      "updatedAt": "2026-12-17T16:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535634": {
+      "platform": "591",
+      "externalId": "22535634",
+      "rent": 29500,
+      "hash": "dfd7350040aecc73",
+      "updatedAt": "2026-12-17T16:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535630": {
+      "platform": "591",
+      "externalId": "22535630",
+      "rent": 28900,
+      "hash": "9ff8c320eb442394",
+      "updatedAt": "2026-12-17T16:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535584": {
+      "platform": "591",
+      "externalId": "22535584",
+      "rent": 18000,
+      "hash": "ad3ef097b0a2d66a",
+      "updatedAt": "2026-12-17T16:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535554": {
+      "platform": "591",
+      "externalId": "22535554",
+      "rent": 29500,
+      "hash": "c1af3ada17b2205a",
+      "updatedAt": "2026-12-17T15:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535519": {
+      "platform": "591",
+      "externalId": "22535519",
+      "rent": 11500,
+      "hash": "f11332963e43393e",
+      "updatedAt": "2026-12-17T15:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535357": {
+      "platform": "591",
+      "externalId": "22535357",
+      "rent": 18000,
+      "hash": "5ba3a09f3bd55641",
+      "updatedAt": "2026-12-17T15:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535050": {
+      "platform": "591",
+      "externalId": "22535050",
+      "rent": 14000,
+      "hash": "7896c54c22a3dfd4",
+      "updatedAt": "2026-12-17T17:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535158": {
+      "platform": "591",
+      "externalId": "22535158",
+      "rent": 9500,
+      "hash": "ad82eacb91de74a1",
+      "updatedAt": "2026-12-17T16:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535157": {
+      "platform": "591",
+      "externalId": "22535157",
+      "rent": 23000,
+      "hash": "aa8b5d086dfad569",
+      "updatedAt": "2026-12-17T14:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534965": {
+      "platform": "591",
+      "externalId": "22534965",
+      "rent": 18000,
+      "hash": "d878578e0650bc6e",
+      "updatedAt": "2026-12-17T15:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22533591": {
+      "platform": "591",
+      "externalId": "22533591",
+      "rent": 21500,
+      "hash": "a6c2b1f4e747026c",
+      "updatedAt": "2026-12-17T13:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534726": {
+      "platform": "591",
+      "externalId": "22534726",
+      "rent": 29000,
+      "hash": "ac0b9d10ac6a5319",
+      "updatedAt": "2026-12-17T15:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22348322": {
+      "platform": "591",
+      "externalId": "22348322",
+      "rent": 25000,
+      "hash": "40da243aeb0b9cd1",
+      "updatedAt": "2026-12-17T12:13:57.514Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534460": {
+      "platform": "591",
+      "externalId": "22534460",
+      "rent": 8000,
+      "hash": "08d7b289e27e2b70",
+      "updatedAt": "2026-12-17T15:13:57.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534438": {
+      "platform": "591",
+      "externalId": "22534438",
+      "rent": 25000,
+      "hash": "72bef27a6243658a",
+      "updatedAt": "2026-12-17T11:13:57.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534431": {
+      "platform": "591",
+      "externalId": "22534431",
+      "rent": 11800,
+      "hash": "4d31d5400ad36246",
+      "updatedAt": "2026-12-17T10:13:57.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534398": {
+      "platform": "591",
+      "externalId": "22534398",
+      "rent": 9000,
+      "hash": "e8c50a3fd2be43e3",
+      "updatedAt": "2026-12-17T10:13:57.515Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534336": {
+      "platform": "591",
+      "externalId": "22534336",
+      "rent": 19500,
+      "hash": "09ed1293066980d4",
+      "updatedAt": "2026-12-17T10:14:00.376Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535545": {
+      "platform": "591",
+      "externalId": "22535545",
+      "rent": 22000,
+      "hash": "44c8029f7cb9ef1c",
+      "updatedAt": "2026-12-17T15:14:02.923Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534944": {
+      "platform": "591",
+      "externalId": "22534944",
+      "rent": 13000,
+      "hash": "52ed18332fc44a31",
+      "updatedAt": "2026-12-17T13:14:02.923Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:17004153": {
+      "platform": "591",
+      "externalId": "17004153",
+      "rent": 8500,
+      "hash": "4f8eac708d5e66e1",
+      "updatedAt": "2026-12-17T15:14:02.924Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534260": {
+      "platform": "591",
+      "externalId": "22534260",
+      "rent": 8800,
+      "hash": "5f4362e45c530541",
+      "updatedAt": "2026-12-17T10:14:02.924Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535540": {
+      "platform": "591",
+      "externalId": "22535540",
+      "rent": 8500,
+      "hash": "d1fdca099cfd53eb",
+      "updatedAt": "2026-12-17T15:14:08.476Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535425": {
+      "platform": "591",
+      "externalId": "22535425",
+      "rent": 7999,
+      "hash": "1c102bf457b2b053",
+      "updatedAt": "2026-12-17T15:14:08.476Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535326": {
+      "platform": "591",
+      "externalId": "22535326",
+      "rent": 10000,
+      "hash": "fb82b7026cd11521",
+      "updatedAt": "2026-12-17T14:14:08.476Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535322": {
+      "platform": "591",
+      "externalId": "22535322",
+      "rent": 16000,
+      "hash": "042003ef655c5e21",
+      "updatedAt": "2026-12-17T15:14:08.476Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535263": {
+      "platform": "591",
+      "externalId": "22535263",
+      "rent": 12000,
+      "hash": "8dca26ad5a0d0391",
+      "updatedAt": "2026-12-17T14:14:08.477Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535240": {
+      "platform": "591",
+      "externalId": "22535240",
+      "rent": 10000,
+      "hash": "5fc0f33e278f4d32",
+      "updatedAt": "2026-12-17T15:14:08.477Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535094": {
+      "platform": "591",
+      "externalId": "22535094",
+      "rent": 15000,
+      "hash": "7061c72432916d37",
+      "updatedAt": "2026-12-17T13:14:08.477Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534774": {
+      "platform": "591",
+      "externalId": "22534774",
+      "rent": 13000,
+      "hash": "8b9cae4354f29bc9",
+      "updatedAt": "2026-12-17T16:14:10.754Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534610": {
+      "platform": "591",
+      "externalId": "22534610",
+      "rent": 17500,
+      "hash": "b8e8bc03d8ca3707",
+      "updatedAt": "2026-12-17T20:09:10.755Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534604": {
+      "platform": "591",
+      "externalId": "22534604",
+      "rent": 17500,
+      "hash": "0398e5ec3e882db6",
+      "updatedAt": "2026-12-17T11:14:10.755Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535686": {
+      "platform": "591",
+      "externalId": "22535686",
+      "rent": 16000,
+      "hash": "1f5ea33498a7873f",
+      "updatedAt": "2026-12-17T17:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535557": {
+      "platform": "591",
+      "externalId": "22535557",
+      "rent": 16000,
+      "hash": "0aba6cd81aca5552",
+      "updatedAt": "2026-12-17T15:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535552": {
+      "platform": "591",
+      "externalId": "22535552",
+      "rent": 16000,
+      "hash": "75513c260a1f4952",
+      "updatedAt": "2026-12-17T15:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535476": {
+      "platform": "591",
+      "externalId": "22535476",
+      "rent": 10000,
+      "hash": "ed710d0b46afaedf",
+      "updatedAt": "2026-12-17T15:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535473": {
+      "platform": "591",
+      "externalId": "22535473",
+      "rent": 10000,
+      "hash": "5627fd810e3be5d2",
+      "updatedAt": "2026-12-17T15:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535389": {
+      "platform": "591",
+      "externalId": "22535389",
+      "rent": 28000,
+      "hash": "47aca10b36b94800",
+      "updatedAt": "2026-12-17T16:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535310": {
+      "platform": "591",
+      "externalId": "22535310",
+      "rent": 24500,
+      "hash": "2ef39679b48a8571",
+      "updatedAt": "2026-12-17T19:14:13.832Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535237": {
+      "platform": "591",
+      "externalId": "22535237",
+      "rent": 9800,
+      "hash": "0fb66b252b4cd2ba",
+      "updatedAt": "2026-12-17T14:14:13.833Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535176": {
+      "platform": "591",
+      "externalId": "22535176",
+      "rent": 15000,
+      "hash": "d2d03a3a2f73cf1c",
+      "updatedAt": "2026-12-17T14:14:13.833Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535118": {
+      "platform": "591",
+      "externalId": "22535118",
+      "rent": 15000,
+      "hash": "0f2997bcd3893877",
+      "updatedAt": "2026-12-17T16:14:13.833Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535064": {
+      "platform": "591",
+      "externalId": "22535064",
+      "rent": 15000,
+      "hash": "e1cb255f96e0618d",
+      "updatedAt": "2026-12-17T13:14:13.833Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22530125": {
+      "platform": "591",
+      "externalId": "22530125",
+      "rent": 12000,
+      "hash": "805f5a220dad2071",
+      "updatedAt": "2026-12-17T17:14:13.833Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534480": {
+      "platform": "591",
+      "externalId": "22534480",
+      "rent": 20000,
+      "hash": "4e9db3b83b4bd657",
+      "updatedAt": "2026-12-17T11:14:13.833Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535282": {
+      "platform": "591",
+      "externalId": "22535282",
+      "rent": 17000,
+      "hash": "242549811f62896f",
+      "updatedAt": "2026-12-17T14:14:23.960Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535137": {
+      "platform": "591",
+      "externalId": "22535137",
+      "rent": 11498,
+      "hash": "58fc4b324d034757",
+      "updatedAt": "2026-12-17T18:14:23.960Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22532348": {
+      "platform": "591",
+      "externalId": "22532348",
+      "rent": 3500,
+      "hash": "b276d9fde058a348",
+      "updatedAt": "2026-12-17T13:14:23.960Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534662": {
+      "platform": "591",
+      "externalId": "22534662",
+      "rent": 6900,
+      "hash": "d3c438c61eb404a4",
+      "updatedAt": "2026-12-17T12:14:23.960Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535311": {
+      "platform": "591",
+      "externalId": "22535311",
+      "rent": 23999,
+      "hash": "eeff258566d7652f",
+      "updatedAt": "2026-12-17T15:14:29.764Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534671": {
+      "platform": "591",
+      "externalId": "22534671",
+      "rent": 8300,
+      "hash": "3179b36cd02ff114",
+      "updatedAt": "2026-12-17T12:14:29.764Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535504": {
+      "platform": "591",
+      "externalId": "22535504",
+      "rent": 7800,
+      "hash": "bd7af84a80d57350",
+      "updatedAt": "2026-12-17T15:14:35.483Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535351": {
+      "platform": "591",
+      "externalId": "22535351",
+      "rent": 7000,
+      "hash": "2c323f297c563100",
+      "updatedAt": "2026-12-17T15:14:35.483Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535320": {
+      "platform": "591",
+      "externalId": "22535320",
+      "rent": 22500,
+      "hash": "e454e62bbcfd36a8",
+      "updatedAt": "2026-12-17T14:14:35.483Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535113": {
+      "platform": "591",
+      "externalId": "22535113",
+      "rent": 30000,
+      "hash": "8c3ccf1b630a0c54",
+      "updatedAt": "2026-12-17T13:14:35.483Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534727": {
+      "platform": "591",
+      "externalId": "22534727",
+      "rent": 3300,
+      "hash": "f41bdf6b4cb821cc",
+      "updatedAt": "2026-12-17T15:14:35.483Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535759": {
+      "platform": "591",
+      "externalId": "22535759",
+      "rent": 24000,
+      "hash": "e8a9bd2a10cc2bde",
+      "updatedAt": "2026-12-17T18:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535734": {
+      "platform": "591",
+      "externalId": "22535734",
+      "rent": 23800,
+      "hash": "3a2dad4054f10e89",
+      "updatedAt": "2026-12-17T18:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535704": {
+      "platform": "591",
+      "externalId": "22535704",
+      "rent": 15500,
+      "hash": "df9ddce1b1001c39",
+      "updatedAt": "2026-12-17T17:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535688": {
+      "platform": "591",
+      "externalId": "22535688",
+      "rent": 13500,
+      "hash": "ac7d5f5c2ee0a93d",
+      "updatedAt": "2026-12-17T17:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535676": {
+      "platform": "591",
+      "externalId": "22535676",
+      "rent": 17000,
+      "hash": "b0bd242cf9b84706",
+      "updatedAt": "2026-12-17T17:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535668": {
+      "platform": "591",
+      "externalId": "22535668",
+      "rent": 13800,
+      "hash": "2cdf62888cfe5900",
+      "updatedAt": "2026-12-17T17:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535666": {
+      "platform": "591",
+      "externalId": "22535666",
+      "rent": 10000,
+      "hash": "8bd60a84333fec86",
+      "updatedAt": "2026-12-17T17:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535663": {
+      "platform": "591",
+      "externalId": "22535663",
+      "rent": 11000,
+      "hash": "3790b07df2211285",
+      "updatedAt": "2026-12-17T17:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535653": {
+      "platform": "591",
+      "externalId": "22535653",
+      "rent": 13000,
+      "hash": "d0662b256eae33f1",
+      "updatedAt": "2026-12-17T16:14:40.863Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535651": {
+      "platform": "591",
+      "externalId": "22535651",
+      "rent": 15000,
+      "hash": "cd9194bee01de949",
+      "updatedAt": "2026-12-17T16:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535639": {
+      "platform": "591",
+      "externalId": "22535639",
+      "rent": 24000,
+      "hash": "aa737d67bf308096",
+      "updatedAt": "2026-12-17T16:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535553": {
+      "platform": "591",
+      "externalId": "22535553",
+      "rent": 11999,
+      "hash": "3a40a49cf1a10097",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22530337": {
+      "platform": "591",
+      "externalId": "22530337",
+      "rent": 18000,
+      "hash": "3cb889f948bf13ab",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22454758": {
+      "platform": "591",
+      "externalId": "22454758",
+      "rent": 14800,
+      "hash": "b2c2df183b7e6c44",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535494": {
+      "platform": "591",
+      "externalId": "22535494",
+      "rent": 18499,
+      "hash": "141adc7ee09c8ba8",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535435": {
+      "platform": "591",
+      "externalId": "22535435",
+      "rent": 10999,
+      "hash": "6741e83899f86270",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535431": {
+      "platform": "591",
+      "externalId": "22535431",
+      "rent": 10999,
+      "hash": "82ece10a0ba502bf",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535414": {
+      "platform": "591",
+      "externalId": "22535414",
+      "rent": 19500,
+      "hash": "23b0c9aea8eccb35",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535375": {
+      "platform": "591",
+      "externalId": "22535375",
+      "rent": 19500,
+      "hash": "5044ce8c8b6b3a9f",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535360": {
+      "platform": "591",
+      "externalId": "22535360",
+      "rent": 19999,
+      "hash": "0e763bc62375e28d",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535178": {
+      "platform": "591",
+      "externalId": "22535178",
+      "rent": 15000,
+      "hash": "efb1e95cfb821fb4",
+      "updatedAt": "2026-12-17T14:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535125": {
+      "platform": "591",
+      "externalId": "22535125",
+      "rent": 15000,
+      "hash": "2bcce28d3edb8b94",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535102": {
+      "platform": "591",
+      "externalId": "22535102",
+      "rent": 17999,
+      "hash": "28c210263fc391ef",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535009": {
+      "platform": "591",
+      "externalId": "22535009",
+      "rent": 30000,
+      "hash": "059aa8e05c7d942b",
+      "updatedAt": "2026-12-17T17:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534968": {
+      "platform": "591",
+      "externalId": "22534968",
+      "rent": 13000,
+      "hash": "8b9eed7245f643bc",
+      "updatedAt": "2026-12-17T13:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534934": {
+      "platform": "591",
+      "externalId": "22534934",
+      "rent": 15000,
+      "hash": "b76f92cb15e64126",
+      "updatedAt": "2026-12-17T13:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534881": {
+      "platform": "591",
+      "externalId": "22534881",
+      "rent": 24000,
+      "hash": "02dea36fb40c61f7",
+      "updatedAt": "2026-12-17T12:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534834": {
+      "platform": "591",
+      "externalId": "22534834",
+      "rent": 4800,
+      "hash": "707a092df3ee899c",
+      "updatedAt": "2026-12-17T15:14:40.864Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534710": {
+      "platform": "591",
+      "externalId": "22534710",
+      "rent": 13000,
+      "hash": "a76b8957e4624236",
+      "updatedAt": "2026-12-17T12:14:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534649": {
+      "platform": "591",
+      "externalId": "22534649",
+      "rent": 16000,
+      "hash": "8f1ba37e94673456",
+      "updatedAt": "2026-12-17T11:14:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534618": {
+      "platform": "591",
+      "externalId": "22534618",
+      "rent": 6999,
+      "hash": "03b4d1b2f720a929",
+      "updatedAt": "2026-12-17T11:14:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22339372": {
+      "platform": "591",
+      "externalId": "22339372",
+      "rent": 16000,
+      "hash": "17ef32cc9db9cc33",
+      "updatedAt": "2026-12-17T19:24:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22499714": {
+      "platform": "591",
+      "externalId": "22499714",
+      "rent": 8000,
+      "hash": "d94bfa43e7edd7ea",
+      "updatedAt": "2026-12-17T15:14:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534495": {
+      "platform": "591",
+      "externalId": "22534495",
+      "rent": 15000,
+      "hash": "8c060a36f6202549",
+      "updatedAt": "2026-12-17T11:14:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534473": {
+      "platform": "591",
+      "externalId": "22534473",
+      "rent": 15000,
+      "hash": "57bc297884a32604",
+      "updatedAt": "2026-12-17T14:14:43.912Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535772": {
+      "platform": "591",
+      "externalId": "22535772",
+      "rent": 11800,
+      "hash": "68526db956209c17",
+      "updatedAt": "2026-12-17T19:39:46.937Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535696": {
+      "platform": "591",
+      "externalId": "22535696",
+      "rent": 24000,
+      "hash": "753dfcd6ad3d0074",
+      "updatedAt": "2026-12-17T17:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535694": {
+      "platform": "591",
+      "externalId": "22535694",
+      "rent": 29800,
+      "hash": "ae1c29a03fa9915b",
+      "updatedAt": "2026-12-17T17:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535670": {
+      "platform": "591",
+      "externalId": "22535670",
+      "rent": 11500,
+      "hash": "5ed5559f10f33845",
+      "updatedAt": "2026-12-17T17:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535646": {
+      "platform": "591",
+      "externalId": "22535646",
+      "rent": 25500,
+      "hash": "e669dc141956f8b5",
+      "updatedAt": "2026-12-17T16:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535626": {
+      "platform": "591",
+      "externalId": "22535626",
+      "rent": 28000,
+      "hash": "409813c43f9f6e62",
+      "updatedAt": "2026-12-17T16:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535507": {
+      "platform": "591",
+      "externalId": "22535507",
+      "rent": 17000,
+      "hash": "343175c3cec2c141",
+      "updatedAt": "2026-12-17T15:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535506": {
+      "platform": "591",
+      "externalId": "22535506",
+      "rent": 8500,
+      "hash": "53e1266ff45181d1",
+      "updatedAt": "2026-12-17T19:59:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535374": {
+      "platform": "591",
+      "externalId": "22535374",
+      "rent": 25500,
+      "hash": "92f33fff3a9cf50c",
+      "updatedAt": "2026-12-17T15:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535318": {
+      "platform": "591",
+      "externalId": "22535318",
+      "rent": 25000,
+      "hash": "325972b6c90cf83b",
+      "updatedAt": "2026-12-17T14:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535291": {
+      "platform": "591",
+      "externalId": "22535291",
+      "rent": 12500,
+      "hash": "3379fbd0a5b2ffd9",
+      "updatedAt": "2026-12-17T17:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535271": {
+      "platform": "591",
+      "externalId": "22535271",
+      "rent": 8000,
+      "hash": "9a5faf310fdfb3e4",
+      "updatedAt": "2026-12-17T16:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535205": {
+      "platform": "591",
+      "externalId": "22535205",
+      "rent": 19500,
+      "hash": "51a4eda703486147",
+      "updatedAt": "2026-12-17T14:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535190": {
+      "platform": "591",
+      "externalId": "22535190",
+      "rent": 14500,
+      "hash": "a5269af64799f74a",
+      "updatedAt": "2026-12-17T17:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535143": {
+      "platform": "591",
+      "externalId": "22535143",
+      "rent": 15000,
+      "hash": "f6419de63dcdb4a4",
+      "updatedAt": "2026-12-17T13:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535104": {
+      "platform": "591",
+      "externalId": "22535104",
+      "rent": 25500,
+      "hash": "7f46f377b7a96a66",
+      "updatedAt": "2026-12-17T14:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535018": {
+      "platform": "591",
+      "externalId": "22535018",
+      "rent": 12500,
+      "hash": "2b4820ad33c84190",
+      "updatedAt": "2026-12-17T13:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534956": {
+      "platform": "591",
+      "externalId": "22534956",
+      "rent": 14500,
+      "hash": "3324cb10186bef12",
+      "updatedAt": "2026-12-17T13:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534894": {
+      "platform": "591",
+      "externalId": "22534894",
+      "rent": 25500,
+      "hash": "3f54a35d081a2695",
+      "updatedAt": "2026-12-17T12:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534861": {
+      "platform": "591",
+      "externalId": "22534861",
+      "rent": 12500,
+      "hash": "4e2fa6ae2833e24d",
+      "updatedAt": "2026-12-17T12:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534846": {
+      "platform": "591",
+      "externalId": "22534846",
+      "rent": 21200,
+      "hash": "cbb36a69b97efdf6",
+      "updatedAt": "2026-12-17T12:14:46.938Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534781": {
+      "platform": "591",
+      "externalId": "22534781",
+      "rent": 23000,
+      "hash": "e1c036353c9a413b",
+      "updatedAt": "2026-12-17T12:14:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534779": {
+      "platform": "591",
+      "externalId": "22534779",
+      "rent": 15000,
+      "hash": "f49f3b547d458747",
+      "updatedAt": "2026-12-17T16:14:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534769": {
+      "platform": "591",
+      "externalId": "22534769",
+      "rent": 12000,
+      "hash": "b30689875d0aff63",
+      "updatedAt": "2026-12-17T16:14:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534762": {
+      "platform": "591",
+      "externalId": "22534762",
+      "rent": 29800,
+      "hash": "9b8bdb9e9e15a72b",
+      "updatedAt": "2026-12-17T16:14:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534510": {
+      "platform": "591",
+      "externalId": "22534510",
+      "rent": 7000,
+      "hash": "7641b3d8f281bdb6",
+      "updatedAt": "2026-12-17T19:39:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534468": {
+      "platform": "591",
+      "externalId": "22534468",
+      "rent": 12000,
+      "hash": "c159f3e9c8b9e1ac",
+      "updatedAt": "2026-12-17T11:14:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534404": {
+      "platform": "591",
+      "externalId": "22534404",
+      "rent": 10000,
+      "hash": "30be4e0bc21fd5d6",
+      "updatedAt": "2026-12-17T10:14:46.939Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534332": {
+      "platform": "591",
+      "externalId": "22534332",
+      "rent": 15000,
+      "hash": "f7ea5b44fb679cb3",
+      "updatedAt": "2026-12-17T15:14:49.397Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535598": {
+      "platform": "591",
+      "externalId": "22535598",
+      "rent": 9500,
+      "hash": "4fa2a9f8ccc4a3a0",
+      "updatedAt": "2026-12-17T16:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535377": {
+      "platform": "591",
+      "externalId": "22535377",
+      "rent": 14000,
+      "hash": "532f0fe7cdf4b4ba",
+      "updatedAt": "2026-12-17T15:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535365": {
+      "platform": "591",
+      "externalId": "22535365",
+      "rent": 5500,
+      "hash": "01881d61f7c0fb1d",
+      "updatedAt": "2026-12-17T15:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535341": {
+      "platform": "591",
+      "externalId": "22535341",
+      "rent": 14000,
+      "hash": "e67fa9fe19267039",
+      "updatedAt": "2026-12-17T15:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:20162356": {
+      "platform": "591",
+      "externalId": "20162356",
+      "rent": 20500,
+      "hash": "fb4af61e8a8f3c76",
+      "updatedAt": "2026-12-17T14:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535280": {
+      "platform": "591",
+      "externalId": "22535280",
+      "rent": 25000,
+      "hash": "ed1ad61480eb847f",
+      "updatedAt": "2026-12-17T14:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535252": {
+      "platform": "591",
+      "externalId": "22535252",
+      "rent": 8900,
+      "hash": "7edeb3056f5fcd34",
+      "updatedAt": "2026-12-17T14:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535241": {
+      "platform": "591",
+      "externalId": "22535241",
+      "rent": 21900,
+      "hash": "752a5307163698b8",
+      "updatedAt": "2026-12-17T18:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534816": {
+      "platform": "591",
+      "externalId": "22534816",
+      "rent": 12500,
+      "hash": "a7c4661c6cbfb0d3",
+      "updatedAt": "2026-12-17T12:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534798": {
+      "platform": "591",
+      "externalId": "22534798",
+      "rent": 28000,
+      "hash": "ad039e00abb4769d",
+      "updatedAt": "2026-12-17T12:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534767": {
+      "platform": "591",
+      "externalId": "22534767",
+      "rent": 26800,
+      "hash": "e2d10fee64998afa",
+      "updatedAt": "2026-12-17T12:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534689": {
+      "platform": "591",
+      "externalId": "22534689",
+      "rent": 25800,
+      "hash": "9a4b9f6656b8d3f7",
+      "updatedAt": "2026-12-17T15:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534651": {
+      "platform": "591",
+      "externalId": "22534651",
+      "rent": 11000,
+      "hash": "0d053959848f5411",
+      "updatedAt": "2026-12-17T15:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534374": {
+      "platform": "591",
+      "externalId": "22534374",
+      "rent": 21500,
+      "hash": "c63ddb7904e25330",
+      "updatedAt": "2026-12-17T18:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534372": {
+      "platform": "591",
+      "externalId": "22534372",
+      "rent": 22500,
+      "hash": "8e18af7e865ecc3c",
+      "updatedAt": "2026-12-17T10:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534319": {
+      "platform": "591",
+      "externalId": "22534319",
+      "rent": 8500,
+      "hash": "e7c3f4ff01db595f",
+      "updatedAt": "2026-12-17T15:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534307": {
+      "platform": "591",
+      "externalId": "22534307",
+      "rent": 20000,
+      "hash": "c41d86646540a5eb",
+      "updatedAt": "2026-12-17T10:15:04.488Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535731": {
+      "platform": "591",
+      "externalId": "22535731",
+      "rent": 7000,
+      "hash": "e3b5b27b5ebaae09",
+      "updatedAt": "2026-12-17T18:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535699": {
+      "platform": "591",
+      "externalId": "22535699",
+      "rent": 24000,
+      "hash": "242b1b3f653690bc",
+      "updatedAt": "2026-12-17T17:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535669": {
+      "platform": "591",
+      "externalId": "22535669",
+      "rent": 15800,
+      "hash": "55079a69a193adb1",
+      "updatedAt": "2026-12-17T17:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535625": {
+      "platform": "591",
+      "externalId": "22535625",
+      "rent": 19500,
+      "hash": "2b838c6b0b4b486e",
+      "updatedAt": "2026-12-17T16:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535475": {
+      "platform": "591",
+      "externalId": "22535475",
+      "rent": 26000,
+      "hash": "db780d131f3e3c3d",
+      "updatedAt": "2026-12-17T15:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535379": {
+      "platform": "591",
+      "externalId": "22535379",
+      "rent": 12000,
+      "hash": "fe914e7f4c663df3",
+      "updatedAt": "2026-12-17T15:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535287": {
+      "platform": "591",
+      "externalId": "22535287",
+      "rent": 9500,
+      "hash": "5bc96ad63d84bc09",
+      "updatedAt": "2026-12-17T14:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535088": {
+      "platform": "591",
+      "externalId": "22535088",
+      "rent": 17000,
+      "hash": "93ca2cbf6e7867ba",
+      "updatedAt": "2026-12-17T17:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534903": {
+      "platform": "591",
+      "externalId": "22534903",
+      "rent": 22000,
+      "hash": "deddec6c8d0ec770",
+      "updatedAt": "2026-12-17T13:15:10.553Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534909": {
+      "platform": "591",
+      "externalId": "22534909",
+      "rent": 22000,
+      "hash": "dd431da2e3cb1edf",
+      "updatedAt": "2026-12-17T13:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534859": {
+      "platform": "591",
+      "externalId": "22534859",
+      "rent": 17000,
+      "hash": "53c9cfe5572fbbda",
+      "updatedAt": "2026-12-17T12:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534820": {
+      "platform": "591",
+      "externalId": "22534820",
+      "rent": 11000,
+      "hash": "89dfcdfcc067842c",
+      "updatedAt": "2026-12-17T12:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534721": {
+      "platform": "591",
+      "externalId": "22534721",
+      "rent": 10999,
+      "hash": "b6eaafab7470f87b",
+      "updatedAt": "2026-12-17T15:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534679": {
+      "platform": "591",
+      "externalId": "22534679",
+      "rent": 3000,
+      "hash": "388f9af1049e582b",
+      "updatedAt": "2026-12-17T12:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22497913": {
+      "platform": "591",
+      "externalId": "22497913",
+      "rent": 11200,
+      "hash": "fc451200afa3346d",
+      "updatedAt": "2026-12-17T11:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534598": {
+      "platform": "591",
+      "externalId": "22534598",
+      "rent": 25000,
+      "hash": "b34d02e79fb889a0",
+      "updatedAt": "2026-12-17T11:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534596": {
+      "platform": "591",
+      "externalId": "22534596",
+      "rent": 18000,
+      "hash": "f1b9f005b1f7090c",
+      "updatedAt": "2026-12-17T11:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534513": {
+      "platform": "591",
+      "externalId": "22534513",
+      "rent": 8000,
+      "hash": "233685249d75c911",
+      "updatedAt": "2026-12-17T11:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534486": {
+      "platform": "591",
+      "externalId": "22534486",
+      "rent": 12000,
+      "hash": "823d8230304b48e6",
+      "updatedAt": "2026-12-17T11:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534390": {
+      "platform": "591",
+      "externalId": "22534390",
+      "rent": 13000,
+      "hash": "fdbdb483d9990a71",
+      "updatedAt": "2026-12-17T10:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534343": {
+      "platform": "591",
+      "externalId": "22534343",
+      "rent": 30000,
+      "hash": "83f2c5c0ea338d5b",
+      "updatedAt": "2026-12-17T10:15:10.554Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535777": {
+      "platform": "591",
+      "externalId": "22535777",
+      "rent": 8000,
+      "hash": "bcf77812861a46e9",
+      "updatedAt": "2026-12-17T19:47:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535650": {
+      "platform": "591",
+      "externalId": "22535650",
+      "rent": 7500,
+      "hash": "38ed1375554618cb",
+      "updatedAt": "2026-12-17T17:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535613": {
+      "platform": "591",
+      "externalId": "22535613",
+      "rent": 10999,
+      "hash": "57dd1bc654fc8ea7",
+      "updatedAt": "2026-12-17T16:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535543": {
+      "platform": "591",
+      "externalId": "22535543",
+      "rent": 28000,
+      "hash": "ea7bf6c0fe8c6cc5",
+      "updatedAt": "2026-12-17T15:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535317": {
+      "platform": "591",
+      "externalId": "22535317",
+      "rent": 11000,
+      "hash": "71bb07549dafef96",
+      "updatedAt": "2026-12-17T14:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534916": {
+      "platform": "591",
+      "externalId": "22534916",
+      "rent": 22000,
+      "hash": "4841328b862725b0",
+      "updatedAt": "2026-12-17T13:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534538": {
+      "platform": "591",
+      "externalId": "22534538",
+      "rent": 9000,
+      "hash": "45cd271411d1cd49",
+      "updatedAt": "2026-12-17T11:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22411638": {
+      "platform": "591",
+      "externalId": "22411638",
+      "rent": 26000,
+      "hash": "8c792543e8897690",
+      "updatedAt": "2026-12-17T16:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534357": {
+      "platform": "591",
+      "externalId": "22534357",
+      "rent": 14888,
+      "hash": "b2c9ed2fc176b5bd",
+      "updatedAt": "2026-12-17T10:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534333": {
+      "platform": "591",
+      "externalId": "22534333",
+      "rent": 15499,
+      "hash": "a58aade5e6dcaa25",
+      "updatedAt": "2026-12-17T10:15:15.249Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535616": {
+      "platform": "591",
+      "externalId": "22535616",
+      "rent": 29500,
+      "hash": "48586dbedecaa6b9",
+      "updatedAt": "2026-12-17T16:15:21.341Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535115": {
+      "platform": "591",
+      "externalId": "22535115",
+      "rent": 19000,
+      "hash": "10a9889b0df02aff",
+      "updatedAt": "2026-12-17T13:15:21.341Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534954": {
+      "platform": "591",
+      "externalId": "22534954",
+      "rent": 19900,
+      "hash": "52fe32f07c2c473b",
+      "updatedAt": "2026-12-17T17:15:21.341Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534868": {
+      "platform": "591",
+      "externalId": "22534868",
+      "rent": 25000,
+      "hash": "791d9aeefc52eb99",
+      "updatedAt": "2026-12-17T12:15:21.341Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22533145": {
+      "platform": "591",
+      "externalId": "22533145",
+      "rent": 21000,
+      "hash": "69dfa0a93cf3bfd1",
+      "updatedAt": "2026-12-17T10:15:21.341Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535569": {
+      "platform": "591",
+      "externalId": "22535569",
+      "rent": 12500,
+      "hash": "ce95e0b42069174c",
+      "updatedAt": "2026-12-17T15:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535547": {
+      "platform": "591",
+      "externalId": "22535547",
+      "rent": 26000,
+      "hash": "84abe3906bf23135",
+      "updatedAt": "2026-12-17T17:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535485": {
+      "platform": "591",
+      "externalId": "22535485",
+      "rent": 26000,
+      "hash": "c4164016430e8fea",
+      "updatedAt": "2026-12-17T15:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535392": {
+      "platform": "591",
+      "externalId": "22535392",
+      "rent": 16000,
+      "hash": "92ab6dea5fd45c02",
+      "updatedAt": "2026-12-17T15:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22510336": {
+      "platform": "591",
+      "externalId": "22510336",
+      "rent": 12500,
+      "hash": "ebcbdb958bb44842",
+      "updatedAt": "2026-12-17T13:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534855": {
+      "platform": "591",
+      "externalId": "22534855",
+      "rent": 7000,
+      "hash": "bce8a9af161925ac",
+      "updatedAt": "2026-12-17T12:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534795": {
+      "platform": "591",
+      "externalId": "22534795",
+      "rent": 6500,
+      "hash": "60f85a880086dcd8",
+      "updatedAt": "2026-12-17T12:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534735": {
+      "platform": "591",
+      "externalId": "22534735",
+      "rent": 9000,
+      "hash": "1937f0f049a6269f",
+      "updatedAt": "2026-12-17T16:15:26.733Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535470": {
+      "platform": "591",
+      "externalId": "22535470",
+      "rent": 11000,
+      "hash": "b434526cb2a37162",
+      "updatedAt": "2026-12-17T15:15:32.269Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534920": {
+      "platform": "591",
+      "externalId": "22534920",
+      "rent": 23000,
+      "hash": "b16313801d8b50c0",
+      "updatedAt": "2026-12-17T13:15:32.269Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534635": {
+      "platform": "591",
+      "externalId": "22534635",
+      "rent": 17000,
+      "hash": "23d0e3005b747499",
+      "updatedAt": "2026-12-17T11:15:32.269Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535776": {
+      "platform": "591",
+      "externalId": "22535776",
+      "rent": 22000,
+      "hash": "46c03c2674f920ff",
+      "updatedAt": "2026-12-17T19:54:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535773": {
+      "platform": "591",
+      "externalId": "22535773",
+      "rent": 22000,
+      "hash": "cdbb37ac0ebb2627",
+      "updatedAt": "2026-12-17T19:44:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535771": {
+      "platform": "591",
+      "externalId": "22535771",
+      "rent": 22000,
+      "hash": "04c0757883181fff",
+      "updatedAt": "2026-12-17T19:39:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535768": {
+      "platform": "591",
+      "externalId": "22535768",
+      "rent": 22000,
+      "hash": "b2eacf24334eaafd",
+      "updatedAt": "2026-12-17T19:34:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535765": {
+      "platform": "591",
+      "externalId": "22535765",
+      "rent": 22000,
+      "hash": "0200ef4e6ca0b622",
+      "updatedAt": "2026-12-17T19:29:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535744": {
+      "platform": "591",
+      "externalId": "22535744",
+      "rent": 17800,
+      "hash": "66e0f69901fe2114",
+      "updatedAt": "2026-12-17T18:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535709": {
+      "platform": "591",
+      "externalId": "22535709",
+      "rent": 15800,
+      "hash": "ceda6b5c0a1fb869",
+      "updatedAt": "2026-12-17T17:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535370": {
+      "platform": "591",
+      "externalId": "22535370",
+      "rent": 22000,
+      "hash": "83fad21b27869ab1",
+      "updatedAt": "2026-12-17T15:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535250": {
+      "platform": "591",
+      "externalId": "22535250",
+      "rent": 13000,
+      "hash": "cd8ad3c48c5bdd5b",
+      "updatedAt": "2026-12-17T14:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535166": {
+      "platform": "591",
+      "externalId": "22535166",
+      "rent": 28000,
+      "hash": "c4b9faa3698108e4",
+      "updatedAt": "2026-12-17T14:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535058": {
+      "platform": "591",
+      "externalId": "22535058",
+      "rent": 9000,
+      "hash": "218b1f83042c5911",
+      "updatedAt": "2026-12-17T13:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534574": {
+      "platform": "591",
+      "externalId": "22534574",
+      "rent": 17000,
+      "hash": "4b2d0767cd25f598",
+      "updatedAt": "2026-12-17T12:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534530": {
+      "platform": "591",
+      "externalId": "22534530",
+      "rent": 28000,
+      "hash": "780bd4ba3f4d3a3a",
+      "updatedAt": "2026-12-17T11:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534507": {
+      "platform": "591",
+      "externalId": "22534507",
+      "rent": 11000,
+      "hash": "386e334d03292910",
+      "updatedAt": "2026-12-17T11:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534444": {
+      "platform": "591",
+      "externalId": "22534444",
+      "rent": 11000,
+      "hash": "8f4aabab314838a0",
+      "updatedAt": "2026-12-17T15:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534308": {
+      "platform": "591",
+      "externalId": "22534308",
+      "rent": 8500,
+      "hash": "008877ababbc1970",
+      "updatedAt": "2026-12-17T10:15:36.818Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535762": {
+      "platform": "591",
+      "externalId": "22535762",
+      "rent": 20000,
+      "hash": "92be45c0ed2c902b",
+      "updatedAt": "2026-12-17T18:15:47.516Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534648": {
+      "platform": "591",
+      "externalId": "22534648",
+      "rent": 2500,
+      "hash": "17f1a0ba6ed4391c",
+      "updatedAt": "2026-12-17T12:15:47.516Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534678": {
+      "platform": "591",
+      "externalId": "22534678",
+      "rent": 8500,
+      "hash": "43425daa68205cba",
+      "updatedAt": "2026-12-17T15:15:47.516Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535667": {
+      "platform": "591",
+      "externalId": "22535667",
+      "rent": 18000,
+      "hash": "8b3c76b704294858",
+      "updatedAt": "2026-12-17T17:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535660": {
+      "platform": "591",
+      "externalId": "22535660",
+      "rent": 22800,
+      "hash": "0e95d15cd13101e2",
+      "updatedAt": "2026-12-17T17:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535366": {
+      "platform": "591",
+      "externalId": "22535366",
+      "rent": 21500,
+      "hash": "9f00bf464b3caa30",
+      "updatedAt": "2026-12-17T15:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535267": {
+      "platform": "591",
+      "externalId": "22535267",
+      "rent": 18500,
+      "hash": "8f665476ed347a94",
+      "updatedAt": "2026-12-17T14:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535196": {
+      "platform": "591",
+      "externalId": "22535196",
+      "rent": 13000,
+      "hash": "471b865d4dbb80b0",
+      "updatedAt": "2026-12-17T15:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535039": {
+      "platform": "591",
+      "externalId": "22535039",
+      "rent": 22000,
+      "hash": "a08ec9b099b4b6e1",
+      "updatedAt": "2026-12-17T13:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534844": {
+      "platform": "591",
+      "externalId": "22534844",
+      "rent": 26500,
+      "hash": "7d7fb155a72d7340",
+      "updatedAt": "2026-12-17T12:15:52.711Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534485": {
+      "platform": "591",
+      "externalId": "22534485",
+      "rent": 25000,
+      "hash": "dc738ffdcd0cf7ab",
+      "updatedAt": "2026-12-17T11:15:52.712Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534605": {
+      "platform": "591",
+      "externalId": "22534605",
+      "rent": 6500,
+      "hash": "4e992308d685244e",
+      "updatedAt": "2026-12-17T15:15:57.903Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535445": {
+      "platform": "591",
+      "externalId": "22535445",
+      "rent": 16000,
+      "hash": "90117ed034e4f1e7",
+      "updatedAt": "2026-12-17T19:50:08.518Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534813": {
+      "platform": "591",
+      "externalId": "22534813",
+      "rent": 28000,
+      "hash": "2f00bbdc701f68c8",
+      "updatedAt": "2026-12-17T13:16:08.519Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534470": {
+      "platform": "591",
+      "externalId": "22534470",
+      "rent": 8500,
+      "hash": "116a5e682bb71292",
+      "updatedAt": "2026-12-17T13:16:08.519Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534658": {
+      "platform": "591",
+      "externalId": "22534658",
+      "rent": 25000,
+      "hash": "c0e8f81069df6820",
+      "updatedAt": "2026-12-17T12:16:08.519Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534613": {
+      "platform": "591",
+      "externalId": "22534613",
+      "rent": 27000,
+      "hash": "f10e6d2ece7ab19f",
+      "updatedAt": "2026-12-17T11:16:08.519Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535194": {
+      "platform": "591",
+      "externalId": "22535194",
+      "rent": 30000,
+      "hash": "1abe1e231787a9a8",
+      "updatedAt": "2026-12-17T17:16:13.555Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534914": {
+      "platform": "591",
+      "externalId": "22534914",
+      "rent": 25000,
+      "hash": "e19884453756773e",
+      "updatedAt": "2026-12-17T13:16:13.555Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534410": {
+      "platform": "591",
+      "externalId": "22534410",
+      "rent": 27800,
+      "hash": "722a67bed5dc409f",
+      "updatedAt": "2026-12-17T11:16:13.555Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534321": {
+      "platform": "591",
+      "externalId": "22534321",
+      "rent": 28000,
+      "hash": "0f5fa664cc8204fa",
+      "updatedAt": "2026-12-17T10:16:13.555Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22535224": {
+      "platform": "591",
+      "externalId": "22535224",
+      "rent": 28000,
+      "hash": "7d18baf7fae710db",
+      "updatedAt": "2026-12-17T14:17:13.927Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534706": {
+      "platform": "591",
+      "externalId": "22534706",
+      "rent": 28000,
+      "hash": "74c245d385f917e2",
+      "updatedAt": "2026-12-17T12:17:13.927Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534496": {
+      "platform": "591",
+      "externalId": "22534496",
+      "rent": 27500,
+      "hash": "7d819d921ffec7c4",
+      "updatedAt": "2026-12-17T11:17:13.927Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22532120": {
+      "platform": "591",
+      "externalId": "22532120",
+      "rent": 21000,
+      "hash": "8c21e18df65e76e0",
+      "updatedAt": "2026-12-17T14:17:13.927Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "591:22534849": {
+      "platform": "591",
+      "externalId": "22534849",
+      "rent": 8000,
+      "hash": "afd43ce3d43046f7",
+      "updatedAt": "2026-12-17T12:17:43.985Z",
+      "lastSeenAt": "2026-12-17T20:18:02.100Z",
+      "passed": true
+    },
+    "ddroom:tyy5cj4kqriioydy": {
+      "platform": "ddroom",
+      "externalId": "tyy5cj4kqriioydy",
+      "rent": 23500,
+      "hash": "176ac32a0dc5ee04",
+      "updatedAt": "2026-12-17T20:18:02.723Z",
+      "lastSeenAt": "2026-12-17T20:18:06.857Z",
+      "passed": true
+    },
+    "ddroom:zmbi3o1rhykkb1hv": {
+      "platform": "ddroom",
+      "externalId": "zmbi3o1rhykkb1hv",
+      "rent": 12000,
+      "hash": "11cbc3c1bc6be314",
+      "updatedAt": "2026-12-17T20:18:06.501Z",
+      "lastSeenAt": "2026-12-17T20:18:06.857Z",
+      "passed": true
+    },
+    "ddroom:ag9qqvig8wobcxlx": {
+      "platform": "ddroom",
+      "externalId": "ag9qqvig8wobcxlx",
+      "rent": 7000,
+      "hash": "1bb8ed8a0454ca39",
+      "updatedAt": "2026-12-17T20:18:06.501Z",
+      "lastSeenAt": "2026-12-17T20:18:06.857Z",
+      "passed": true
+    },
+    "ddroom:ixl8lvtuw3iii1ni": {
+      "platform": "ddroom",
+      "externalId": "ixl8lvtuw3iii1ni",
+      "rent": 6000,
+      "hash": "bed313a2d341b975",
+      "updatedAt": "2026-12-17T20:18:06.501Z",
+      "lastSeenAt": "2026-12-17T20:18:06.857Z",
+      "passed": true
+    },
+    "housefun:2024941": {
+      "platform": "housefun",
+      "externalId": "2024941",
+      "rent": 26800,
+      "hash": "5461eeda35eb3904",
+      "updatedAt": "2026-12-17T19:24:08.261Z",
+      "lastSeenAt": "2026-12-17T20:24:08.718Z",
+      "passed": true
+    },
+    "housefun:2020269": {
+      "platform": "housefun",
+      "externalId": "2020269",
+      "rent": 22000,
+      "hash": "19d6eeb974dec81d",
+      "updatedAt": "2026-12-17T19:24:08.261Z",
+      "lastSeenAt": "2026-12-17T20:24:08.718Z",
+      "passed": true
+    },
+    "housefun:2025783": {
+      "platform": "housefun",
+      "externalId": "2025783",
+      "rent": 14000,
+      "hash": "654cbfd421c8829e",
+      "updatedAt": "2026-12-17T19:23:58.215Z",
+      "lastSeenAt": "2026-12-17T20:24:08.718Z",
+      "passed": true
+    },
+    "housefun:2009638": {
+      "platform": "housefun",
+      "externalId": "2009638",
+      "rent": 8500,
+      "hash": "ea13b04474593d81",
+      "updatedAt": "2026-12-17T19:23:58.215Z",
+      "lastSeenAt": "2026-12-17T20:24:08.718Z",
+      "passed": true
+    },
+    "housefun:2009630": {
+      "platform": "housefun",
+      "externalId": "2009630",
+      "rent": 13000,
+      "hash": "44a3c092659cd83e",
+      "updatedAt": "2026-12-17T19:23:58.215Z",
+      "lastSeenAt": "2026-12-17T20:24:08.718Z",
       "passed": true
     }
   }
