@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T10:25:46.558Z",
+  "updatedAt": "2026-12-18T12:48:11.789Z",
   "mode": "update",
-  "totalSeen": 19989,
+  "totalSeen": 20030,
   "entries": {
     "591:22440963": {
       "platform": "591",
@@ -179902,6 +179902,375 @@
       "hash": "9fdd956ac73cd17a",
       "updatedAt": "2026-12-18T10:24:36.963Z",
       "lastSeenAt": "2026-12-18T10:25:46.558Z",
+      "passed": true
+    },
+    "fb:29732244776414654": {
+      "platform": "fb",
+      "externalId": "29732244776414654",
+      "rent": 0,
+      "hash": "e09eda5e6e9d6de1",
+      "updatedAt": "2026-12-18T12:41:26.104Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:29718529871119478": {
+      "platform": "fb",
+      "externalId": "29718529871119478",
+      "rent": 1800,
+      "hash": "de01d6a94a2d8b92",
+      "updatedAt": "2026-12-18T12:41:26.106Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:29717721457866986": {
+      "platform": "fb",
+      "externalId": "29717721457866986",
+      "rent": 45000,
+      "hash": "e9b0aa196fb97aa4",
+      "updatedAt": "2026-12-18T12:41:26.106Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:5705948766295863": {
+      "platform": "fb",
+      "externalId": "5705948766295863",
+      "rent": 30000,
+      "hash": "4e92df1088b91f5a",
+      "updatedAt": "2026-12-18T12:41:26.106Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:29666176353024399": {
+      "platform": "fb",
+      "externalId": "29666176353024399",
+      "rent": 0,
+      "hash": "b82a093ec0b1f1e1",
+      "updatedAt": "2026-12-18T12:41:54.550Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:29664171103224924": {
+      "platform": "fb",
+      "externalId": "29664171103224924",
+      "rent": 0,
+      "hash": "08cc91d1ba9be643",
+      "updatedAt": "2026-12-18T12:41:54.550Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:29661853476790020": {
+      "platform": "fb",
+      "externalId": "29661853476790020",
+      "rent": 6000,
+      "hash": "f7c1b54ba30e1f7c",
+      "updatedAt": "2026-12-18T12:41:54.550Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:995862939977260": {
+      "platform": "fb",
+      "externalId": "995862939977260",
+      "rent": 2000,
+      "hash": "2c1ce23e77aeb525",
+      "updatedAt": "2026-12-18T12:42:25.466Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:1486543206227233": {
+      "platform": "fb",
+      "externalId": "1486543206227233",
+      "rent": 0,
+      "hash": "71ca572b03019dfe",
+      "updatedAt": "2026-12-18T12:42:25.466Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1536553501905388": {
+      "platform": "fb",
+      "externalId": "1536553501905388",
+      "rent": 28000,
+      "hash": "eadbdd33ea6c84ca",
+      "updatedAt": "2026-12-18T12:42:25.466Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:29943401568606370": {
+      "platform": "fb",
+      "externalId": "29943401568606370",
+      "rent": 7000,
+      "hash": "98a8cd3d6b3425bd",
+      "updatedAt": "2026-12-18T12:42:54.034Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:29942904271989433": {
+      "platform": "fb",
+      "externalId": "29942904271989433",
+      "rent": 7000,
+      "hash": "42da40df107d0b9d",
+      "updatedAt": "2026-12-18T12:42:54.034Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:ec2a061efc4b8f": {
+      "platform": "fb",
+      "externalId": "ec2a061efc4b8f",
+      "rent": 0,
+      "hash": "e3e88ab70d78b083",
+      "updatedAt": "2026-12-18T12:42:54.034Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:8c1a5493713b65": {
+      "platform": "fb",
+      "externalId": "8c1a5493713b65",
+      "rent": 0,
+      "hash": "4871ef383e03af52",
+      "updatedAt": "2026-12-18T12:42:54.034Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:e39d1ab3a0192f": {
+      "platform": "fb",
+      "externalId": "e39d1ab3a0192f",
+      "rent": 0,
+      "hash": "944d34c3a021949c",
+      "updatedAt": "2026-12-18T12:42:54.034Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:29878729468406914": {
+      "platform": "fb",
+      "externalId": "29878729468406914",
+      "rent": 0,
+      "hash": "b073f4ada03327d2",
+      "updatedAt": "2026-12-18T12:42:54.034Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1226160996723698": {
+      "platform": "fb",
+      "externalId": "1226160996723698",
+      "rent": 4500,
+      "hash": "c04aad59459ab5b5",
+      "updatedAt": "2026-12-18T12:43:29.425Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2583711532111410": {
+      "platform": "fb",
+      "externalId": "2583711532111410",
+      "rent": 6000,
+      "hash": "9d0c7b590f9afcbe",
+      "updatedAt": "2026-12-18T12:44:01.052Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2586719195143977": {
+      "platform": "fb",
+      "externalId": "2586719195143977",
+      "rent": 29800,
+      "hash": "5dc5a7ea7b73d055",
+      "updatedAt": "2026-12-18T12:44:01.052Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2586730991809464": {
+      "platform": "fb",
+      "externalId": "2586730991809464",
+      "rent": 0,
+      "hash": "d3c01a2ab1040608",
+      "updatedAt": "2026-12-18T12:44:01.052Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:4498634253723337": {
+      "platform": "fb",
+      "externalId": "4498634253723337",
+      "rent": 27800,
+      "hash": "266349d7b9aab0dd",
+      "updatedAt": "2026-12-18T12:44:29.635Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2b88caa3163da6": {
+      "platform": "fb",
+      "externalId": "2b88caa3163da6",
+      "rent": 0,
+      "hash": "a79769976f003959",
+      "updatedAt": "2026-12-18T12:44:29.636Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:4498160050437424": {
+      "platform": "fb",
+      "externalId": "4498160050437424",
+      "rent": 0,
+      "hash": "64d7615282e21bc7",
+      "updatedAt": "2026-12-18T12:44:29.636Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:411f54c5f5f15a": {
+      "platform": "fb",
+      "externalId": "411f54c5f5f15a",
+      "rent": 0,
+      "hash": "3daa50527b064172",
+      "updatedAt": "2026-12-18T12:44:29.636Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1730646108760668": {
+      "platform": "fb",
+      "externalId": "1730646108760668",
+      "rent": 14800,
+      "hash": "bbe328512e1ee13f",
+      "updatedAt": "2026-12-18T12:44:58.652Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2452917932150456": {
+      "platform": "fb",
+      "externalId": "2452917932150456",
+      "rent": 9000,
+      "hash": "24f4af0e9a77d9d1",
+      "updatedAt": "2026-12-18T12:45:29.266Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2452914972150752": {
+      "platform": "fb",
+      "externalId": "2452914972150752",
+      "rent": 10800,
+      "hash": "8e88ae27439c538f",
+      "updatedAt": "2026-12-18T12:45:29.266Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2452913882150861": {
+      "platform": "fb",
+      "externalId": "2452913882150861",
+      "rent": 10800,
+      "hash": "54f19959a88309b6",
+      "updatedAt": "2026-12-18T12:45:29.266Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2452905158818400": {
+      "platform": "fb",
+      "externalId": "2452905158818400",
+      "rent": 0,
+      "hash": "3fed39510b4d59bf",
+      "updatedAt": "2026-12-18T12:45:29.266Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1895712611817843": {
+      "platform": "fb",
+      "externalId": "1895712611817843",
+      "rent": 7500,
+      "hash": "50b1e30be280e75a",
+      "updatedAt": "2026-12-18T12:46:04.533Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:1895688248486946": {
+      "platform": "fb",
+      "externalId": "1895688248486946",
+      "rent": 31000,
+      "hash": "d93d916b6a7668c9",
+      "updatedAt": "2026-12-18T12:46:04.534Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1895676888488082": {
+      "platform": "fb",
+      "externalId": "1895676888488082",
+      "rent": 0,
+      "hash": "78661fb5edad0af2",
+      "updatedAt": "2026-12-18T12:46:04.534Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1047451910972583": {
+      "platform": "fb",
+      "externalId": "1047451910972583",
+      "rent": 10800,
+      "hash": "d7e9b53b05bf84ed",
+      "updatedAt": "2026-12-18T12:46:31.867Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:2455907021874491": {
+      "platform": "fb",
+      "externalId": "2455907021874491",
+      "rent": 15000,
+      "hash": "49a0cf096d0d3796",
+      "updatedAt": "2026-12-18T12:46:31.867Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:1715087527321080": {
+      "platform": "fb",
+      "externalId": "1715087527321080",
+      "rent": 0,
+      "hash": "d92d1d28f08d9f14",
+      "updatedAt": "2026-12-18T12:46:31.867Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:2356519911865008": {
+      "platform": "fb",
+      "externalId": "2356519911865008",
+      "rent": 13888,
+      "hash": "ef7820d49c29d2fd",
+      "updatedAt": "2026-12-18T12:42:31.867Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:3629263590574058": {
+      "platform": "fb",
+      "externalId": "3629263590574058",
+      "rent": 17000,
+      "hash": "8872e1bd90e869e7",
+      "updatedAt": "2026-12-18T12:47:07.025Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:3629250910575326": {
+      "platform": "fb",
+      "externalId": "3629250910575326",
+      "rent": 0,
+      "hash": "4522263ac8303f7a",
+      "updatedAt": "2026-12-18T12:47:07.025Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:3629259410574476": {
+      "platform": "fb",
+      "externalId": "3629259410574476",
+      "rent": 14800,
+      "hash": "1113478ae049fce8",
+      "updatedAt": "2026-12-18T12:47:07.025Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": true
+    },
+    "fb:3573979286135896": {
+      "platform": "fb",
+      "externalId": "3573979286135896",
+      "rent": 12000,
+      "hash": "8a09ea8455a68280",
+      "updatedAt": "2026-12-18T12:47:35.515Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
+      "passed": false
+    },
+    "fb:1656768856131955": {
+      "platform": "fb",
+      "externalId": "1656768856131955",
+      "rent": 28000,
+      "hash": "b97f3753c71ad1e5",
+      "updatedAt": "2026-12-18T12:47:35.515Z",
+      "lastSeenAt": "2026-12-18T12:48:11.789Z",
       "passed": true
     }
   }
