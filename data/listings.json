@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T10:02:41.823Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-20T16:07:52.800Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4525,
-    "normalizedAt": "2026-12-20T10:02:42.055Z"
+    "totalCount": 4524
   },
   "listings": [
     {
@@ -14654,6 +14653,52 @@
           "url": "https://rent.591.com.tw/22430001",
           "rent": 22000,
           "updatedAt": "2026-11-29T18:13:36.960Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_4438dd62d5",
+      "title": "#231461",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區",
+      "rent": 8400,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "松山",
+      "mrtLines": [
+        "綠線"
+      ],
+      "mrtWalkMinutes": 4,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "LINE：@593qqssp",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 77,
+      "aiSummary": "符合：可租補、附陽台、可開伙、近捷運；捷運松山站(綠線)步行約4分；聯絡：LINE：@593qqssp",
+      "imageUrl": "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/940737163_10238211464888206_1928658436633170168_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=nnBkLKQrJxQQ7kNvwEguDJW&_nc_oc=AdrDMOZ-bZhqPozaKqXSWMFJ_NeskBT1BZb-_KkSdqc3c9L-OPMArQgrezyMrpDHzpWm19ARiV8K31aJozLY5zpG&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=5K_4ALCGvmqnAqdULaMkBQ&_nc_ss=7b3a8&oh=00_AQWgnP-BZuKpXMdNU3TKOVOT4vpdTQ-SkuJm1VkBcy0znA&oe=6B2DC3C7",
+      "updatedAt": "2026-12-20T16:06:46.229Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3632186180281799",
+          "url": "https://www.facebook.com/groups/464870710346711/posts/3632186180281799/",
+          "rent": 8400,
+          "updatedAt": "2026-12-20T16:06:46.229Z"
         }
       ]
     },
@@ -96398,6 +96443,52 @@
       ]
     },
     {
+      "id": "rr_a61c18561c",
+      "title": "#235318",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "新北市中和區",
+      "rent": 13800,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": null,
+      "floorText": "2樓",
+      "mrtStation": "中山",
+      "mrtLines": [
+        "紅線",
+        "綠線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "限女性",
+      "aiScore": 69,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運中山站(紅線/綠線)近站",
+      "imageUrl": "https://scontent.ftpe8-2.fna.fbcdn.net/v/t39.30808-6/939708420_10164210590907338_1196357486537854389_n.jpg?stp=dst-jpg_tt6&cstp=mx1477x1108&ctp=s590x590&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=7vaTpp7NUHkQ7kNvwExT6bt&_nc_oc=AdpeRZS9ejGqGCDwDvQAz87LYPQm4e0yOnVGX5N1Lg7cgxLPlQ0iCrX2Fnkpr3JDlR3ZDMEojuSycjZIosDopR8r&_nc_zt=23&_nc_ht=scontent.ftpe8-2.fna&_nc_gid=lhN0hAfBNLGaDF0qPkd-ZA&_nc_ss=7b3a8&oh=00_AQUvNmK20SZ1o6ukPOk7n4wdQdxiB1FAgIz1vy36-yWl3Q&oe=6B2DB5B2",
+      "updatedAt": "2026-12-20T16:07:21.220Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3576811085852716",
+          "url": "https://www.facebook.com/groups/456364951230694/posts/3576811085852716/",
+          "rent": 13800,
+          "updatedAt": "2026-12-20T16:07:21.220Z"
+        }
+      ]
+    },
+    {
       "id": "rr_40709becd0",
       "title": "安邦公園邊間大三房美寓(可申請租補)誠可談!!",
       "city": "新北市",
@@ -107166,49 +107257,6 @@
           "url": "https://rent.591.com.tw/22476390",
           "rent": 25000,
           "updatedAt": "2026-12-07T12:32:22.979Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_2dfac54239",
-      "title": "⭐捷運景平站⭐可炊⭐可租補⭐對外窗套房⭐",
-      "city": "新北市",
-      "district": "中和區",
-      "address": "新北市中和區景平路",
-      "rent": 15000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路/第四臺",
-      "roomType": "雅房",
-      "ping": 6,
-      "floorText": "5F/5F",
-      "mrtStation": "景平",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 69,
-      "aiSummary": "符合：可租補、可開伙、近捷運；捷運景平站近站",
-      "imageUrl": "https://img2.591.com.tw/video/cover/2026-11-29/3338082.png!1000x.water2.png",
-      "updatedAt": "2026-12-07T11:33:02.715Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22475749",
-          "url": "https://rent.591.com.tw/22475749",
-          "rent": 15000,
-          "updatedAt": "2026-12-07T11:33:02.715Z"
         }
       ]
     },
@@ -134336,53 +134384,6 @@
           "url": "https://rent.591.com.tw/22529618",
           "rent": 25000,
           "updatedAt": "2026-12-16T14:53:43.741Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_c5fd384a91",
-      "title": "變頻冷暖冷氣~獨立陽台~採光通風佳~專屬流理台",
-      "city": "新北市",
-      "district": "新店區",
-      "address": "新北市新店區北新路三段211巷",
-      "rent": 25999,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 16,
-      "floorText": "頂樓加蓋",
-      "mrtStation": "大坪林",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [
-        "頂樓加蓋"
-      ],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運大坪林站(綠線)近站；特徵註記：頂樓加蓋",
-      "imageUrl": "https://img2.591.com.tw/house/2024/12/21/173478674124353505.jpg!510x400.jpg",
-      "updatedAt": "2026-12-16T14:29:27.888Z",
-      "updatedText": "33分鐘內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "17974774",
-          "url": "https://rent.591.com.tw/17974774",
-          "rent": 25999,
-          "updatedAt": "2026-12-16T14:29:27.888Z"
         }
       ]
     },
@@ -200979,7 +200980,7 @@
         "可開伙"
       ],
       "featureNotes": [],
-      "contactInfo": "",
+      "contactInfo": "聯絡方式 查看詳細資訊",
       "isBroker": false,
       "identityNote": "未特別限制",
       "aiScore": 50,
@@ -200996,6 +200997,14 @@
           "url": "https://rent.591.com.tw/22421019",
           "rent": 19000,
           "updatedAt": "2026-11-27T17:37:56.934Z"
+        },
+        {
+          "platform": "housefun",
+          "platformLabel": "好房網",
+          "externalId": "1803608",
+          "url": "https://rent.housefun.com.tw/rent/house/1803608/",
+          "rent": 20000,
+          "updatedAt": "2026-12-20T10:01:40.788Z"
         }
       ]
     },
@@ -203700,45 +203709,6 @@
           "url": "https://rent.591.com.tw/22332013",
           "rent": 7000,
           "updatedAt": "2026-11-10T17:39:13.124Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_53023f923a",
-      "title": "深坑寧靜101 邊間方正電梯2大房\\/近老街",
-      "city": "新北市",
-      "district": "深坑區",
-      "address": "新北市深坑區",
-      "rent": 20000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "其他",
-      "ping": 29,
-      "floorText": "未標註",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [],
-      "featureNotes": [],
-      "contactInfo": "聯絡方式 查看詳細資訊",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 44,
-      "aiSummary": "聯絡：聯絡方式 查看詳細資訊",
-      "imageUrl": "https://pic.hfcdn.com/res/DrawImage/ShowPic/150/110/HFRENT07/Z999/ed56cb49-669f-4c76-9f94-d856588c1b24/Z999A001202300001030191029bb8f9.jpg?t=0259",
-      "updatedAt": "2026-12-20T09:59:18.622Z",
-      "updatedText": "1分鐘前",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "housefun",
-          "platformLabel": "好房網",
-          "externalId": "1803608",
-          "url": "https://rent.housefun.com.tw/rent/house/1803608/",
-          "rent": 20000,
-          "updatedAt": "2026-12-20T10:01:40.788Z"
         }
       ]
     },
