@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T19:39:17.463Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-20T04:08:15.619Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4524,
-    "normalizedAt": "2026-12-19T19:39:17.691Z"
+    "totalCount": 4524
   },
   "listings": [
     {
@@ -43648,6 +43647,53 @@
       ]
     },
     {
+      "id": "rr_a905da15cc",
+      "title": "【求租】套房OR分組雅房｜可租補",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區",
+      "rent": 14000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "頂加",
+      "mrtStation": "土城",
+      "mrtLines": [
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "近捷運"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "聯絡方式】",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 73,
+      "aiSummary": "符合：可租補、台水台電、近捷運；捷運土城站(藍線)近站；特徵註記：頂樓加蓋；聯絡：聯絡方式】",
+      "imageUrl": "",
+      "updatedAt": "2026-12-20T04:05:53.340Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1896869968368774",
+          "url": "https://www.facebook.com/groups/180047493384372/posts/1896869968368774/",
+          "rent": 14000,
+          "updatedAt": "2026-12-20T04:05:53.340Z"
+        }
+      ]
+    },
+    {
       "id": "rr_a09b26d6bc",
       "title": "江子翠/獨立陽台/垃圾代收/獨立洗衣機",
       "city": "新北市",
@@ -70712,51 +70758,6 @@
       ]
     },
     {
-      "id": "rr_c13b4c5f36",
-      "title": "✨️近新埔捷運4房雅寓✨️",
-      "city": "新北市",
-      "district": "板橋區",
-      "address": "新北市板橋區介壽街",
-      "rent": 20000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 24.2,
-      "floorText": "4F/4F",
-      "mrtStation": "板橋",
-      "mrtLines": [
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、可開伙、近捷運；捷運板橋站(藍線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/10/04/179110084912652703.jpg!510x400.jpg",
-      "updatedAt": "2026-12-18T03:16:16.351Z",
-      "updatedText": "7小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22536908",
-          "url": "https://rent.591.com.tw/22536908",
-          "rent": 20000,
-          "updatedAt": "2026-12-18T03:16:16.351Z"
-        }
-      ]
-    },
-    {
       "id": "rr_cf0d5103e6",
       "title": "近景美捷運站步行約7分鐘全新床組家電",
       "city": "台北市",
@@ -94480,6 +94481,51 @@
           "url": "https://rent.591.com.tw/22328611",
           "rent": 19800,
           "updatedAt": "2026-11-10T18:15:44.892Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_71ade3388a",
+      "title": "新店區：走路7分鐘捷運新店區公所站｜低樓層大套房｜獨立陽台｜可雙租補 203",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區",
+      "rent": 19888,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "新店區公所",
+      "mrtLines": [
+        "綠線"
+      ],
+      "mrtWalkMinutes": 7,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "0981-600-506",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 69,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運新店區公所站(綠線)步行約7分；聯絡：0981-600-506",
+      "imageUrl": "https://scontent.ftpe8-2.fna.fbcdn.net/v/t39.30808-6/974506145_122218531514911405_6197334326536925007_n.jpg?stp=dst-jpg_tt6&cstp=mx1448x2048&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=WHCdt1emWg4Q7kNvwGL_M8C&_nc_oc=AdqjCQY4ZXHMNPAUXTQOyxtLrMLGqrP7QC-ZK7a8CRAO-DbYbjCceN-3EZ3prYOh-f4&_nc_zt=23&_nc_ht=scontent.ftpe8-2.fna&_nc_gid=cnm7g4YG7komakHB6uwEGQ&_nc_ss=7b3a8&oh=00_AQU0XtVqjkN3j73l9GwtMmL1f8ibpHhB8HcpBJ6WU3uTPA&oe=6B2D322F",
+      "updatedAt": "2026-12-20T04:07:39.850Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1650193786254008",
+          "url": "https://www.facebook.com/commerce/listing/1650193786254008/",
+          "rent": 19888,
+          "updatedAt": "2026-12-20T04:07:39.850Z"
         }
       ]
     },
@@ -121067,6 +121113,52 @@
       ]
     },
     {
+      "id": "rr_9c542eec2d",
+      "title": "#未看房即匯款就是詐騙",
+      "city": "台北市",
+      "district": "中正區",
+      "address": "台北市中正區",
+      "rent": 9000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "其他",
+      "ping": 6,
+      "floorText": "未標註",
+      "mrtStation": "中正紀念堂",
+      "mrtLines": [
+        "紅線",
+        "綠線"
+      ],
+      "mrtWalkMinutes": 1,
+      "bonusTags": [
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "聯絡方式: 0918149063王小姐,請留電話或FB私",
+      "isBroker": true,
+      "identityNote": "限女性",
+      "aiScore": 67,
+      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運中正紀念堂站(紅線/綠線)步行約1分；聯絡：聯絡方式: 0918149063王小姐,請留電話或FB私",
+      "imageUrl": "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/934328862_29905789132379127_2447695618873669539_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s590x590&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=R5l8zHtgpF4Q7kNvwE7ENY-&_nc_oc=AdqFMwd-7q7CyCWE6aU-bU8GGuekVnrqKdKEwSaKBrFgbOMX0oip44LWjVCdH2Ti1po&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=DSZotxnhMJ2fondJYX-IVw&_nc_ss=7b3a8&oh=00_AQXbI0DwpXqxsMYn3YpdvHGtA0NXZrBUUlwO2Fo9fMNK_g&oe=6B2D0EDE",
+      "updatedAt": "2026-12-20T04:05:53.340Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1897393894983048",
+          "url": "https://www.facebook.com/groups/180047493384372/posts/1897393894983048/",
+          "rent": 9000,
+          "updatedAt": "2026-12-20T04:05:53.340Z"
+        }
+      ]
+    },
+    {
       "id": "rr_16c4b132a5",
       "title": "圓山站/大龍商圈/獨立陽台/大空間/一房一廳",
       "city": "台北市",
@@ -133581,51 +133673,6 @@
       ]
     },
     {
-      "id": "rr_779a8b505f",
-      "title": "YT｜新店錦園三房雙陽台",
-      "city": "新北市",
-      "district": "新店區",
-      "address": "新北市新店區五峰路63巷8弄",
-      "rent": 23000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 28.3,
-      "floorText": "3F/5F",
-      "mrtStation": "新店區公所",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運新店區公所站(綠線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/15/179731439729006703.jpg!510x400.jpg",
-      "updatedAt": "2026-12-15T06:03:51.580Z",
-      "updatedText": "18小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22520405",
-          "url": "https://rent.591.com.tw/22520405",
-          "rent": 23000,
-          "updatedAt": "2026-12-15T06:03:51.580Z"
-        }
-      ]
-    },
-    {
       "id": "rr_b2ffe23fc1",
       "title": "★延平北★大橋頭捷運★可寵★延三夜市★低樓層★陽台★",
       "city": "台北市",
@@ -136595,50 +136642,6 @@
           "url": "https://rent.591.com.tw/22464085",
           "rent": 26500,
           "updatedAt": "2026-12-05T08:51:22.811Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_6e85d0e202",
-      "title": "捷運台電大樓站旁螢橋國中後寓5樓頂樓6樓",
-      "city": "台北市",
-      "district": "中正區",
-      "address": "台北市中正區水源路35巷",
-      "rent": 11000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "含管理費/無",
-      "roomType": "整層住家",
-      "ping": 20,
-      "floorText": "5F/5F",
-      "mrtStation": "台電大樓",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "台水台電",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：台水台電、近捷運；捷運台電大樓站(綠線)近站",
-      "imageUrl": "",
-      "updatedAt": "2026-12-05T04:51:25.828Z",
-      "updatedText": "8小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22458312",
-          "url": "https://rent.591.com.tw/22458312",
-          "rent": 11500,
-          "updatedAt": "2026-12-04T08:05:29.282Z"
         }
       ]
     },
