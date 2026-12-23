@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T21:23:46.632Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-23T05:49:40.879Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4554,
-    "normalizedAt": "2026-12-22T21:23:46.958Z"
+    "totalCount": 4555
   },
   "listings": [
     {
@@ -77708,6 +77707,51 @@
       ]
     },
     {
+      "id": "rr_4db1aaa317",
+      "title": "【出租】景安站步行5分鐘｜可租補｜一套三雅｜免服務費",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "新北市中和區",
+      "rent": 14800,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "4樓",
+      "mrtStation": "景安",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": 5,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "聯絡：LINE @846fgdoa",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運景安站(橘線)步行約5分；聯絡：聯絡：LINE @846fgdoa",
+      "imageUrl": "https://scontent.ftpe7-4.fna.fbcdn.net/v/t39.30808-6/977873729_1448582360819901_5728955543254410465_n.jpg?stp=dst-jpg_tt6&cstp=mx960x1280&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=CipkjdOhqHMQ7kNvwFymxzO&_nc_oc=AdqqEUYcAQx8BZuTJ21iTHqeQ5FYVFb0bO29x_tcUMUfR9DLVECou9QZrLnS8FMBa0E&_nc_zt=23&_nc_ht=scontent.ftpe7-4.fna&_nc_gid=tIJKo_3Cz9h9qlk_v2JW_w&_nc_ss=7b3a8&oh=00_AQXOexC_azm_9Ub2TdVvWFUZDpaLb62xOsBfV7a2iWF8ww&oe=6B31377F",
+      "updatedAt": "2026-12-23T05:48:28.656Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3635502076616876",
+          "url": "https://www.facebook.com/groups/464870710346711/posts/3635502076616876/",
+          "rent": 14800,
+          "updatedAt": "2026-12-23T05:48:28.656Z"
+        }
+      ]
+    },
+    {
       "id": "rr_df3823849f",
       "title": "【海山站兩分鐘】→一樓免爬高，可租補",
       "city": "新北市",
@@ -109044,49 +109088,6 @@
           "url": "https://rent.591.com.tw/22520867",
           "rent": 14499,
           "updatedAt": "2026-12-15T07:03:37.096Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_6463e187bb",
-      "title": "社宅🌼中和錦和捷運站公寓3樓🌼3房🏠",
-      "city": "新北市",
-      "district": "中和區",
-      "address": "新北市中和區錦和路",
-      "rent": 23000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 26.1,
-      "floorText": "3F/4F",
-      "mrtStation": "中和",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 69,
-      "aiSummary": "符合：可租補、可開伙、近捷運；捷運中和站近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/15/179731281790300705.jpg!510x400.jpg",
-      "updatedAt": "2026-12-15T06:03:37.097Z",
-      "updatedText": "18小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22520201",
-          "url": "https://rent.591.com.tw/22520201",
-          "rent": 23000,
-          "updatedAt": "2026-12-15T06:03:37.097Z"
         }
       ]
     },
@@ -194542,6 +194543,47 @@
           "url": "https://rent.591.com.tw/22380173",
           "rent": 4000,
           "updatedAt": "2026-11-19T17:38:17.885Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_e8f0b5e80a",
+      "title": "最近在找捷運葫洲站周邊的房子",
+      "city": "",
+      "district": "",
+      "address": "",
+      "rent": 10000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "其他",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "葫洲",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 54,
+      "aiSummary": "符合：近捷運；捷運葫洲站近站",
+      "imageUrl": "",
+      "updatedAt": "2026-12-23T05:47:23.513Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "e69d977b749f90",
+          "url": "https://www.facebook.com/groups/180047493384372/",
+          "rent": 10000,
+          "updatedAt": "2026-12-23T05:47:23.513Z"
         }
       ]
     },
