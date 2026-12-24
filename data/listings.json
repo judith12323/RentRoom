@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T21:09:32.292Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-24T04:07:57.074Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4561,
-    "normalizedAt": "2026-12-23T21:09:32.537Z"
+    "totalCount": 4561
   },
   "listings": [
     {
@@ -13228,6 +13227,54 @@
           "url": "https://rent.591.com.tw/22413289",
           "rent": 14500,
           "updatedAt": "2026-11-26T18:13:09.034Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_d8e00d3261",
+      "title": "【求租人數】：3人 三位女生+一隻吉娃娃(很乖）",
+      "city": "台北市",
+      "district": "萬華區",
+      "address": "台北市萬華區",
+      "rent": 30000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": null,
+      "floorText": "5樓",
+      "mrtStation": "雙連",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "聯絡方式】：請私訊提供地點、租金、可否租補、坪數及房屋照",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 78,
+      "aiSummary": "符合：可租補、台水台電、可開伙、近捷運；捷運雙連站(紅線)近站；特徵註記：頂樓加蓋；聯絡：聯絡方式】：請私訊提供地點、租金、可否租補、坪數及房屋照",
+      "imageUrl": "",
+      "updatedAt": "2026-12-24T04:05:10.238Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "50dc6056db7a6e",
+          "url": "https://www.facebook.com/groups/459966811445588/",
+          "rent": 30000,
+          "updatedAt": "2026-12-24T04:05:10.238Z"
         }
       ]
     },
@@ -60680,6 +60727,68 @@
       ]
     },
     {
+      "id": "rr_8439319c6c",
+      "title": "大安區電梯套房出租",
+      "city": "台北市",
+      "district": "大安區",
+      "address": "台北市大安區",
+      "rent": 21900,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "大安",
+      "mrtLines": [
+        "紅線",
+        "棕線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "LINE｜@439zvsko",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 72,
+      "aiSummary": "符合：可租補、台水台電、近捷運；捷運大安站(紅線/棕線)近站；聯絡：LINE｜@439zvsko",
+      "imageUrl": "https://scontent.ftpe7-4.fna.fbcdn.net/v/t39.30808-6/931880124_2182174116000539_4207436487841446932_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1206x883&ctp=s590x590&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_aid=0&_nc_ohc=Er6juPugQFAQ7kNvwGGPbYW&_nc_oc=AdqC9sWAWaBXIUM_XtpgS37qPsvc35TYZR6X5FHtXJjlOvejMpQ1KexM6poI4h8n1Ow&_nc_zt=23&_nc_ht=scontent.ftpe7-4.fna&_nc_gid=Z3DeSgzvE1dlr0lNktTkag&_nc_ss=7b3a8&oh=00_AQW2yD5nXVs-pHsE3tbKqriylf4RJ_uNNYuk-8DCR10lLA&oe=6B328003",
+      "updatedAt": "2026-12-24T04:05:40.730Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1901831657872605",
+          "url": "https://www.facebook.com/groups/180047493384372/posts/1901831657872605/",
+          "rent": 21900,
+          "updatedAt": "2026-12-24T04:05:40.730Z"
+        },
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "4619328661613400",
+          "url": "https://www.facebook.com/groups/2032594816953477/posts/4619328661613400/",
+          "rent": 21900,
+          "updatedAt": "2026-12-24T04:06:10.981Z"
+        },
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3636822599818157",
+          "url": "https://www.facebook.com/groups/464870710346711/posts/3636822599818157/",
+          "rent": 21900,
+          "updatedAt": "2026-12-24T04:06:45.443Z"
+        }
+      ]
+    },
+    {
       "id": "rr_834b05d671",
       "title": "📚中正紀念堂/1房1廳/獨洗/可寵/租補",
       "city": "台北市",
@@ -103239,52 +103348,6 @@
       ]
     },
     {
-      "id": "rr_4564003bf9",
-      "title": "🌈西門站🔸小資可租補🔸獨立洗衣機🔸垃圾代收🔸",
-      "city": "台北市",
-      "district": "萬華區",
-      "address": "台北市萬華區漢中街",
-      "rent": 16000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 820,
-      "managementFeeNote": "額外費用 820元/月",
-      "roomType": "獨立套房",
-      "ping": 7,
-      "floorText": "5F/9F",
-      "mrtStation": "西門",
-      "mrtLines": [
-        "綠線",
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "獨立洗衣機",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運西門站(綠線/藍線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/02/179618435242398207.jpg!510x400.jpg",
-      "updatedAt": "2026-12-02T11:42:04.186Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22442761",
-          "url": "https://rent.591.com.tw/22442761",
-          "rent": 16000,
-          "updatedAt": "2026-12-02T11:42:04.186Z"
-        }
-      ]
-    },
-    {
       "id": "rr_d6a9a603c6",
       "title": "陽光套房．超明亮．可租補。獨立洗衣機-屋主自租免仲介費",
       "city": "台北市",
@@ -105004,52 +105067,6 @@
           "url": "https://rent.591.com.tw/22440122",
           "rent": 12999,
           "updatedAt": "2026-12-01T13:45:42.255Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_d2dd0a311f",
-      "title": "台電大樓捷運，師大商圈，新裝潢/變頻冷氣，限女性",
-      "city": "台北市",
-      "district": "大安區",
-      "address": "台北市大安區師大路114巷",
-      "rent": 11498,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 5,
-      "floorText": "3F/3F",
-      "mrtStation": "大安",
-      "mrtLines": [
-        "紅線",
-        "棕線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "台水台電",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "限女性",
-      "aiScore": 70,
-      "aiSummary": "符合：台水台電、可開伙、近捷運；捷運大安站(紅線/棕線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/12/179179708070851506.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T13:13:30.107Z",
-      "updatedText": "5小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22436794",
-          "url": "https://rent.591.com.tw/22436794",
-          "rent": 11498,
-          "updatedAt": "2026-12-01T13:13:30.107Z"
         }
       ]
     },
