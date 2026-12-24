@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T11:18:36.203Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-24T16:07:50.854Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4566,
-    "normalizedAt": "2026-12-24T11:18:36.497Z"
+    "totalCount": 4567
   },
   "listings": [
     {
@@ -53743,6 +53742,53 @@
           "url": "https://rent.591.com.tw/22426284",
           "rent": 8800,
           "updatedAt": "2026-11-28T18:15:18.922Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_12a31a35d3",
+      "title": "【套房/雅房出租】：鄰近陽明大學、北護、捷運唭哩岸站",
+      "city": "台北市",
+      "district": "北投區",
+      "address": "台北市北投區",
+      "rent": 10000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": 10,
+      "floorText": "頂加",
+      "mrtStation": "北投",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "台水台電",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "聯絡方式】：房東王小姐 手機：0916082020",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 73,
+      "aiSummary": "符合：台水台電、附陽台、近捷運；捷運北投站(紅線)近站；特徵註記：頂樓加蓋；聯絡：聯絡方式】：房東王小姐 手機：0916082020",
+      "imageUrl": "https://scontent.ftpe8-3.fna.fbcdn.net/v/t39.30808-6/976112271_4893820420846496_3002880645992845379_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=pHLnQtuTJhcQ7kNvwG54z7I&_nc_oc=Ado3Jact7HezWo7SMORQ9ueJtQnEmhnYlZYvotr3DOTRf6pqtCIQyMyJYRe6uz9zW_XSVwbYh0seqEXv7KH2koiq&_nc_zt=23&_nc_ht=scontent.ftpe8-3.fna&_nc_gid=iU-S-6ytk44U2DVPQJGT_Q&_nc_ss=7b3a8&oh=00_AQUxd56en3yO6-prxjYUgzU0PwsHVrNPUqLy29W5i1WJkg&oe=6B330235",
+      "updatedAt": "2026-12-24T16:04:12.282Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "4506741042912658",
+          "url": "https://www.facebook.com/groups/1660561107530680/posts/4506741042912658/",
+          "rent": 10000,
+          "updatedAt": "2026-12-24T16:04:12.282Z"
         }
       ]
     },
@@ -108525,6 +108571,51 @@
       ]
     },
     {
+      "id": "rr_49882bc005",
+      "title": "#急租屋",
+      "city": "台北市",
+      "district": "北投區",
+      "address": "台北市北投區",
+      "rent": 24000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "北投",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 69,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運北投站(紅線)近站",
+      "imageUrl": "",
+      "updatedAt": "2026-12-24T16:04:46.332Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "b3eb097e7a5138",
+          "url": "https://www.facebook.com/groups/588170939674863/",
+          "rent": 24000,
+          "updatedAt": "2026-12-24T16:04:46.332Z"
+        }
+      ]
+    },
+    {
       "id": "rr_cde0763a1d",
       "title": "3分鐘捷運七張邊間採光通風佳 可租補",
       "city": "新北市",
@@ -157139,50 +157230,6 @@
       ]
     },
     {
-      "id": "rr_0e280c3cc4",
-      "title": "可租補/北投站＊溫馨套房＊對外窗",
-      "city": "台北市",
-      "district": "北投區",
-      "address": "台北市北投區清江路",
-      "rent": 12000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 5,
-      "floorText": "4F/4F",
-      "mrtStation": "北投",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 64,
-      "aiSummary": "符合：可租補、近捷運；捷運北投站(紅線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/13/179449943209023801.jpg!510x400.jpg",
-      "updatedAt": "2026-12-02T23:57:22.208Z",
-      "updatedText": "17小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22448118",
-          "url": "https://rent.591.com.tw/22448118",
-          "rent": 12000,
-          "updatedAt": "2026-12-02T23:57:22.208Z"
-        }
-      ]
-    },
-    {
       "id": "rr_49bf39bd15",
       "title": "文山區/萬芳醫院/中國科大大套房(可租補）",
       "city": "台北市",
@@ -157356,50 +157403,6 @@
           "url": "https://rent.591.com.tw/22446073",
           "rent": 12500,
           "updatedAt": "2026-12-02T09:42:22.693Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_4da48c5eac",
-      "title": "🍄近復興崗站/全新首租/1房1廳/可寵/租補501",
-      "city": "台北市",
-      "district": "北投區",
-      "address": "台北市北投區中央北路三段",
-      "rent": 18000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 11,
-      "floorText": "5F/5F",
-      "mrtStation": "復興崗",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 64,
-      "aiSummary": "符合：可租補、近捷運；捷運復興崗站(紅線)近站",
-      "imageUrl": "https://img1.591.com.tw/video/cover/2026-10-31/3301873.png!1000x.water2.png",
-      "updatedAt": "2026-12-02T09:42:15.766Z",
-      "updatedText": "5小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22445984",
-          "url": "https://rent.591.com.tw/22445984",
-          "rent": 18000,
-          "updatedAt": "2026-12-02T09:42:15.766Z"
         }
       ]
     },
@@ -207259,6 +207262,45 @@
           "url": "https://www.facebook.com/groups/459966811445588/posts/2457417838367132/",
           "rent": 23000,
           "updatedAt": "2026-12-22T12:25:56.720Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_2d91e91dc7",
+      "title": "#看房前不用付訂金",
+      "city": "",
+      "district": "",
+      "address": "",
+      "rent": 18400,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "其他",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 42,
+      "aiSummary": "其他，月租 $18,400。",
+      "imageUrl": "https://scontent.ftpe8-2.fna.fbcdn.net/v/t39.30808-6/932419225_10234199196112675_8721858884809524889_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s590x590&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=FJzxMlhNr5oQ7kNvwFX-zps&_nc_oc=AdrHk73n3DM8pOTzUJMJ43BuI07O6nbuEpWXI-FdBpfVmsvdi3L1uJSOmPFOkf93pI2AUqYxfCrP8zN14UH0E9YQ&_nc_zt=23&_nc_ht=scontent.ftpe8-2.fna&_nc_gid=QFuM4clx_cTZWQy3eyNkYA&_nc_ss=7b3a8&oh=00_AQW7JIpQ6TSfkAWP0Wxu97zWQdz9u02XhnKl9u1RjPZnfw&oe=6B32FD01",
+      "updatedAt": "2026-12-24T16:05:49.022Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1902379947817776",
+          "url": "https://www.facebook.com/groups/180047493384372/posts/1902379947817776/",
+          "rent": 18400,
+          "updatedAt": "2026-12-24T16:05:49.022Z"
         }
       ]
     },
