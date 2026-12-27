@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T11:05:48.124Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-27T13:46:56.584Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4571,
-    "normalizedAt": "2026-12-27T11:05:48.414Z"
+    "totalCount": 4571
   },
   "listings": [
     {
@@ -87069,6 +87068,51 @@
       ]
     },
     {
+      "id": "rr_28d34ebcdd",
+      "title": "【出租】雅房（屋主自租）",
+      "city": "台北市",
+      "district": "北投區",
+      "address": "台北市北投區",
+      "rent": 7800,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "北投",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "聯絡人姓名/電話】：洪媽媽/0975206136",
+      "isBroker": false,
+      "identityNote": "限男性",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運北投站(紅線)近站；聯絡：聯絡人姓名/電話】：洪媽媽/0975206136",
+      "imageUrl": "https://scontent-tpe1-1.xx.fbcdn.net/v/t39.30808-6/984761934_30187303870882193_3919090443480293955_n.jpg?stp=dst-jpg_tt6&cstp=mx828x621&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=_ClDRYAQrNoQ7kNvwGujhr1&_nc_oc=Adq_hnLPR1Yrl8wDBbezPnrV7ovezCGt0jSj-kWrcy4456ISf_L343uw78OvKAn4CJc&_nc_zt=23&_nc_ht=scontent-tpe1-1.xx&_nc_gid=UKcXoLInF7Mb0DUEPXRnKw&_nc_ss=7b3a8&oh=00_AQZkPUPLDh234blpNFBkCqlYkwEDgwJIncJgvNbQsHHhsw&oe=6B3702CA",
+      "updatedAt": "2026-12-27T13:43:16.062Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "4508760649377364",
+          "url": "https://www.facebook.com/groups/1660561107530680/posts/4508760649377364/",
+          "rent": 7800,
+          "updatedAt": "2026-12-27T13:43:16.062Z"
+        }
+      ]
+    },
+    {
       "id": "rr_765f8646ec",
       "title": "南京三民/垃圾代收、電梯、可寵、租補、可伙、對外窗、獨洗",
       "city": "台北市",
@@ -145437,6 +145481,51 @@
       ]
     },
     {
+      "id": "rr_8d4f1335a5",
+      "title": "【出租文】(可申請租屋補貼)(可申請租屋補貼)",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區",
+      "rent": 26000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": 32.44,
+      "floorText": "11樓",
+      "mrtStation": "關渡",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "聯絡方式】",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 66,
+      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運關渡站(紅線)近站；聯絡：聯絡方式】",
+      "imageUrl": "https://scontent-tpe1-1.xx.fbcdn.net/v/t39.30808-6/936719509_41519697970954821_6719599196636338203_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1108x1477&ctp=s590x590&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=HslW7LIVt0QQ7kNvwFX8FT0&_nc_oc=Adp8q3tm5Qhn-8jnpufOs6j3XaAYLaRdrg7TDmGA5Y0Wd42_jPvS1YCb-liU1l09AnM&_nc_zt=23&_nc_ht=scontent-tpe1-1.xx&_nc_gid=OuF0QA-Xtj7SMxCY1LaDAg&_nc_ss=7b3a8&oh=00_AQa-Xv9vrrq3SaCrP6HHsrvNWGXFdaqexQRUcxq6Q6OHvw&oe=6B36F7B3",
+      "updatedAt": "2026-12-27T13:46:20.786Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "1796275898137457",
+          "url": "https://www.facebook.com/commerce/listing/1796275898137457/",
+          "rent": 26000,
+          "updatedAt": "2026-12-27T13:46:20.786Z"
+        }
+      ]
+    },
+    {
       "id": "rr_60993105d2",
       "title": "士林❣️雙租補稅🌟獨洗陽台🌟裝潢新採光🌟免爬高變頻冷氣",
       "city": "台北市",
@@ -158517,62 +158606,6 @@
           "url": "https://rent.591.com.tw/22495918",
           "rent": 9999,
           "updatedAt": "2026-12-10T14:16:07.237Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_125a165184",
-      "title": "榮總護理學院旁",
-      "city": "台北市",
-      "district": "北投區",
-      "address": "台北市北投區石牌路二段90巷",
-      "rent": 7000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費/網路/第四臺等",
-      "roomType": "分租套房",
-      "ping": 7,
-      "floorText": "頂樓加蓋",
-      "mrtStation": "北投",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "近捷運",
-        "可開伙"
-      ],
-      "featureNotes": [
-        "頂樓加蓋",
-        "地下室"
-      ],
-      "contactInfo": "0970971818",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 64,
-      "aiSummary": "符合：可租補、近捷運；捷運北投站(紅線)近站；特徵註記：頂樓加蓋",
-      "imageUrl": "https://img1.591.com.tw/house/2013/09/18/137946558225114307.jpg!510x400.jpg",
-      "updatedAt": "2026-12-09T15:35:19.056Z",
-      "updatedText": "2小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "fb",
-          "platformLabel": "FB社團",
-          "externalId": "4487685174818245",
-          "url": "https://www.facebook.com/groups/1660561107530680/posts/4487685174818245/",
-          "rent": 7000,
-          "updatedAt": "2026-12-10T06:09:31.627Z"
-        },
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22485214",
-          "url": "https://rent.591.com.tw/22485214",
-          "rent": 8000,
-          "updatedAt": "2026-12-09T15:35:19.056Z"
         }
       ]
     },
@@ -206137,47 +206170,6 @@
           "platformLabel": "591",
           "externalId": "22512422",
           "url": "https://rent.591.com.tw/22512422",
-          "rent": 23000,
-          "updatedAt": "2026-12-14T03:22:02.808Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_aff1ce6a16",
-      "title": "全新裝潢✨高樓層海景溫馨兩房",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區頂罟一路110號（全坤家宜）",
-      "rent": 23000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含車位租金/管理費",
-      "roomType": "整層住家",
-      "ping": 26.3,
-      "floorText": "12F/15F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 49,
-      "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2024/08/05/172283851036288000.jpg!510x400.jpg",
-      "updatedAt": "2026-12-14T03:22:02.808Z",
-      "updatedText": "17小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22512261",
-          "url": "https://rent.591.com.tw/22512261",
           "rent": 23000,
           "updatedAt": "2026-12-14T03:22:02.808Z"
         }
