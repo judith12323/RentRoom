@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T11:38:36.012Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-30T16:07:45.912Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4595,
-    "normalizedAt": "2026-12-30T11:38:36.338Z"
+    "totalCount": 4595
   },
   "listings": [
     {
@@ -5133,6 +5132,51 @@
           "url": "https://rent.591.com.tw/22436488",
           "rent": 11500,
           "updatedAt": "2026-12-01T05:14:41.431Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_ed8b859a77",
+      "title": "近汐止車站 可租補入籍 報稅",
+      "city": "新北市",
+      "district": "汐止區",
+      "address": "新北市汐止區",
+      "rent": 14000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": 7,
+      "floorText": "3樓",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "附陽台",
+        "獨立洗衣機",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "聯絡0909215987張先生,請直接加賴比較快回覆",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 83,
+      "aiSummary": "符合：可租補、台水台電、附陽台、獨立洗衣機、可開伙；聯絡：聯絡0909215987張先生,請直接加賴比較快回覆",
+      "imageUrl": "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/942100572_122152888941396142_4056271085473056486_n.jpg?stp=dst-jpg_tt6&cstp=mx1477x1108&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=70bhrRcPD_EQ7kNvwH88BMS&_nc_oc=AdrTl-kSV8avMDmbHHKJuCUenrqqgNPh3DbPX6AiZld9ZW3jKBDEOgWoAI1eT_RMSXs&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=DmrwT14DEZmQvd10TlTqXA&_nc_ss=7b3a8&oh=00_AQZiYWdakbb6vml_4S332NIgB4gZHefrOOaIawx6hNwo3A&oe=6B3AF9BB",
+      "updatedAt": "2026-12-30T16:07:12.171Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3412421788945490",
+          "url": "https://www.facebook.com/commerce/listing/3412421788945490/",
+          "rent": 14000,
+          "updatedAt": "2026-12-30T16:07:12.171Z"
         }
       ]
     },
@@ -22636,6 +22680,52 @@
           "url": "https://rent.591.com.tw/22430001",
           "rent": 22000,
           "updatedAt": "2026-11-29T18:13:36.960Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_42c331c601",
+      "title": "#231461",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區",
+      "rent": 8400,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": null,
+      "floorText": "未標註",
+      "mrtStation": "松山",
+      "mrtLines": [
+        "綠線"
+      ],
+      "mrtWalkMinutes": 4,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "賴床一下！",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 77,
+      "aiSummary": "符合：可租補、附陽台、可開伙、近捷運；捷運松山站(綠線)步行約4分；聯絡：賴床一下！",
+      "imageUrl": "https://scontent.ftpe8-1.fna.fbcdn.net/v/t39.30808-6/938125517_10238382147155156_742950893443743868_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=LfJutZUBa44Q7kNvwHHSI6e&_nc_oc=AdrxEsV4n_swAE_TTMOshuy8rGqBBUlczaL_h8obI7YeY6yDT-0RnN3TBYB-6Zwq0-8&_nc_zt=23&_nc_ht=scontent.ftpe8-1.fna&_nc_gid=jut7vaI3M8O4naAoM-HrQA&_nc_ss=7b3a8&oh=00_AQZrJEYKOpnzFD5acRbcOcOW6xCD-qrFvkRS-ied3mqPuA&oe=6B3B0743",
+      "updatedAt": "2026-12-30T16:06:45.983Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3645806848919732",
+          "url": "https://www.facebook.com/groups/464870710346711/posts/3645806848919732/",
+          "rent": 8400,
+          "updatedAt": "2026-12-30T16:06:45.983Z"
         }
       ]
     },
@@ -75776,6 +75866,53 @@
       ]
     },
     {
+      "id": "rr_0475d8d503",
+      "title": "【求租｜捷運紅線沿線2房｜單純書香家庭】",
+      "city": "台北市",
+      "district": "北投區",
+      "address": "台北市北投區",
+      "rent": 30000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": null,
+      "floorText": "頂樓加蓋",
+      "mrtStation": "關渡",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "近捷運"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 72,
+      "aiSummary": "符合：可租補、台水台電、近捷運；捷運關渡站(紅線)近站；特徵註記：頂樓加蓋",
+      "imageUrl": "",
+      "updatedAt": "2026-12-30T16:04:01.154Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "e22dad4d46af23",
+          "url": "https://www.facebook.com/groups/1660561107530680/",
+          "rent": 30000,
+          "updatedAt": "2026-12-30T16:04:01.154Z"
+        }
+      ]
+    },
+    {
       "id": "rr_71696af391",
       "title": "💯超級近大安站🌈電梯套房.可報稅可短租.水電吃到飽❗️",
       "city": "台北市",
@@ -83119,6 +83256,53 @@
           "url": "https://rent.591.com.tw/22416651",
           "rent": 16000,
           "updatedAt": "2026-11-26T18:15:10.749Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_fcb8fecf2f",
+      "title": "【租客】：1 人（淡大學生）",
+      "city": "新北市",
+      "district": "淡水區",
+      "address": "新北市淡水區",
+      "rent": 10000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "頂加",
+      "mrtStation": "淡水",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "台水台電",
+        "獨立洗衣機"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "聯絡方式】：您留言",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 71,
+      "aiSummary": "符合：可租補、台水台電、獨立洗衣機；捷運淡水站(紅線)近站；特徵註記：頂樓加蓋；聯絡：聯絡方式】：您留言",
+      "imageUrl": "",
+      "updatedAt": "2026-12-30T16:02:24.273Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "3ed888901888d0",
+          "url": "https://www.facebook.com/groups/1120388168001094/",
+          "rent": 10000,
+          "updatedAt": "2026-12-30T16:02:24.273Z"
         }
       ]
     },
@@ -134830,6 +135014,53 @@
       ]
     },
     {
+      "id": "rr_6bfc163a77",
+      "title": "求獨立套房",
+      "city": "新北市",
+      "district": "淡水區",
+      "address": "新北市淡水區",
+      "rent": 12000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "頂樓加蓋",
+      "mrtStation": "淡水",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "台水台電",
+        "附陽台",
+        "獨立洗衣機"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "聯絡方式】：歡迎私訊或留言",
+      "isBroker": true,
+      "identityNote": "偏好上班族",
+      "aiScore": 68,
+      "aiSummary": "符合：台水台電、附陽台、獨立洗衣機；捷運淡水站(紅線)近站；特徵註記：頂樓加蓋；聯絡：聯絡方式】：歡迎私訊或留言",
+      "imageUrl": "",
+      "updatedAt": "2026-12-30T16:02:24.273Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "003f92a8221b54",
+          "url": "https://www.facebook.com/groups/1120388168001094/",
+          "rent": 12000,
+          "updatedAt": "2026-12-30T16:02:24.273Z"
+        }
+      ]
+    },
+    {
       "id": "rr_6058c5d49d",
       "title": "⛱️可租補🍀社宅免仲⚜️山海大地｜優質1房｜住福房屋",
       "city": "新北市",
@@ -134924,51 +135155,6 @@
           "url": "https://rent.591.com.tw/22272539",
           "rent": 16000,
           "updatedAt": "2026-12-23T06:09:05.766Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_820ce1a765",
-      "title": "新店安坑大套房全新設備&裝潢可社宅可租補",
-      "city": "新北市",
-      "district": "新店區",
-      "address": "新北市新店區裕合街335號",
-      "rent": 16800,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費/水費/網路等",
-      "roomType": "獨立套房",
-      "ping": 13,
-      "floorText": "3F/3F",
-      "mrtStation": "新店",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 68,
-      "aiSummary": "符合：可租補、附陽台、可開伙；捷運新店站(綠線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/10/02/179093270663113705.jpg!510x400.jpg",
-      "updatedAt": "2026-12-30T08:30:52.012Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22599667",
-          "url": "https://rent.591.com.tw/22599667",
-          "rent": 16800,
-          "updatedAt": "2026-12-30T08:30:52.012Z"
         }
       ]
     },
@@ -156377,51 +156563,6 @@
       ]
     },
     {
-      "id": "rr_cb6edc0d0f",
-      "title": "可租補,1樓,3房2衛2陽台,新裝潢",
-      "city": "新北市",
-      "district": "淡水區",
-      "address": "新北市淡水區北新路184巷",
-      "rent": 26000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 1605,
-      "managementFeeNote": "額外費用 1,605元/月",
-      "roomType": "整層住家",
-      "ping": 32.1,
-      "floorText": "1F/6F",
-      "mrtStation": "淡水",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：可租補、附陽台、可開伙；捷運淡水站(紅線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/26/179300506294748806.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T06:15:29.821Z",
-      "updatedText": "12小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22436965",
-          "url": "https://rent.591.com.tw/22436965",
-          "rent": 26000,
-          "updatedAt": "2026-12-01T06:15:29.821Z"
-        }
-      ]
-    },
-    {
       "id": "rr_206257ce52",
       "title": "捷運5分鐘採光通風獨立陽台洗衣機@可短租",
       "city": "新北市",
@@ -156971,51 +157112,6 @@
           "url": "https://www.dd-room.com/object/i8x1y4he1gtzbhic",
           "rent": 30000,
           "updatedAt": "2026-12-30T11:33:42.949Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_5c635aed50",
-      "title": "⛱️可租補🍀社宅免仲⚜️新月+｜輕奢質感美三房車｜住福房屋",
-      "city": "新北市",
-      "district": "淡水區",
-      "address": "新北市淡水區新市一路三段",
-      "rent": 30000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "免仲介費 / 管理費見原頁",
-      "roomType": "整層住家",
-      "ping": 48.89,
-      "floorText": "5F",
-      "mrtStation": "淡水",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 65,
-      "aiSummary": "符合：可租補、附陽台、可開伙；捷運淡水站(紅線)近站",
-      "imageUrl": "https://static.dd-room.com/images/object/j/v/n/jvnbqq9q93gecqnx/cover/55b2c33c731690318dcad1fcd295240f_766x510.jpg",
-      "updatedAt": "2026-12-30T11:33:39.699Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "ddroom",
-          "platformLabel": "租租通",
-          "externalId": "jvnbqq9q93gecqnx",
-          "url": "https://www.dd-room.com/object/jvnbqq9q93gecqnx",
-          "rent": 30000,
-          "updatedAt": "2026-12-30T11:33:39.699Z"
         }
       ]
     },
@@ -158435,53 +158531,6 @@
           "url": "https://rent.591.com.tw/22542773",
           "rent": 7499,
           "updatedAt": "2026-12-19T09:09:34.861Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_a1bb367c83",
-      "title": "🚇新北投☀️採光套房🌸獨洗可寵/陽台/可短租",
-      "city": "台北市",
-      "district": "北投區",
-      "address": "台北市北投區永興路一段46巷",
-      "rent": 13500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 750,
-      "managementFeeNote": "額外費用 750元/月",
-      "roomType": "獨立套房",
-      "ping": 10,
-      "floorText": "頂樓加蓋",
-      "mrtStation": "北投",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "獨立洗衣機",
-        "可開伙"
-      ],
-      "featureNotes": [
-        "頂樓加蓋"
-      ],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 65,
-      "aiSummary": "符合：附陽台、獨立洗衣機、可開伙；捷運北投站(紅線)近站；特徵註記：頂樓加蓋",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/19/179764757319927805.jpg!510x400.jpg",
-      "updatedAt": "2026-12-19T07:49:17.873Z",
-      "updatedText": "2小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22542188",
-          "url": "https://rent.591.com.tw/22542188",
-          "rent": 13500,
-          "updatedAt": "2026-12-19T07:49:17.873Z"
         }
       ]
     },
@@ -178968,48 +179017,6 @@
           "url": "https://rent.591.com.tw/22538812",
           "rent": 18500,
           "updatedAt": "2026-12-18T07:17:15.037Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_b0caf2d174",
-      "title": "✅月底前起租首月租金半價優惠🏙️電梯雅房近國泰醫院可租補",
-      "city": "新北市",
-      "district": "汐止區",
-      "address": "新北市汐止區建成路57巷10號",
-      "rent": 7900,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "雅房",
-      "ping": 5,
-      "floorText": "3F/17F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 60,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/07/31/178549101161476904.jpg!510x400.jpg",
-      "updatedAt": "2026-12-18T07:17:09.627Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "21741575",
-          "url": "https://rent.591.com.tw/21741575",
-          "rent": 7900,
-          "updatedAt": "2026-12-18T07:17:09.627Z"
         }
       ]
     },
