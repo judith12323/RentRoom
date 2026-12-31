@@ -1,12 +1,11 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T21:56:43.840Z",
-    "mode": "MULTI_LIVE_UPDATE",
+    "generatedAt": "2026-12-31T05:51:01.539Z",
+    "mode": "MULTI_LIVE_WITH_FB",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4600,
-    "normalizedAt": "2026-12-30T21:56:44.100Z"
+    "totalCount": 4601
   },
   "listings": [
     {
@@ -167524,6 +167523,52 @@
           "url": "https://rent.591.com.tw/22370123",
           "rent": 29000,
           "updatedAt": "2026-11-17T18:15:58.787Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_89c4d6af45",
+      "title": "【房客資訊】 入住人數：1 人(男性、上班族）",
+      "city": "新北市",
+      "district": "淡水區",
+      "address": "新北市淡水區",
+      "rent": 12000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": null,
+      "floorText": "頂樓加蓋",
+      "mrtStation": "淡水",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "台水台電",
+        "附陽台"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "聯絡方式】 若有合適的房源",
+      "isBroker": true,
+      "identityNote": "偏好上班族",
+      "aiScore": 61,
+      "aiSummary": "符合：台水台電、附陽台；捷運淡水站(紅線)近站；特徵註記：頂樓加蓋；聯絡：聯絡方式】 若有合適的房源",
+      "imageUrl": "",
+      "updatedAt": "2026-12-31T05:45:14.715Z",
+      "updatedText": "近期發布",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "fb",
+          "platformLabel": "FB社團",
+          "externalId": "825edbe579ef88",
+          "url": "https://www.facebook.com/groups/1120388168001094/",
+          "rent": 12000,
+          "updatedAt": "2026-12-31T05:45:14.715Z"
         }
       ]
     },
