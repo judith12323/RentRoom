@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T12:01:08.505Z",
+    "generatedAt": "2026-12-31T21:51:08.653Z",
     "mode": "MULTI_LIVE_UPDATE",
     "windowDays": 180,
     "minRent": 1000,
     "maxRent": 30000,
-    "totalCount": 4603,
-    "normalizedAt": "2026-12-31T12:01:08.762Z"
+    "totalCount": 4606,
+    "normalizedAt": "2026-12-31T21:51:08.904Z"
   },
   "listings": [
     {
@@ -3907,6 +3907,53 @@
           "url": "https://www.dd-room.com/object/igbadcnexjwqn97s",
           "rent": 28000,
           "updatedAt": "2026-12-01T18:04:19.894Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_cdfc88359c",
+      "title": "🌺全新首租/頂埔站/2房/租補/寵/獨洗/流理台/陽台01",
+      "city": "新北市",
+      "district": "土城區",
+      "address": "新北市土城區中央路四段",
+      "rent": 22000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "整層住家",
+      "ping": 17.5,
+      "floorText": "3F/4F",
+      "mrtStation": "頂埔",
+      "mrtLines": [
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "獨立洗衣機",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 84,
+      "aiSummary": "符合：可租補、附陽台、獨立洗衣機、可開伙、近捷運；捷運頂埔站(藍線)近站",
+      "imageUrl": "https://img2.591.com.tw/video/cover/2026-12-02/3342406.png!1000x.water2.png",
+      "updatedAt": "2026-12-31T13:42:37.435Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606606",
+          "url": "https://rent.591.com.tw/22606606",
+          "rent": 22000,
+          "updatedAt": "2026-12-31T13:42:37.435Z"
         }
       ]
     },
@@ -12976,7 +13023,7 @@
     },
     {
       "id": "rr_effa6daf92",
-      "title": "府中獨立套房",
+      "title": "府中獨立大套房",
       "city": "新北市",
       "district": "板橋區",
       "address": "新北市板橋區稚暉街（三甲好禮）",
@@ -13009,8 +13056,8 @@
       "aiScore": 79,
       "aiSummary": "符合：附陽台、可開伙、近捷運；捷運府中站(藍線)近站",
       "imageUrl": "https://img1.591.com.tw/house/2014/09/07/141007803708037402.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T06:51:37.533Z",
-      "updatedText": "5小時內更新",
+      "updatedAt": "2026-12-31T06:42:04.221Z",
+      "updatedText": "15小時內更新",
       "status": "active",
       "sources": [
         {
@@ -23314,6 +23361,52 @@
           "url": "https://rent.591.com.tw/22430001",
           "rent": 22000,
           "updatedAt": "2026-11-29T18:13:36.960Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_4397b1378f",
+      "title": "租屋補助戶籍❤變頻冷❤寵物❤一橋到台北❤獨立洗衣機",
+      "city": "新北市",
+      "district": "三重區",
+      "address": "新北市三重區集美街155號",
+      "rent": 12000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 100,
+      "managementFeeNote": "額外費用 100元/月",
+      "roomType": "獨立套房",
+      "ping": 6,
+      "floorText": "5F/6F",
+      "mrtStation": "三重",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "LINE 7小時內更新 昨日4人瀏覽",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 77,
+      "aiSummary": "符合：可租補、獨立洗衣機、可開伙、近捷運；捷運三重站(橘線)近站；聯絡：LINE 7小時內更新 昨日4人瀏覽",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/31/179873089508218004.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:07.320Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606786",
+          "url": "https://rent.591.com.tw/22606786",
+          "rent": 12000,
+          "updatedAt": "2026-12-31T14:42:07.320Z"
         }
       ]
     },
@@ -35747,6 +35840,143 @@
           "url": "https://www.dd-room.com/object/2g3ogd9emslg3ipy",
           "rent": 19900,
           "updatedAt": "2026-12-01T18:03:58.963Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_93a152f748",
+      "title": "🌈近景安站🔸獨立雙陽台🔸可租補🔸寵物友善",
+      "city": "新北市",
+      "district": "中和區",
+      "address": "新北市中和區圓通路393巷",
+      "rent": 25000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "含管理費/無",
+      "roomType": "整層住家",
+      "ping": 15,
+      "floorText": "2F/5F",
+      "mrtStation": "景安",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 76,
+      "aiSummary": "符合：可租補、附陽台、可開伙、近捷運；捷運景安站(橘線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/31/179872505544881006.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T13:42:12.639Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606569",
+          "url": "https://rent.591.com.tw/22606569",
+          "rent": 25000,
+          "updatedAt": "2026-12-31T13:42:12.639Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_3dc9aa9e1a",
+      "title": "信義吳興街｜分租套房201房附陽台可租補",
+      "city": "台北市",
+      "district": "信義區",
+      "address": "台北市信義區吳興街583巷5弄",
+      "rent": 17000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含網路",
+      "roomType": "分租套房",
+      "ping": 5.5,
+      "floorText": "2F/3F",
+      "mrtStation": "麟光",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 76,
+      "aiSummary": "符合：可租補、附陽台、可開伙、近捷運；捷運麟光站近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/29/179847892847748709.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T13:41:25.159Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606600",
+          "url": "https://rent.591.com.tw/22606600",
+          "rent": 17000,
+          "updatedAt": "2026-12-31T13:41:25.159Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_4e2b197d64",
+      "title": "中山國小站5分｜新生11共生雅房A獨立陽台",
+      "city": "台北市",
+      "district": "中山區",
+      "address": "台北市中山區新生北路三段11巷",
+      "rent": 14800,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "雅房",
+      "ping": 5,
+      "floorText": "2F/4F",
+      "mrtStation": "中山",
+      "mrtLines": [
+        "紅線",
+        "綠線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 76,
+      "aiSummary": "符合：可租補、附陽台、可開伙、近捷運；捷運中山站(紅線/綠線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/29/179847835950006906.png!510x400.png",
+      "updatedAt": "2026-12-31T13:40:57.019Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606599",
+          "url": "https://rent.591.com.tw/22606599",
+          "rent": 14800,
+          "updatedAt": "2026-12-31T13:40:57.019Z"
         }
       ]
     },
@@ -67634,6 +67864,51 @@
       ]
     },
     {
+      "id": "rr_87c3222e08",
+      "title": "✨海山捷運站8分鐘抵達/13大坪數/各自獨立客廳臥室",
+      "city": "新北市",
+      "district": "土城區",
+      "address": "新北市土城區學府路一段",
+      "rent": 12000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費",
+      "roomType": "分租套房",
+      "ping": 13,
+      "floorText": "3F/5F",
+      "mrtStation": "土城",
+      "mrtLines": [
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 73,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運土城站(藍線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/31/179872177676032005.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T12:42:37.435Z",
+      "updatedText": "9小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606489",
+          "url": "https://rent.591.com.tw/22606489",
+          "rent": 12000,
+          "updatedAt": "2026-12-31T12:42:37.435Z"
+        }
+      ]
+    },
+    {
       "id": "rr_ef799c46ff",
       "title": "💯台電大樓🚈師大優質採光套房☀️含水網垃圾代收設備全‼️",
       "city": "台北市",
@@ -77953,6 +78228,49 @@
       ]
     },
     {
+      "id": "rr_19d08c70e0",
+      "title": "廿一社會住宅：樹林太順街｜舒適兩房・雙陽台",
+      "city": "新北市",
+      "district": "樹林區",
+      "address": "新北市樹林區太順街62巷1弄",
+      "rent": 14500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": 24.4,
+      "floorText": "5F/5F",
+      "mrtStation": "南樹林火車",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 72,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運南樹林火車站近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/31/179873099440646702.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:48.607Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606794",
+          "url": "https://rent.591.com.tw/22606794",
+          "rent": 14500,
+          "updatedAt": "2026-12-31T14:42:48.607Z"
+        }
+      ]
+    },
+    {
       "id": "rr_cadfe588d6",
       "title": "✨中央北路二段✨國防大學小店面",
       "city": "台北市",
@@ -80183,54 +80501,6 @@
           "url": "https://rent.591.com.tw/22566352",
           "rent": 17500,
           "updatedAt": "2026-12-23T15:00:10.652Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_360319c3f3",
-      "title": "🏮台北橋/新裝修大空間/獨洗/陽台/採光/乾濕分離（4後",
-      "city": "新北市",
-      "district": "三重區",
-      "address": "新北市三重區長元西街",
-      "rent": 18000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 8,
-      "floorText": "頂樓加蓋",
-      "mrtStation": "台北橋",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "獨立洗衣機",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [
-        "頂樓加蓋"
-      ],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 72,
-      "aiSummary": "符合：附陽台、獨立洗衣機、可開伙、近捷運；捷運台北橋站(橘線)近站；特徵註記：頂樓加蓋",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/23/179803869096859105.jpg!510x400.jpg",
-      "updatedAt": "2026-12-23T14:01:35.383Z",
-      "updatedText": "7小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22566066",
-          "url": "https://rent.591.com.tw/22566066",
-          "rent": 18000,
-          "updatedAt": "2026-12-23T14:01:35.383Z"
         }
       ]
     },
@@ -84767,6 +85037,232 @@
       ]
     },
     {
+      "id": "rr_f84a710a3e",
+      "title": "👍近比漾｜頂溪｜永安市場雙捷運站｜明亮｜變頻｜獨洗｜可租補",
+      "city": "新北市",
+      "district": "永和區",
+      "address": "新北市永和區永貞路378巷",
+      "rent": 11600,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 7,
+      "floorText": "5F/6F",
+      "mrtStation": "永安市場",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 71,
+      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運永安市場站(橘線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/31/179868872403603809.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T21:14:21.846Z",
+      "updatedText": "28分鐘內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22595948",
+          "url": "https://rent.591.com.tw/22595948",
+          "rent": 11600,
+          "updatedAt": "2026-12-29T21:14:32.194Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_50a29491b9",
+      "title": "🌖北車、西門站/全新首租/1房1廳/獨洗/可貓203",
+      "city": "台北市",
+      "district": "中正區",
+      "address": "台北市中正區博愛路1巷",
+      "rent": 18500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 12,
+      "floorText": "2F/4F",
+      "mrtStation": "西門",
+      "mrtLines": [
+        "綠線",
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 71,
+      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運西門站(綠線/藍線)近站",
+      "imageUrl": "https://img2.591.com.tw/video/cover/2026-12-28/3373164.png!1000x.water2.png",
+      "updatedAt": "2026-12-31T18:40:45.465Z",
+      "updatedText": "3小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606737",
+          "url": "https://rent.591.com.tw/22606737",
+          "rent": 18500,
+          "updatedAt": "2026-12-31T18:40:45.465Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_6cd712bac2",
+      "title": "🐱寵愛貓咪首選｜對外窗・獨洗・可租補",
+      "city": "新北市",
+      "district": "蘆洲區",
+      "address": "新北市蘆洲區永樂街",
+      "rent": 11500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含網路",
+      "roomType": "獨立套房",
+      "ping": 6,
+      "floorText": "5F/6F",
+      "mrtStation": "蘆洲",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 71,
+      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運蘆洲站(橘線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/02/179616950832210900.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:42.929Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606712",
+          "url": "https://rent.591.com.tw/22606712",
+          "rent": 11500,
+          "updatedAt": "2026-12-31T14:42:42.929Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_12fe728682",
+      "title": "💎蘆洲【一房一廳小豪宅】✨租補+獨立陽台🏠可寵💎",
+      "city": "新北市",
+      "district": "蘆洲區",
+      "address": "新北市蘆洲區中央路20巷",
+      "rent": 20500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費/水費/網路",
+      "roomType": "獨立套房",
+      "ping": 10,
+      "floorText": "4F/5F",
+      "mrtStation": "蘆洲",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 71,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運蘆洲站(橘線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/08/29/178800851260285408.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T13:42:42.929Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606372",
+          "url": "https://rent.591.com.tw/22606372",
+          "rent": 20500,
+          "updatedAt": "2026-12-31T13:42:42.929Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_00650acdb3",
+      "title": "校園首排鄰淡大公車總站可租補@超前佈署2/01起租",
+      "city": "新北市",
+      "district": "淡水區",
+      "address": "新北市淡水區大忠街",
+      "rent": 7700,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含網路",
+      "roomType": "分租套房",
+      "ping": 6,
+      "floorText": "1F/5F",
+      "mrtStation": "淡水",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 71,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運淡水站(紅線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2025/07/03/175154314433541506.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T12:43:09.375Z",
+      "updatedText": "9小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606518",
+          "url": "https://rent.591.com.tw/22606518",
+          "rent": 7700,
+          "updatedAt": "2026-12-31T12:43:09.375Z"
+        }
+      ]
+    },
+    {
       "id": "rr_938683cef3",
       "title": "💓蘆洲/三民高中捷運/可租補/陽台一房一廳/可養寵物",
       "city": "新北市",
@@ -85658,51 +86154,6 @@
           "url": "https://rent.591.com.tw/22598988",
           "rent": 17000,
           "updatedAt": "2026-12-30T06:29:31.511Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_f84a710a3e",
-      "title": "👍近比漾｜頂溪｜永安市場雙捷運站｜明亮｜變頻｜獨洗｜可租補",
-      "city": "新北市",
-      "district": "永和區",
-      "address": "新北市永和區永貞路378巷",
-      "rent": 11600,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 7,
-      "floorText": "5F/6F",
-      "mrtStation": "永安市場",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "獨立洗衣機",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 71,
-      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運永安市場站(橘線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2020/09/05/159929606640703507.jpg!510x400.jpg",
-      "updatedAt": "2026-12-29T21:14:32.194Z",
-      "updatedText": "46分鐘內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22595948",
-          "url": "https://rent.591.com.tw/22595948",
-          "rent": 11600,
-          "updatedAt": "2026-12-29T21:14:32.194Z"
         }
       ]
     },
@@ -98161,6 +98612,236 @@
       ]
     },
     {
+      "id": "rr_f649be1c76",
+      "title": "🔴北投區｜兩房一廳＋獨立陽台｜捷運北投站｜可租補🔴",
+      "city": "台北市",
+      "district": "北投區",
+      "address": "台北市北投區新興路158巷34弄",
+      "rent": 26888,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "含管理費/無",
+      "roomType": "整層住家",
+      "ping": 18,
+      "floorText": "5F/6F",
+      "mrtStation": "復興崗",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運復興崗站(紅線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2027/01/01/179873708176025205.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T16:41:38.215Z",
+      "updatedText": "5小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606920",
+          "url": "https://rent.591.com.tw/22606920",
+          "rent": 26888,
+          "updatedAt": "2026-12-31T16:41:38.215Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_c595bc52f6",
+      "title": "包裹垃圾代收可補助共用陽台大套房",
+      "city": "台北市",
+      "district": "中山區",
+      "address": "台北市中山區林森北路",
+      "rent": 14500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 6,
+      "floorText": "6F/11F",
+      "mrtStation": "中山",
+      "mrtLines": [
+        "紅線",
+        "綠線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運中山站(紅線/綠線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/31/179872852797369900.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T15:40:57.019Z",
+      "updatedText": "6小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606696",
+          "url": "https://rent.591.com.tw/22606696",
+          "rent": 14500,
+          "updatedAt": "2026-12-31T15:40:57.019Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_9cc8226107",
+      "title": "龍山寺✨可租補✨新裝潢✨獨洗曬✨乾濕分離✨近西門商圈",
+      "city": "台北市",
+      "district": "萬華區",
+      "address": "台北市萬華區雅江街",
+      "rent": 16000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 5,
+      "floorText": "4F/4F",
+      "mrtStation": "西門",
+      "mrtLines": [
+        "綠線",
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運西門站(綠線/藍線)近站",
+      "imageUrl": "https://img1.591.com.tw/video/cover/2026-12-31/3377315.png!1000x.water2.png",
+      "updatedAt": "2026-12-31T13:41:16.140Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606580",
+          "url": "https://rent.591.com.tw/22606580",
+          "rent": 16000,
+          "updatedAt": "2026-12-31T13:41:16.140Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_b0011c0fe4",
+      "title": "🌈近南京三民站🔸寵物友善🔸代收垃圾🔸獨立陽台",
+      "city": "台北市",
+      "district": "松山區",
+      "address": "台北市松山區八德路四段",
+      "rent": 23000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 1621,
+      "managementFeeNote": "額外費用 1,621元/月",
+      "roomType": "獨立套房",
+      "ping": 14,
+      "floorText": "8F/14F",
+      "mrtStation": "松山",
+      "mrtLines": [
+        "綠線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、附陽台、近捷運；捷運松山站(綠線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/31/179872568251275609.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T13:41:03.203Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606587",
+          "url": "https://rent.591.com.tw/22606587",
+          "rent": 23000,
+          "updatedAt": "2026-12-31T13:41:03.203Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_f23d1f47fe",
+      "title": "捷運西門站⭐️可貓⭐️可租補⭐️全新裝潢一房一廳",
+      "city": "台北市",
+      "district": "萬華區",
+      "address": "台北市萬華區西昌街",
+      "rent": 18000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺等",
+      "roomType": "整層住家",
+      "ping": 14,
+      "floorText": "頂樓加蓋",
+      "mrtStation": "西門",
+      "mrtLines": [
+        "綠線",
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [
+        "頂樓加蓋"
+      ],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運西門站(綠線/藍線)近站；特徵註記：頂樓加蓋",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/31/179872221118273000.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T12:41:16.140Z",
+      "updatedText": "9小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606453",
+          "url": "https://rent.591.com.tw/22606453",
+          "rent": 18000,
+          "updatedAt": "2026-12-31T12:41:16.140Z"
+        }
+      ]
+    },
+    {
       "id": "rr_51e6943aac",
       "title": "飯店式設計溫馨套房.可短租.可租補",
       "city": "台北市",
@@ -98804,11 +99485,11 @@
       ]
     },
     {
-      "id": "rr_1644d7a29f",
+      "id": "rr_99e97a7154",
       "title": "兆基社會住宅🏠⛳️萬里北基~稀有便宜乾淨大兩房~⛳️",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區孝一街 仲介呂先生 11小時內更新 昨日20人瀏覽",
+      "address": "新北市萬里區孝一街 仲介呂先生 20小時內更新 昨日13人瀏覽",
       "rent": 7000,
       "previousRent": null,
       "priceChanged": false,
@@ -98832,8 +99513,8 @@
       "aiScore": 70,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img2.591.com.tw/house/2026/12/21/179781539761402106.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:54:18.277Z",
-      "updatedText": "11小時內更新",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -98858,7 +99539,7 @@
           "externalId": "22527251",
           "url": "https://rent.591.com.tw/22527251",
           "rent": 7000,
-          "updatedAt": "2026-12-31T11:54:18.278Z"
+          "updatedAt": "2026-12-29T21:44:38.467Z"
         }
       ]
     },
@@ -100866,51 +101547,6 @@
       ]
     },
     {
-      "id": "rr_93c27945e4",
-      "title": "景安站5分｜景新街分租套房403房可租補",
-      "city": "新北市",
-      "district": "中和區",
-      "address": "新北市中和區景新街",
-      "rent": 11000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/電費/網路",
-      "roomType": "分租套房",
-      "ping": 4,
-      "floorText": "4F/5F",
-      "mrtStation": "景安",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、可開伙、近捷運；捷運景安站(橘線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/29/179848008704541308.png!510x400.png",
-      "updatedAt": "2026-12-28T17:25:26.962Z",
-      "updatedText": "7小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22590072",
-          "url": "https://rent.591.com.tw/22590072",
-          "rent": 11000,
-          "updatedAt": "2026-12-28T17:25:26.962Z"
-        }
-      ]
-    },
-    {
       "id": "rr_0c85263cbc",
       "title": "捷運港墘站，採光正2房，大露台、台電價、機能強",
       "city": "台北市",
@@ -102557,52 +103193,6 @@
       ]
     },
     {
-      "id": "rr_33c6a97f01",
-      "title": "長安東路一段★凸窗曬衣獨立洗衣機★可寵★近林森北中山捷運華山",
-      "city": "台北市",
-      "district": "中山區",
-      "address": "台北市中山區長安東路一段",
-      "rent": 15000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "分租套房",
-      "ping": 7,
-      "floorText": "2F/4F",
-      "mrtStation": "中山",
-      "mrtLines": [
-        "紅線",
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "獨立洗衣機",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運中山站(紅線/綠線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/18/179757894737660906.jpg!510x400.jpg",
-      "updatedAt": "2026-12-26T13:51:59.743Z",
-      "updatedText": "6小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22579307",
-          "url": "https://rent.591.com.tw/22579307",
-          "rent": 15000,
-          "updatedAt": "2026-12-26T13:51:59.743Z"
-        }
-      ]
-    },
-    {
       "id": "rr_abfc880c79",
       "title": "生活機能強~台電計費~沙發流理台",
       "city": "台北市",
@@ -102782,52 +103372,6 @@
           "url": "https://rent.591.com.tw/22577240",
           "rent": 20000,
           "updatedAt": "2026-12-26T08:47:52.250Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_73c145e10e",
-      "title": "榮興花園/中山國中站、新裝潢採光、台電/垃圾代收、獨立陽台",
-      "city": "台北市",
-      "district": "中山區",
-      "address": "台北市中山區合江街188巷",
-      "rent": 16999,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 7,
-      "floorText": "4F/7F",
-      "mrtStation": "中山",
-      "mrtLines": [
-        "紅線",
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "台水台電",
-        "附陽台",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：台水台電、附陽台、近捷運；捷運中山站(紅線/綠線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/10/179683333060525706.jpg!510x400.jpg",
-      "updatedAt": "2026-12-26T08:46:34.875Z",
-      "updatedText": "2小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22578375",
-          "url": "https://rent.591.com.tw/22578375",
-          "rent": 16999,
-          "updatedAt": "2026-12-26T08:46:34.875Z"
         }
       ]
     },
@@ -111494,6 +112038,65 @@
       ]
     },
     {
+      "id": "rr_dc44ab83a4",
+      "title": "🌈社會住宅玉田🌈環境優美",
+      "city": "新北市",
+      "district": "萬里區",
+      "address": "新北市萬里區玉田 仲介盧芃蓁 16天前更新 昨日7人瀏覽",
+      "rent": 6300,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 1200,
+      "managementFeeNote": "額外費用 1,200元/月",
+      "roomType": "獨立套房",
+      "ping": 11.7,
+      "floorText": "2F/15F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 70,
+      "aiSummary": "符合：可租補、附陽台",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/16/179739555587245902.jpg!510x400.jpg",
+      "updatedAt": "2026-12-15T21:44:38.467Z",
+      "updatedText": "16天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22525622",
+          "url": "https://rent.591.com.tw/22525622",
+          "rent": 6300,
+          "updatedAt": "2026-12-16T04:05:19.961Z"
+        },
+        {
+          "platform": "ddroom",
+          "platformLabel": "租租通",
+          "externalId": "nnffdgjt80od0o3r",
+          "url": "https://www.dd-room.com/object/nnffdgjt80od0o3r",
+          "rent": 6300,
+          "updatedAt": "2026-12-21T11:31:30.760Z"
+        },
+        {
+          "platform": "ddroom",
+          "platformLabel": "租租通",
+          "externalId": "umy1sovs1sonzcot",
+          "url": "https://www.dd-room.com/object/umy1sovs1sonzcot",
+          "rent": 7000,
+          "updatedAt": "2026-12-01T18:04:26.438Z"
+        }
+      ]
+    },
+    {
       "id": "rr_25c08c3e2c",
       "title": "後山埤站/可租補/變頻冷暖/獨立陽台/乾濕分離/貓咪友善",
       "city": "台北市",
@@ -111581,65 +112184,6 @@
           "url": "https://rent.591.com.tw/22519714",
           "rent": 16000,
           "updatedAt": "2026-12-15T14:02:43.816Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_ae74e62b35",
-      "title": "🌈社會住宅玉田🌈環境優美",
-      "city": "新北市",
-      "district": "萬里區",
-      "address": "新北市萬里區玉田 仲介盧芃蓁 16天前更新 昨日16人瀏覽",
-      "rent": 6300,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 1200,
-      "managementFeeNote": "額外費用 1,200元/月",
-      "roomType": "獨立套房",
-      "ping": 11.7,
-      "floorText": "2F/15F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、附陽台",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/16/179739555587245902.jpg!510x400.jpg",
-      "updatedAt": "2026-12-15T11:54:18.278Z",
-      "updatedText": "16天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22525622",
-          "url": "https://rent.591.com.tw/22525622",
-          "rent": 6300,
-          "updatedAt": "2026-12-16T04:05:19.961Z"
-        },
-        {
-          "platform": "ddroom",
-          "platformLabel": "租租通",
-          "externalId": "nnffdgjt80od0o3r",
-          "url": "https://www.dd-room.com/object/nnffdgjt80od0o3r",
-          "rent": 6300,
-          "updatedAt": "2026-12-21T11:31:30.760Z"
-        },
-        {
-          "platform": "ddroom",
-          "platformLabel": "租租通",
-          "externalId": "umy1sovs1sonzcot",
-          "url": "https://www.dd-room.com/object/umy1sovs1sonzcot",
-          "rent": 7000,
-          "updatedAt": "2026-12-01T18:04:26.438Z"
         }
       ]
     },
@@ -115271,51 +115815,6 @@
       ]
     },
     {
-      "id": "rr_3d2c2abf28",
-      "title": "可寵可租補☀️採光套房☀️獨立洗衣機",
-      "city": "台北市",
-      "district": "萬華區",
-      "address": "台北市萬華區和平西路三段298巷",
-      "rent": 15000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "獨立套房",
-      "ping": 5,
-      "floorText": "2F/4F",
-      "mrtStation": "龍山寺",
-      "mrtLines": [
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "獨立洗衣機",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運龍山寺站(藍線)近站",
-      "imageUrl": "https://img2.591.com.tw/video/cover/2026-12-11/3353283.png!1000x.water2.png",
-      "updatedAt": "2026-12-10T16:15:33.251Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22496288",
-          "url": "https://rent.591.com.tw/22496288",
-          "rent": 15000,
-          "updatedAt": "2026-12-10T16:15:33.251Z"
-        }
-      ]
-    },
-    {
       "id": "rr_55ac53e359",
       "title": "🖼️圓山站/二樓2房1廳/採光/可乖寵/獨洗/租金未稅/",
       "city": "台北市",
@@ -115448,52 +115947,6 @@
           "url": "https://rent.591.com.tw/22494795",
           "rent": 17990,
           "updatedAt": "2026-12-10T15:15:45.038Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_a5368f8f98",
-      "title": "西門商圈/租屋補助/獨立洗衣機/採光通風/幽靜套房",
-      "city": "台北市",
-      "district": "萬華區",
-      "address": "台北市萬華區昆明街",
-      "rent": 13499,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費/水費/網路等",
-      "roomType": "獨立套房",
-      "ping": 6,
-      "floorText": "4F/4F",
-      "mrtStation": "西門",
-      "mrtLines": [
-        "綠線",
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "獨立洗衣機",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、獨立洗衣機、近捷運；捷運西門站(綠線/藍線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/10/179689059793916301.jpg!510x400.jpg",
-      "updatedAt": "2026-12-10T15:15:33.252Z",
-      "updatedText": "4小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22493985",
-          "url": "https://rent.591.com.tw/22493985",
-          "rent": 13499,
-          "updatedAt": "2026-12-10T15:15:33.252Z"
         }
       ]
     },
@@ -116124,49 +116577,6 @@
           "url": "https://rent.591.com.tw/22484984",
           "rent": 23000,
           "updatedAt": "2026-12-09T13:36:21.447Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_de4b7a84f7",
-      "title": "可租屋補助|全新裝潢👑|垃圾代收",
-      "city": "台北市",
-      "district": "信義區",
-      "address": "台北市信義區和平東路三段",
-      "rent": 8800,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路",
-      "roomType": "雅房",
-      "ping": 1.5,
-      "floorText": "4F/4F",
-      "mrtStation": "麟光",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：可租補、可開伙、近捷運；捷運麟光站近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/09/179681930116337104.png!510x400.png",
-      "updatedAt": "2026-12-09T12:35:07.220Z",
-      "updatedText": "5小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22489458",
-          "url": "https://rent.591.com.tw/22489458",
-          "rent": 8800,
-          "updatedAt": "2026-12-09T12:35:07.220Z"
         }
       ]
     },
@@ -116998,51 +117408,6 @@
           "url": "https://rent.591.com.tw/22480762",
           "rent": 12000,
           "updatedAt": "2026-12-08T06:36:13.017Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_d1fa9f3f26",
-      "title": "中正區雙捷運旁套房出租/可貓/外籍生可/家具齊全/新冷氣",
-      "city": "台北市",
-      "district": "中正區",
-      "address": "台北市中正區永春街",
-      "rent": 9500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 5.5,
-      "floorText": "2F/2F",
-      "mrtStation": "台電大樓",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "台水台電",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 70,
-      "aiSummary": "符合：台水台電、可開伙、近捷運；捷運台電大樓站(綠線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/08/179670957973095701.jpg!510x400.jpg",
-      "updatedAt": "2026-12-08T05:35:02.350Z",
-      "updatedText": "20小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22480202",
-          "url": "https://rent.591.com.tw/22480202",
-          "rent": 9500,
-          "updatedAt": "2026-12-08T05:35:02.350Z"
         }
       ]
     },
@@ -121795,6 +122160,97 @@
       ]
     },
     {
+      "id": "rr_c4706af47e",
+      "title": "⭐近捷運海山站⭐土城綜合體育場🏠電梯美2房",
+      "city": "新北市",
+      "district": "土城區",
+      "address": "新北市土城區裕民路259巷（台北巴黎）",
+      "rent": 25000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 1540,
+      "managementFeeNote": "額外費用 1,540元/月",
+      "roomType": "整層住家",
+      "ping": 21.8,
+      "floorText": "6F/16F",
+      "mrtStation": "土城",
+      "mrtLines": [
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 69,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運土城站(藍線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/28/179845454551098609.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T12:42:37.436Z",
+      "updatedText": "9小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606445",
+          "url": "https://rent.591.com.tw/22606445",
+          "rent": 25000,
+          "updatedAt": "2026-12-31T12:42:37.436Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_748d4c0f5b",
+      "title": "樹林後站超值電梯辦公",
+      "city": "新北市",
+      "district": "樹林區",
+      "address": "新北市樹林區中山路一段（中山寶座）",
+      "rent": 25000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費",
+      "roomType": "整層住家",
+      "ping": 23.5,
+      "floorText": "4F/12F",
+      "mrtStation": "中山",
+      "mrtLines": [
+        "紅線",
+        "綠線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 69,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運中山站(紅線/綠線)近站",
+      "imageUrl": "https://img1.591.com.tw/video/cover/2026-12-31/3376945.png!1000x.water2.png",
+      "updatedAt": "2026-12-31T11:42:48.607Z",
+      "updatedText": "10小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22604865",
+          "url": "https://rent.591.com.tw/22604865",
+          "rent": 25000,
+          "updatedAt": "2026-12-31T11:42:48.607Z"
+        }
+      ]
+    },
+    {
       "id": "rr_1df5bbd11c",
       "title": "萊恩/💎可租補/一房一廳/採光/陽台/可寵/蘆洲",
       "city": "新北市",
@@ -122119,11 +122575,62 @@
       ]
     },
     {
-      "id": "rr_996fafc4cf",
+      "id": "rr_584106b882",
+      "title": "兆基社會住宅🏠⛳️萬里北基~稀有乾淨大兩房~可租補⛳️",
+      "city": "新北市",
+      "district": "萬里區",
+      "address": "新北市萬里區孝二街 仲介呂先生 20小時內更新 昨日13人瀏覽",
+      "rent": 8000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "含管理費/無",
+      "roomType": "整層住家",
+      "ping": 23,
+      "floorText": "4F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "附陽台"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 69,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/04/179635168695553001.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22455658",
+          "url": "https://rent.591.com.tw/22455658",
+          "rent": 8000,
+          "updatedAt": "2026-12-07T17:39:13.123Z"
+        },
+        {
+          "platform": "ddroom",
+          "platformLabel": "租租通",
+          "externalId": "i6rsmwktz0ohipwk",
+          "url": "https://www.dd-room.com/object/i6rsmwktz0ohipwk",
+          "rent": 8000,
+          "updatedAt": "2026-12-07T14:33:48.086Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_f565c9c634",
       "title": "★土城捷運站電梯大2房★住辦2用，可租屋補助",
       "city": "新北市",
       "district": "土城區",
-      "address": "新北市土城區中央路二段 仲介全國不動產 10小時內更新 昨日32人瀏覽（欣隆經典）",
+      "address": "新北市土城區中央路二段 仲介全國不動產 20小時內更新 昨日8人瀏覽（欣隆經典）",
       "rent": 27000,
       "previousRent": null,
       "priceChanged": false,
@@ -122149,8 +122656,8 @@
       "aiScore": 69,
       "aiSummary": "符合：可租補、可開伙、近捷運；捷運土城站(藍線)近站",
       "imageUrl": "https://img2.591.com.tw/house/2026/11/29/179592511906417208.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T01:52:14.200Z",
-      "updatedText": "10小時內更新",
+      "updatedAt": "2026-12-31T01:42:40.510Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -122160,57 +122667,6 @@
           "url": "https://rent.591.com.tw/22592048",
           "rent": 27000,
           "updatedAt": "2026-12-29T08:57:36.236Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_612c9da5a8",
-      "title": "兆基社會住宅🏠⛳️萬里北基~稀有乾淨大兩房~可租補⛳️",
-      "city": "新北市",
-      "district": "萬里區",
-      "address": "新北市萬里區孝二街 仲介呂先生 11小時內更新 昨日24人瀏覽",
-      "rent": 8000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "含管理費/無",
-      "roomType": "整層住家",
-      "ping": 23,
-      "floorText": "4F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "附陽台"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 69,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/04/179635168695553001.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:54:18.278Z",
-      "updatedText": "11小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22455658",
-          "url": "https://rent.591.com.tw/22455658",
-          "rent": 8000,
-          "updatedAt": "2026-12-07T17:39:13.123Z"
-        },
-        {
-          "platform": "ddroom",
-          "platformLabel": "租租通",
-          "externalId": "i6rsmwktz0ohipwk",
-          "url": "https://www.dd-room.com/object/i6rsmwktz0ohipwk",
-          "rent": 8000,
-          "updatedAt": "2026-12-07T14:33:48.086Z"
         }
       ]
     },
@@ -125877,51 +126333,6 @@
           "url": "https://rent.591.com.tw/22569652",
           "rent": 14500,
           "updatedAt": "2026-12-24T08:08:05.078Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_6303c81ba8",
-      "title": "【松菸文創美套房】可申請租補+可入籍",
-      "city": "台北市",
-      "district": "松山區",
-      "address": "台北市松山區八德路四段72巷14弄4號",
-      "rent": 16000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "分租套房",
-      "ping": 6,
-      "floorText": "3F/4F",
-      "mrtStation": "松山",
-      "mrtLines": [
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 69,
-      "aiSummary": "符合：可租補、可開伙、近捷運；捷運松山站(綠線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2022/07/03/165684783104960402.jpg!510x400.jpg",
-      "updatedAt": "2026-12-24T08:07:39.881Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22568408",
-          "url": "https://rent.591.com.tw/22568408",
-          "rent": 16000,
-          "updatedAt": "2026-12-24T08:07:39.881Z"
         }
       ]
     },
@@ -135926,60 +136337,6 @@
       ]
     },
     {
-      "id": "rr_9516e85551",
-      "title": "🧡可租補🧡關渡商圈｜邊間裝潢美寓｜住福房屋🏠",
-      "city": "新北市",
-      "district": "淡水區",
-      "address": "新北市淡水區自強路",
-      "rent": 28000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 23.05,
-      "floorText": "1F",
-      "mrtStation": "淡水",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 68,
-      "aiSummary": "符合：可租補、附陽台、可開伙；捷運淡水站(紅線)近站",
-      "imageUrl": "https://static.dd-room.com/images/object/l/a/s/lasxrwrmffkaiyve/cover/c8704cb38ec35e42a9c14869f4087620_766x510.jpg",
-      "updatedAt": "2026-12-31T11:54:48.987Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "ddroom",
-          "platformLabel": "租租通",
-          "externalId": "lasxrwrmffkaiyve",
-          "url": "https://www.dd-room.com/object/lasxrwrmffkaiyve",
-          "rent": 28000,
-          "updatedAt": "2026-12-31T11:54:48.987Z"
-        },
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22605322",
-          "url": "https://rent.591.com.tw/22605322",
-          "rent": 28000,
-          "updatedAt": "2026-12-31T07:52:45.410Z"
-        }
-      ]
-    },
-    {
       "id": "rr_142c619d00",
       "title": "近紅樹林捷運站~溫泉景觀宅~飯店式公設",
       "city": "新北市",
@@ -136120,6 +136477,60 @@
           "url": "https://rent.591.com.tw/22278647",
           "rent": 20500,
           "updatedAt": "2026-12-31T07:50:30.660Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_24e03dea32",
+      "title": "🧡可租補🧡關渡商圈｜邊間裝潢美寓｜住福房屋🏠",
+      "city": "新北市",
+      "district": "淡水區",
+      "address": "新北市淡水區自強路201巷 仲介李小姐 14小時內更新 昨日11人瀏覽（欣明新城）",
+      "rent": 28000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "含管理費/無",
+      "roomType": "整層住家",
+      "ping": 23.1,
+      "floorText": "1F/4F",
+      "mrtStation": "淡水",
+      "mrtLines": [
+        "紅線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙",
+        "近捷運",
+        "附陽台"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 68,
+      "aiSummary": "符合：可租補、可開伙、近捷運；捷運淡水站(紅線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/31/179870623722968702.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T07:43:09.376Z",
+      "updatedText": "14小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22605322",
+          "url": "https://rent.591.com.tw/22605322",
+          "rent": 28000,
+          "updatedAt": "2026-12-31T07:52:45.410Z"
+        },
+        {
+          "platform": "ddroom",
+          "platformLabel": "租租通",
+          "externalId": "lasxrwrmffkaiyve",
+          "url": "https://www.dd-room.com/object/lasxrwrmffkaiyve",
+          "rent": 28000,
+          "updatedAt": "2026-12-31T11:54:48.987Z"
         }
       ]
     },
@@ -145251,11 +145662,11 @@
       ]
     },
     {
-      "id": "rr_7beb214ea9",
+      "id": "rr_064fc6adb0",
       "title": "🧡可租補🧡日初不老莊園｜渡假景觀宅｜住福房屋🏠",
       "city": "新北市",
       "district": "三芝區",
-      "address": "新北市三芝區海尾 仲介謝小姐 4小時內更新 昨日5人瀏覽（日初不老莊園）",
+      "address": "新北市三芝區海尾 仲介謝小姐 14小時內更新 昨日15人瀏覽（日初不老莊園）",
       "rent": 15000,
       "previousRent": null,
       "priceChanged": false,
@@ -145279,8 +145690,8 @@
       "aiScore": 67,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img1.591.com.tw/house/2026/09/07/178877470559786805.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T07:53:33.158Z",
-      "updatedText": "4小時內更新",
+      "updatedAt": "2026-12-31T07:43:56.614Z",
+      "updatedText": "14小時內更新",
       "status": "active",
       "sources": [
         {
@@ -145302,11 +145713,11 @@
       ]
     },
     {
-      "id": "rr_fab7f2a472",
+      "id": "rr_54533fdb7e",
       "title": "雙租補外籍獨立洗衣機視野佳對外窗可貓5B",
       "city": "新北市",
       "district": "八里區",
-      "address": "新北市八里區龍米路一段 仲介成功房屋有限公司 7小時內更新 昨日0人瀏覽",
+      "address": "新北市八里區龍米路一段 仲介成功房屋有限公司 16小時內更新 昨日13人瀏覽",
       "rent": 9500,
       "previousRent": null,
       "priceChanged": false,
@@ -145329,9 +145740,9 @@
       "identityNote": "未特別限制",
       "aiScore": 67,
       "aiSummary": "符合：可租補、獨立洗衣機、可開伙",
-      "imageUrl": "https://img2.591.com.tw/video/cover/2026-12-22/3367277.png!1000x.water2.png",
-      "updatedAt": "2026-12-31T04:53:51.226Z",
-      "updatedText": "7小時內更新",
+      "imageUrl": "https://img1.591.com.tw/video/cover/2026-12-22/3367277.png!1000x.water2.png",
+      "updatedAt": "2026-12-31T05:44:11.857Z",
+      "updatedText": "16小時內更新",
       "status": "active",
       "sources": [
         {
@@ -150554,51 +150965,6 @@
       ]
     },
     {
-      "id": "rr_866bcf7acb",
-      "title": "海山🚇租補報稅✅變頻冷氣❤️陽台獨洗曬✔️",
-      "city": "新北市",
-      "district": "土城區",
-      "address": "新北市土城區延吉街",
-      "rent": 16000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費",
-      "roomType": "獨立套房",
-      "ping": 6,
-      "floorText": "2F/5F",
-      "mrtStation": "土城",
-      "mrtLines": [
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "獨立洗衣機"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 67,
-      "aiSummary": "符合：可租補、附陽台、獨立洗衣機；捷運土城站(藍線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/04/179636293213351308.jpg!510x400.jpg",
-      "updatedAt": "2026-12-04T05:05:21.348Z",
-      "updatedText": "4小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22454875",
-          "url": "https://rent.591.com.tw/22454875",
-          "rent": 16000,
-          "updatedAt": "2026-12-04T05:05:21.348Z"
-        }
-      ]
-    },
-    {
       "id": "rr_5be9e5ef4d",
       "title": "兆基社會住宅🏡文山新光路二段-獨立透天、車位-可租補",
       "city": "台北市",
@@ -150967,51 +151333,6 @@
           "url": "https://rent.591.com.tw/22419601",
           "rent": 24000,
           "updatedAt": "2026-12-01T17:47:11.972Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_74172140ad",
-      "title": "中央路二段可炊可寵套房後陽台",
-      "city": "新北市",
-      "district": "土城區",
-      "address": "新北市土城區中央路二段390巷9號",
-      "rent": 9500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 7,
-      "floorText": "2F/4F",
-      "mrtStation": "土城",
-      "mrtLines": [
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 67,
-      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運土城站(藍線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/25/179554075376020909.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T16:15:08.507Z",
-      "updatedText": "2小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22421920",
-          "url": "https://rent.591.com.tw/22421920",
-          "rent": 9500,
-          "updatedAt": "2026-12-01T16:15:08.507Z"
         }
       ]
     },
@@ -152100,59 +152421,6 @@
       ]
     },
     {
-      "id": "rr_eaa7e95295",
-      "title": "兆基社會住宅🏠土城清水路社宅2房免仲介可租補",
-      "city": "新北市",
-      "district": "土城區",
-      "address": "新北市土城區清水路",
-      "rent": 19500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 1512,
-      "managementFeeNote": "額外費用 1,512元/月",
-      "roomType": "整層住家",
-      "ping": 13.9,
-      "floorText": "4F/15F",
-      "mrtStation": "土城",
-      "mrtLines": [
-        "藍線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 67,
-      "aiSummary": "符合：可租補；捷運土城站(藍線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/30/179600675251084809.jpg!510x400.jpg",
-      "updatedAt": "2026-11-29T18:15:05.216Z",
-      "updatedText": "2天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22427571",
-          "url": "https://rent.591.com.tw/22427571",
-          "rent": 19500,
-          "updatedAt": "2026-11-29T18:15:05.216Z"
-        },
-        {
-          "platform": "ddroom",
-          "platformLabel": "租租通",
-          "externalId": "rcyrsiny151dojqp",
-          "url": "https://www.dd-room.com/object/rcyrsiny151dojqp",
-          "rent": 19500,
-          "updatedAt": "2026-12-01T18:04:16.535Z"
-        }
-      ]
-    },
-    {
       "id": "rr_45f60356be",
       "title": "兆基社會住宅🏡南港合順街、可租補入籍免仲介",
       "city": "台北市",
@@ -152202,6 +152470,141 @@
           "url": "https://www.dd-room.com/object/cokbtrpcrvh09iqd",
           "rent": 21000,
           "updatedAt": "2026-12-01T18:04:01.975Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_6d0366396b",
+      "title": "✨低樓層獨洗套房｜乾濕分離・流理台・可租補",
+      "city": "新北市",
+      "district": "蘆洲區",
+      "address": "新北市蘆洲區長安街",
+      "rent": 13000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 6,
+      "floorText": "2F/5F",
+      "mrtStation": "蘆洲",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 66,
+      "aiSummary": "符合：可租補、獨立洗衣機、可開伙；捷運蘆洲站(橘線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/10/16/179215265696277704.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:42.929Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606710",
+          "url": "https://rent.591.com.tw/22606710",
+          "rent": 13000,
+          "updatedAt": "2026-12-31T14:42:42.929Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_64ebfdb2d3",
+      "title": "☀️6坪對外窗套房｜獨洗・流理台・可租補",
+      "city": "新北市",
+      "district": "蘆洲區",
+      "address": "新北市蘆洲區長安街",
+      "rent": 13000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 6,
+      "floorText": "2F/5F",
+      "mrtStation": "蘆洲",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 66,
+      "aiSummary": "符合：可租補、獨立洗衣機、可開伙；捷運蘆洲站(橘線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/11/18/179499107876281609.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:42.929Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606709",
+          "url": "https://rent.591.com.tw/22606709",
+          "rent": 13000,
+          "updatedAt": "2026-12-31T14:42:42.929Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_05e70cbf3c",
+      "title": "🏡蘆洲2樓獨洗套房｜6坪・流理台・可租補",
+      "city": "新北市",
+      "district": "蘆洲區",
+      "address": "新北市蘆洲區長安街",
+      "rent": 13000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "獨立套房",
+      "ping": 6,
+      "floorText": "2F/5F",
+      "mrtStation": "蘆洲",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "獨立洗衣機",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 66,
+      "aiSummary": "符合：可租補、獨立洗衣機、可開伙；捷運蘆洲站(橘線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2026/11/01/179352919523101108.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:42.929Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606704",
+          "url": "https://rent.591.com.tw/22606704",
+          "rent": 13000,
+          "updatedAt": "2026-12-31T14:42:42.929Z"
         }
       ]
     },
@@ -155478,51 +155881,6 @@
       ]
     },
     {
-      "id": "rr_8e78f12931",
-      "title": "可租補,1樓,3房2衛2陽台,新裝潢",
-      "city": "新北市",
-      "district": "淡水區",
-      "address": "新北市淡水區北新路184巷",
-      "rent": 24500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 1605,
-      "managementFeeNote": "額外費用 1,605元/月",
-      "roomType": "整層住家",
-      "ping": 32.1,
-      "floorText": "1F/6F",
-      "mrtStation": "淡水",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：可租補、附陽台、可開伙；捷運淡水站(紅線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/10/26/179300506294748806.jpg!510x400.jpg",
-      "updatedAt": "2026-12-11T07:24:53.427Z",
-      "updatedText": "13小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22497657",
-          "url": "https://rent.591.com.tw/22497657",
-          "rent": 24500,
-          "updatedAt": "2026-12-11T07:24:53.427Z"
-        }
-      ]
-    },
-    {
       "id": "rr_cff854e404",
       "title": "捷運明德3分【超值租案】獨洗衣機★大空間★採光優",
       "city": "台北市",
@@ -156996,51 +157354,6 @@
       ]
     },
     {
-      "id": "rr_86394f63a4",
-      "title": "雙租補OK✅不只是套房，更是舒適的生活空間｜獨立陽台",
-      "city": "新北市",
-      "district": "蘆洲區",
-      "address": "新北市蘆洲區長安街299巷",
-      "rent": 14000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 6,
-      "floorText": "4F/4F",
-      "mrtStation": "蘆洲",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：可租補、附陽台、可開伙；捷運蘆洲站(橘線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/27/179576580531125601.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T17:01:55.863Z",
-      "updatedText": "44分鐘內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22417180",
-          "url": "https://rent.591.com.tw/22417180",
-          "rent": 14000,
-          "updatedAt": "2026-12-01T17:01:55.863Z"
-        }
-      ]
-    },
-    {
       "id": "rr_c1e0c20e5e",
       "title": "女生限定｜北大質感共居｜含公設55坪｜全新裝潢家具家電｜租補",
       "city": "新北市",
@@ -157166,189 +157479,6 @@
           "url": "https://rent.591.com.tw/22433873",
           "rent": 14500,
           "updatedAt": "2026-12-01T15:01:22.059Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_cd5c5d67a0",
-      "title": "✨方正屋況優❄️變頻冷氣🧺獨立洗衣機🚇近徐匯中學捷運站",
-      "city": "新北市",
-      "district": "蘆洲區",
-      "address": "新北市蘆洲區中山一路74巷",
-      "rent": 13000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/第四臺",
-      "roomType": "獨立套房",
-      "ping": 7,
-      "floorText": "頂樓加蓋",
-      "mrtStation": "中山",
-      "mrtLines": [
-        "紅線",
-        "綠線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "獨立洗衣機",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [
-        "頂樓加蓋"
-      ],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：獨立洗衣機、可開伙、近捷運；捷運中山站(紅線/綠線)近站；特徵註記：頂樓加蓋",
-      "imageUrl": "https://img1.591.com.tw/house/2025/10/02/175940351646625209.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T10:15:09.170Z",
-      "updatedText": "8小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22308539",
-          "url": "https://rent.591.com.tw/22308539",
-          "rent": 13000,
-          "updatedAt": "2026-12-01T10:15:09.170Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_0bf0da5de4",
-      "title": "✨電梯一房一廳☀️採光好🧺獨立洗衣機🚇近捷運",
-      "city": "新北市",
-      "district": "蘆洲區",
-      "address": "新北市蘆洲區長興路",
-      "rent": 17000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 9,
-      "floorText": "4F/5F",
-      "mrtStation": "蘆洲",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "獨立洗衣機",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：獨立洗衣機、可開伙、近捷運；捷運蘆洲站(橘線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/01/179611981635881709.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T10:02:54.061Z",
-      "updatedText": "8小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22438926",
-          "url": "https://rent.591.com.tw/22438926",
-          "rent": 17000,
-          "updatedAt": "2026-12-01T10:02:54.061Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_fca07ddc00",
-      "title": "近三民高中站大採光小資族首選溫馨獨立獨洗雙人套房大空間可炊",
-      "city": "新北市",
-      "district": "蘆洲區",
-      "address": "新北市蘆洲區和平路118巷",
-      "rent": 13999,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路/第四臺",
-      "roomType": "獨立套房",
-      "ping": 7,
-      "floorText": "4F/5F",
-      "mrtStation": "蘆洲",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "獨立洗衣機",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：獨立洗衣機、可開伙、近捷運；捷運蘆洲站(橘線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/22/179265233911086905.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T08:02:54.062Z",
-      "updatedText": "10小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22399009",
-          "url": "https://rent.591.com.tw/22399009",
-          "rent": 13999,
-          "updatedAt": "2026-12-01T08:02:54.062Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_46848f870b",
-      "title": "近三民高中站採光佳電梯二房雙衛浴大陽台可炊煮可代收垃圾大空間",
-      "city": "新北市",
-      "district": "蘆洲區",
-      "address": "新北市蘆洲區中正路185巷78弄",
-      "rent": 25000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 800,
-      "managementFeeNote": "額外費用 800元/月",
-      "roomType": "整層住家",
-      "ping": 32,
-      "floorText": "6F/6F",
-      "mrtStation": "蘆洲",
-      "mrtLines": [
-        "橘線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 66,
-      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運蘆洲站(橘線)近站",
-      "imageUrl": "https://img1.591.com.tw/house/2026/11/08/179414459415762406.jpg!510x400.jpg",
-      "updatedAt": "2026-12-01T08:02:54.062Z",
-      "updatedText": "10小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22356289",
-          "url": "https://rent.591.com.tw/22356289",
-          "rent": 25000,
-          "updatedAt": "2026-12-01T08:02:54.062Z"
         }
       ]
     },
@@ -158512,51 +158642,6 @@
           "url": "https://rent.591.com.tw/22567831",
           "rent": 14000,
           "updatedAt": "2026-12-24T03:09:38.855Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_2172c84d3a",
-      "title": "★復興崗站.獨立陽台.明亮舒適套房",
-      "city": "台北市",
-      "district": "北投區",
-      "address": "台北市北投區中央北路三段",
-      "rent": 18888,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路",
-      "roomType": "獨立套房",
-      "ping": 8,
-      "floorText": "5F/5F",
-      "mrtStation": "復興崗",
-      "mrtLines": [
-        "紅線"
-      ],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "附陽台",
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 65,
-      "aiSummary": "符合：附陽台、可開伙、近捷運；捷運復興崗站(紅線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/25/179559813546201208.jpg!510x400.jpg",
-      "updatedAt": "2026-12-23T13:01:04.567Z",
-      "updatedText": "8小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22406771",
-          "url": "https://rent.591.com.tw/22406771",
-          "rent": 18888,
-          "updatedAt": "2026-12-23T13:01:04.567Z"
         }
       ]
     },
@@ -162600,11 +162685,11 @@
       ]
     },
     {
-      "id": "rr_0f22397fab",
+      "id": "rr_a7b0720b9f",
       "title": "套房出租、有陽台",
       "city": "新北市",
       "district": "深坑區",
-      "address": "新北市深坑區深南路 屋主曾裕玲 9小時內更新 昨日29人瀏覽",
+      "address": "新北市深坑區深南路 屋主曾裕玲 19小時內更新 昨日24人瀏覽",
       "rent": 12000,
       "previousRent": null,
       "priceChanged": false,
@@ -162626,9 +162711,9 @@
       "identityNote": "未特別限制",
       "aiScore": 63,
       "aiSummary": "符合：可租補、附陽台",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/27/179837420103955506.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T02:53:15.171Z",
-      "updatedText": "9小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/27/179837420103955506.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T02:43:35.841Z",
+      "updatedText": "19小時內更新",
       "status": "active",
       "sources": [
         {
@@ -162642,11 +162727,11 @@
       ]
     },
     {
-      "id": "rr_c18bfe9292",
+      "id": "rr_5487e3414f",
       "title": "兆基社會住宅🏠S【佛朗明哥】河景2房可租補",
       "city": "新北市",
       "district": "三芝區",
-      "address": "新北市三芝區淺水灣街 仲介鄭小姐 11小時內更新 昨日19人瀏覽",
+      "address": "新北市三芝區淺水灣街 仲介鄭小姐 20小時內更新 昨日17人瀏覽",
       "rent": 10800,
       "previousRent": null,
       "priceChanged": false,
@@ -162668,9 +162753,9 @@
       "identityNote": "未特別限制",
       "aiScore": 63,
       "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/18/179758464870606607.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:53:33.157Z",
-      "updatedText": "11小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/18/179758464870606607.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:43:53.994Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -164614,19 +164699,19 @@
       ]
     },
     {
-      "id": "rr_eb9b2d5562",
-      "title": "可寵可租補｜山城路溫泉獨套｜月租8,000元・免仲",
+      "id": "rr_6986acba71",
+      "title": "公園特區陽光2房~家具齊全~可申請租屋補助",
       "city": "新北市",
-      "district": "金山區",
-      "address": "新北市金山區山城路90巷 仲介許先生 昨日更新 昨日24人瀏覽（陽明山國家山莊D1區）",
-      "rent": 8000,
+      "district": "三芝區",
+      "address": "新北市三芝區中正路一段18巷（薪水居易公園特區）",
+      "rent": 10000,
       "previousRent": null,
       "priceChanged": false,
-      "managementFee": 1000,
-      "managementFeeNote": "額外費用 1,000元/月",
-      "roomType": "獨立套房",
-      "ping": 10,
-      "floorText": "6F/7F",
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費",
+      "roomType": "整層住家",
+      "ping": 14,
+      "floorText": "6F/6F",
       "mrtStation": "",
       "mrtLines": [],
       "mrtWalkMinutes": null,
@@ -164640,18 +164725,60 @@
       "identityNote": "未特別限制",
       "aiScore": 62,
       "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/09/179680130331968608.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:54:16.071Z",
-      "updatedText": "近期更新",
+      "imageUrl": "https://img1.591.com.tw/house/2025/06/30/175127018434913903.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:43:56.615Z",
+      "updatedText": "7小時內更新",
       "status": "active",
       "sources": [
         {
           "platform": "591",
           "platformLabel": "591",
-          "externalId": "22487285",
-          "url": "https://rent.591.com.tw/22487285",
-          "rent": 8000,
-          "updatedAt": "2026-12-09T07:39:09.968Z"
+          "externalId": "22341124",
+          "url": "https://rent.591.com.tw/22341124",
+          "rent": 10000,
+          "updatedAt": "2026-12-31T14:43:56.615Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_382b8596fc",
+      "title": "超級城市電梯三房車/大坪數稀有釋出/坡道平面車位/家具齊全",
+      "city": "新北市",
+      "district": "樹林區",
+      "address": "新北市樹林區新樹路",
+      "rent": 30000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 5200,
+      "managementFeeNote": "額外費用 5,200元/月",
+      "roomType": "整層住家",
+      "ping": 31,
+      "floorText": "9F/15F",
+      "mrtStation": "南樹林火車",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "近捷運"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 62,
+      "aiSummary": "符合：可租補、近捷運；捷運南樹林火車站近站",
+      "imageUrl": "https://img1.591.com.tw/house/2025/12/09/176527796972661309.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:42:51.366Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "20405973",
+          "url": "https://rent.591.com.tw/20405973",
+          "rent": 30000,
+          "updatedAt": "2026-12-31T14:42:51.366Z"
         }
       ]
     },
@@ -164827,11 +164954,53 @@
       ]
     },
     {
-      "id": "rr_e00ff08ae6",
+      "id": "rr_b2623f245d",
+      "title": "北基海景亮麗2房（可租補）",
+      "city": "新北市",
+      "district": "萬里區",
+      "address": "新北市萬里區仁一街 仲介蔡先生 21小時內更新 昨日14人瀏覽",
+      "rent": 9500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": 22,
+      "floorText": "4F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 62,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/08/17/178695206806276007.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T00:44:38.468Z",
+      "updatedText": "21小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22476048",
+          "url": "https://rent.591.com.tw/22476048",
+          "rent": 9500,
+          "updatedAt": "2026-12-09T06:39:13.123Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_4e07fad4e3",
       "title": "捷運鶯桃福德【超值租案】可補助★新裝潢★小廚房",
       "city": "新北市",
       "district": "鶯歌區",
-      "address": "新北市鶯歌區鶯桃路 仲介洪先生 12小時內更新 昨日31人瀏覽",
+      "address": "新北市鶯歌區鶯桃路 仲介洪先生 21小時內更新 昨日35人瀏覽",
       "rent": 11500,
       "previousRent": null,
       "priceChanged": false,
@@ -164854,8 +165023,8 @@
       "aiScore": 62,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img1.591.com.tw/house/2026/11/13/179454973054328805.jpg!510x400.jpg",
-      "updatedAt": "2026-12-30T23:52:34.496Z",
-      "updatedText": "12小時內更新",
+      "updatedAt": "2026-12-31T00:43:01.525Z",
+      "updatedText": "21小時內更新",
       "status": "active",
       "sources": [
         {
@@ -164907,48 +165076,6 @@
           "url": "https://rent.591.com.tw/22601960",
           "rent": 16000,
           "updatedAt": "2026-12-30T16:47:58.243Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_6d14d456f1",
-      "title": "北基海景亮麗2房（可租補）",
-      "city": "新北市",
-      "district": "萬里區",
-      "address": "新北市萬里區仁一街 仲介蔡先生 11小時內更新 昨日15人瀏覽",
-      "rent": 9500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 22,
-      "floorText": "4F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 62,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/08/17/178695206806276007.jpg!510x400.jpg",
-      "updatedAt": "2026-12-30T10:49:56.094Z",
-      "updatedText": "11小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22476048",
-          "url": "https://rent.591.com.tw/22476048",
-          "rent": 9500,
-          "updatedAt": "2026-12-09T06:39:13.123Z"
         }
       ]
     },
@@ -165036,6 +165163,48 @@
           "url": "https://rent.591.com.tw/22597041",
           "rent": 9000,
           "updatedAt": "2026-12-30T02:31:25.063Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_25dba8f410",
+      "title": "可寵可租補｜山城路溫泉獨套｜月租8,000元・免仲",
+      "city": "新北市",
+      "district": "金山區",
+      "address": "新北市金山區山城路90巷 仲介許先生 2天前更新 昨日10人瀏覽（陽明山國家山莊D1區）",
+      "rent": 8000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 1000,
+      "managementFeeNote": "額外費用 1,000元/月",
+      "roomType": "獨立套房",
+      "ping": 10,
+      "floorText": "6F/7F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 62,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/09/179680130331968608.jpg!510x400.jpg",
+      "updatedAt": "2026-12-29T21:44:35.632Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22487285",
+          "url": "https://rent.591.com.tw/22487285",
+          "rent": 8000,
+          "updatedAt": "2026-12-09T07:39:09.968Z"
         }
       ]
     },
@@ -166034,7 +166203,7 @@
           "externalId": "22536034",
           "url": "https://rent.591.com.tw/22536034",
           "rent": 13000,
-          "updatedAt": "2026-12-31T00:54:18.278Z"
+          "updatedAt": "2026-12-31T01:44:38.467Z"
         }
       ]
     },
@@ -167330,11 +167499,11 @@
       ]
     },
     {
-      "id": "rr_6eb9b73899",
+      "id": "rr_acd9650f82",
       "title": "電梯大套房社區溫泉可入籍租補",
       "city": "新北市",
       "district": "金山區",
-      "address": "新北市金山區山城路90巷 屋主陳先生 24天前更新 昨日21人瀏覽",
+      "address": "新北市金山區山城路90巷 屋主陳先生 25天前更新 昨日13人瀏覽",
       "rent": 8000,
       "previousRent": null,
       "priceChanged": false,
@@ -167357,8 +167526,8 @@
       "aiScore": 62,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img1.591.com.tw/house/2026/12/07/179665065612118101.jpg!510x400.jpg",
-      "updatedAt": "2026-12-06T21:49:53.113Z",
-      "updatedText": "24天前更新",
+      "updatedAt": "2026-12-06T21:44:35.633Z",
+      "updatedText": "25天前更新",
       "status": "active",
       "sources": [
         {
@@ -168133,55 +168302,139 @@
       ]
     },
     {
-      "id": "rr_92571920b8",
-      "title": "敦信社宅☀近龍華科大I捷運迴龍I低樓層3房☀免仲可補助",
+      "id": "rr_450fb8f329",
+      "title": "透天別墅二樓明亮套房~中信大雄~",
       "city": "新北市",
-      "district": "樹林區",
-      "address": "新北市樹林區大慶街 仲介陳小姐 昨日更新 昨日85人瀏覽（大慶新世界）",
-      "rent": 13000,
+      "district": "深坑區",
+      "address": "新北市深坑區深南路 仲介吳明雄 4小時內更新 昨日8人瀏覽",
+      "rent": 10000,
       "previousRent": null,
       "priceChanged": false,
       "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 24,
-      "floorText": "2F/5F",
-      "mrtStation": "迴龍",
-      "mrtLines": [
-        "橘線"
-      ],
+      "managementFeeNote": "租金含網路",
+      "roomType": "分租套房",
+      "ping": 6,
+      "floorText": "2F/2F",
+      "mrtStation": "",
+      "mrtLines": [],
       "mrtWalkMinutes": null,
       "bonusTags": [
         "可租補",
-        "可開伙"
+        "附陽台"
       ],
       "featureNotes": [],
       "contactInfo": "",
       "isBroker": true,
       "identityNote": "未特別限制",
       "aiScore": 61,
-      "aiSummary": "符合：可租補、可開伙；捷運迴龍站(橘線)近站",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/12/179448203685163804.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:52:25.617Z",
-      "updatedText": "近期更新",
+      "aiSummary": "符合：可租補、附陽台",
+      "imageUrl": "https://img2.591.com.tw/house/2026/10/27/179308170312928904.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T17:43:35.842Z",
+      "updatedText": "4小時內更新",
       "status": "active",
       "sources": [
         {
           "platform": "591",
           "platformLabel": "591",
-          "externalId": "22589143",
-          "url": "https://rent.591.com.tw/22589143",
-          "rent": 13000,
-          "updatedAt": "2026-12-28T12:26:05.084Z"
+          "externalId": "22446184",
+          "url": "https://rent.591.com.tw/22446184",
+          "rent": 10000,
+          "updatedAt": "2026-12-01T17:37:56.933Z"
         }
       ]
     },
     {
-      "id": "rr_501d1f8d33",
+      "id": "rr_1bd237fd43",
+      "title": "汐止區：1分鐘到南港｜低樓層套房｜獨立陽台｜可租補",
+      "city": "新北市",
+      "district": "汐止區",
+      "address": "新北市汐止區合順街1巷",
+      "rent": 22000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": 16,
+      "floorText": "3F/4F",
+      "mrtStation": "南港",
+      "mrtLines": [
+        "藍線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 61,
+      "aiSummary": "符合：可租補、附陽台；捷運南港站(藍線)近站",
+      "imageUrl": "https://img1.591.com.tw/house/2027/01/01/179873863897427505.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T16:42:54.019Z",
+      "updatedText": "5小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606943",
+          "url": "https://rent.591.com.tw/22606943",
+          "rent": 22000,
+          "updatedAt": "2026-12-31T16:42:54.019Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_84c17d76c0",
+      "title": "【捷運國華🔥僅剩一間】無菸新套房｜可租補｜獨立陽台、洗衣機",
+      "city": "新北市",
+      "district": "鶯歌區",
+      "address": "新北市鶯歌區鶯桃路",
+      "rent": 11000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "獨立套房",
+      "ping": 8,
+      "floorText": "3F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "附陽台"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 61,
+      "aiSummary": "符合：可租補、附陽台",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/25/179820329031262709.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T13:42:59.373Z",
+      "updatedText": "8小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22085589",
+          "url": "https://rent.591.com.tw/22085589",
+          "rent": 11000,
+          "updatedAt": "2026-12-25T12:04:25.363Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_169bfb64bf",
       "title": "五股成泰三段559巷公寓四樓可租補需社宅資格",
       "city": "新北市",
       "district": "五股區",
-      "address": "新北市五股區成泰路三段559弄 仲介陳先生 55分鐘內更新 昨日40人瀏覽",
+      "address": "新北市五股區成泰路三段559弄 仲介陳先生 11小時內更新 昨日34人瀏覽",
       "rent": 17000,
       "previousRent": null,
       "priceChanged": false,
@@ -168204,8 +168457,8 @@
       "aiScore": 61,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img2.591.com.tw/house/2026/11/03/179370981745120804.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T10:57:58.772Z",
-      "updatedText": "55分鐘內更新",
+      "updatedAt": "2026-12-31T10:43:22.448Z",
+      "updatedText": "11小時內更新",
       "status": "active",
       "sources": [
         {
@@ -168257,48 +168510,6 @@
           "url": "https://rent.591.com.tw/22605986",
           "rent": 9500,
           "updatedAt": "2026-12-31T09:53:51.225Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_db2d4b5771",
-      "title": "透天別墅二樓明亮套房~中信大雄~",
-      "city": "新北市",
-      "district": "深坑區",
-      "address": "新北市深坑區深南路 仲介吳明雄 2小時內更新 昨日0人瀏覽",
-      "rent": 10000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含網路",
-      "roomType": "分租套房",
-      "ping": 6,
-      "floorText": "2F/2F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 61,
-      "aiSummary": "符合：可租補、附陽台",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/27/179308170312928904.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T09:53:15.173Z",
-      "updatedText": "2小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22446184",
-          "url": "https://rent.591.com.tw/22446184",
-          "rent": 10000,
-          "updatedAt": "2026-12-01T17:37:56.933Z"
         }
       ]
     },
@@ -168793,6 +169004,50 @@
       ]
     },
     {
+      "id": "rr_8ff7d4b18c",
+      "title": "敦信社宅☀近龍華科大I捷運迴龍I低樓層3房☀免仲可補助",
+      "city": "新北市",
+      "district": "樹林區",
+      "address": "新北市樹林區大慶街 仲介陳小姐 2天前更新 昨日54人瀏覽（大慶新世界）",
+      "rent": 13000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": 24,
+      "floorText": "2F/5F",
+      "mrtStation": "迴龍",
+      "mrtLines": [
+        "橘線"
+      ],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 61,
+      "aiSummary": "符合：可租補、可開伙；捷運迴龍站(橘線)近站",
+      "imageUrl": "https://img2.591.com.tw/house/2026/11/12/179448203685163804.jpg!510x400.jpg",
+      "updatedAt": "2026-12-29T21:42:51.366Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22589143",
+          "url": "https://rent.591.com.tw/22589143",
+          "rent": 13000,
+          "updatedAt": "2026-12-28T12:26:05.084Z"
+        }
+      ]
+    },
+    {
       "id": "rr_4bbac0070c",
       "title": "近龜山工業區📍鳳鳴從劃區📍小資首選|",
       "city": "新北市",
@@ -169216,11 +169471,11 @@
       ]
     },
     {
-      "id": "rr_6d2a523eec",
+      "id": "rr_d79eb617dd",
       "title": "五股市中心近麥當勞寬廣二房",
       "city": "新北市",
       "district": "五股區",
-      "address": "新北市五股區成泰路二段 仲介陳淑娟 4天前更新 昨日65人瀏覽",
+      "address": "新北市五股區成泰路二段 仲介陳淑娟 4天前更新 昨日42人瀏覽",
       "rent": 15000,
       "previousRent": null,
       "priceChanged": false,
@@ -169242,8 +169497,8 @@
       "identityNote": "未特別限制",
       "aiScore": 61,
       "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/28/179845688465451800.jpg!510x400.jpg",
-      "updatedAt": "2026-12-27T11:52:56.043Z",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/28/179845688465451800.jpg!510x400.jpg",
+      "updatedAt": "2026-12-27T21:43:19.856Z",
       "updatedText": "4天前更新",
       "status": "active",
       "sources": [
@@ -169597,48 +169852,6 @@
           "url": "https://rent.591.com.tw/22576416",
           "rent": 8500,
           "updatedAt": "2026-12-26T00:48:21.685Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_84c17d76c0",
-      "title": "【捷運國華🔥僅剩一間】翻新套房｜可租補｜獨立陽台、洗衣機",
-      "city": "新北市",
-      "district": "鶯歌區",
-      "address": "新北市鶯歌區鶯桃路",
-      "rent": 11000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "獨立套房",
-      "ping": 8,
-      "floorText": "3F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "附陽台"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 61,
-      "aiSummary": "符合：可租補、附陽台",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/25/179820329031262709.jpg!510x400.jpg",
-      "updatedAt": "2026-12-25T12:04:25.363Z",
-      "updatedText": "9小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22085589",
-          "url": "https://rent.591.com.tw/22085589",
-          "rent": 11000,
-          "updatedAt": "2026-12-25T12:04:25.363Z"
         }
       ]
     },
@@ -171620,11 +171833,11 @@
       ]
     },
     {
-      "id": "rr_9cdadacac5",
+      "id": "rr_4951ef89b8",
       "title": "深坑區屋主自租",
       "city": "新北市",
       "district": "深坑區",
-      "address": "新北市深坑區萬福路75巷 屋主09******82 12天前更新 昨日37人瀏覽",
+      "address": "新北市深坑區萬福路75巷 屋主09******82 12天前更新 昨日40人瀏覽",
       "rent": 13000,
       "previousRent": null,
       "priceChanged": false,
@@ -171647,7 +171860,7 @@
       "aiScore": 61,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img2.591.com.tw/house/2026/12/14/179723170092646706.jpg!510x400.jpg",
-      "updatedAt": "2026-12-19T11:53:15.172Z",
+      "updatedAt": "2026-12-19T21:43:35.842Z",
       "updatedText": "12天前更新",
       "status": "active",
       "sources": [
@@ -171788,6 +172001,50 @@
       ]
     },
     {
+      "id": "rr_82659b447c",
+      "title": "可租補!佛朗明哥面海3房2廳2衛💗家具家電全含",
+      "city": "新北市",
+      "district": "三芝區",
+      "address": "新北市三芝區淺水灣街613號 仲介顏小姐 13天前更新 昨日18人瀏覽（佛朗明哥B區）",
+      "rent": 16000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費/清潔費",
+      "roomType": "整層住家",
+      "ping": 40.4,
+      "floorText": "B1/8F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [
+        "地下室"
+      ],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 61,
+      "aiSummary": "符合：可租補、可開伙；特徵註記：地下室",
+      "imageUrl": "https://img2.591.com.tw/house/2026/01/06/176767134300481707.jpg!510x400.jpg",
+      "updatedAt": "2026-12-18T21:43:53.994Z",
+      "updatedText": "13天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "20725750",
+          "url": "https://rent.591.com.tw/20725750",
+          "rent": 16000,
+          "updatedAt": "2026-12-19T02:51:50.030Z"
+        }
+      ]
+    },
+    {
       "id": "rr_8a849ed919",
       "title": "敦信社宅☀近龍華科大I捷運迴龍I低樓層3房☀免仲可補助",
       "city": "新北市",
@@ -171828,50 +172085,6 @@
           "url": "https://rent.591.com.tw/22513079",
           "rent": 13000,
           "updatedAt": "2026-12-14T05:20:29.540Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_310307dcf7",
-      "title": "可租補!佛朗明哥面海3房2廳2衛💗家具家電全含",
-      "city": "新北市",
-      "district": "三芝區",
-      "address": "新北市三芝區淺水灣街613號 仲介顏小姐 13天前更新 昨日31人瀏覽（佛朗明哥B區）",
-      "rent": 16000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費/清潔費",
-      "roomType": "整層住家",
-      "ping": 40.4,
-      "floorText": "B1/8F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [
-        "地下室"
-      ],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 61,
-      "aiSummary": "符合：可租補、可開伙；特徵註記：地下室",
-      "imageUrl": "https://img1.591.com.tw/house/2026/01/06/176767134300481707.jpg!510x400.jpg",
-      "updatedAt": "2026-12-18T11:53:33.158Z",
-      "updatedText": "13天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "20725750",
-          "url": "https://rent.591.com.tw/20725750",
-          "rent": 16000,
-          "updatedAt": "2026-12-19T02:51:50.030Z"
         }
       ]
     },
@@ -177012,90 +177225,6 @@
       ]
     },
     {
-      "id": "rr_11d0616194",
-      "title": "嘉暘/全新裝修第一手入住/含水第四台/可租補",
-      "city": "新北市",
-      "district": "五股區",
-      "address": "新北市五股區成泰路三段543巷12弄 仲介謝小姐 昨日更新 昨日22人瀏覽",
-      "rent": 21500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/第四臺",
-      "roomType": "整層住家",
-      "ping": 28.5,
-      "floorText": "2F/2F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 60,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/04/27/177727698543499103.jpeg!510x400.jpeg",
-      "updatedAt": "2026-12-31T11:52:56.043Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22485596",
-          "url": "https://rent.591.com.tw/22485596",
-          "rent": 21500,
-          "updatedAt": "2026-12-09T02:37:30.818Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_7ea1826447",
-      "title": "樹林黃昏市場旁/可租補/近全聯",
-      "city": "新北市",
-      "district": "樹林區",
-      "address": "新北市樹林區太平路 仲介羅先生 昨日更新 昨日45人瀏覽",
-      "rent": 22000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "含管理費/無",
-      "roomType": "整層住家",
-      "ping": 27.9,
-      "floorText": "3F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 60,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/30/179859821690579903.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:52:22.784Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22597154",
-          "url": "https://rent.591.com.tw/22597154",
-          "rent": 22000,
-          "updatedAt": "2026-12-30T02:31:12.930Z"
-        }
-      ]
-    },
-    {
       "id": "rr_25785301e9",
       "title": "🌸五股~可租補可養寵物西雲路公寓🍀邊間採光3樓可三房",
       "city": "新北市",
@@ -177562,11 +177691,11 @@
       ]
     },
     {
-      "id": "rr_4e7c69f5bf",
+      "id": "rr_bd109ebae6",
       "title": "🌈社會住宅/免服務/樹林/高CP值/熱門社區📣",
       "city": "新北市",
       "district": "樹林區",
-      "address": "新北市樹林區八德街 仲介陳小姐 11小時內更新 昨日77人瀏覽（新都市）",
+      "address": "新北市樹林區八德街 仲介陳小姐 20小時內更新 昨日38人瀏覽（新都市）",
       "rent": 19400,
       "previousRent": null,
       "priceChanged": false,
@@ -177589,8 +177718,8 @@
       "aiScore": 60,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img2.591.com.tw/house/2026/12/14/179722502599342702.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:52:25.617Z",
-      "updatedText": "11小時內更新",
+      "updatedAt": "2026-12-31T01:42:51.365Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -177604,11 +177733,11 @@
       ]
     },
     {
-      "id": "rr_f8a57ee38f",
+      "id": "rr_8cea7d2ab4",
       "title": "易居社會住宅✨樂洋洋電梯三房車｜可申請補助",
       "city": "新北市",
       "district": "五股區",
-      "address": "新北市五股區新城八路 仲介陳先生 12小時內更新 昨日59人瀏覽（樂洋洋）",
+      "address": "新北市五股區新城八路 仲介陳先生 22小時內更新 昨日30人瀏覽（樂洋洋）",
       "rent": 21900,
       "previousRent": null,
       "priceChanged": false,
@@ -177631,8 +177760,8 @@
       "aiScore": 60,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img2.591.com.tw/house/2026/11/26/179567148529230005.jpg!510x400.jpg",
-      "updatedAt": "2026-12-30T23:52:58.773Z",
-      "updatedText": "12小時內更新",
+      "updatedAt": "2026-12-30T23:43:22.449Z",
+      "updatedText": "22小時內更新",
       "status": "active",
       "sources": [
         {
@@ -177770,6 +177899,90 @@
           "url": "https://rent.591.com.tw/15623274",
           "rent": 18000,
           "updatedAt": "2026-12-29T14:00:59.169Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_110aec56f4",
+      "title": "嘉暘/全新裝修第一手入住/含水第四台/可租補",
+      "city": "新北市",
+      "district": "五股區",
+      "address": "新北市五股區成泰路三段543巷12弄 仲介謝小姐 2天前更新 昨日19人瀏覽",
+      "rent": 21500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/第四臺",
+      "roomType": "整層住家",
+      "ping": 28.5,
+      "floorText": "2F/2F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 60,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/04/27/177727698543499103.jpeg!510x400.jpeg",
+      "updatedAt": "2026-12-29T21:43:19.856Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22485596",
+          "url": "https://rent.591.com.tw/22485596",
+          "rent": 21500,
+          "updatedAt": "2026-12-09T02:37:30.818Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_ae121ba629",
+      "title": "樹林黃昏市場旁/可租補/近全聯",
+      "city": "新北市",
+      "district": "樹林區",
+      "address": "新北市樹林區太平路 仲介羅先生 2天前更新 昨日38人瀏覽",
+      "rent": 22000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "含管理費/無",
+      "roomType": "整層住家",
+      "ping": 27.9,
+      "floorText": "3F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 60,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/30/179859821690579903.jpg!510x400.jpg",
+      "updatedAt": "2026-12-29T21:42:48.609Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22597154",
+          "url": "https://rent.591.com.tw/22597154",
+          "rent": 22000,
+          "updatedAt": "2026-12-30T02:31:12.930Z"
         }
       ]
     },
@@ -178604,48 +178817,6 @@
           "url": "https://rent.591.com.tw/22570860",
           "rent": 13000,
           "updatedAt": "2026-12-24T11:08:14.379Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_5ad795c577",
-      "title": "✨星野之森近遠雄｜全新套房可寵可租補｜租金含管.可配家俱🏠",
-      "city": "新北市",
-      "district": "汐止區",
-      "address": "新北市汐止區新台五路二段238巷（星野之森-B區）",
-      "rent": 22000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費",
-      "roomType": "獨立套房",
-      "ping": 18.2,
-      "floorText": "8F/11F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 60,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/24/179810286658220404.jpg!510x400.jpg",
-      "updatedAt": "2026-12-24T08:09:32.602Z",
-      "updatedText": "3小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22570081",
-          "url": "https://rent.591.com.tw/22570081",
-          "rent": 22000,
-          "updatedAt": "2026-12-24T08:09:32.602Z"
         }
       ]
     },
@@ -184832,11 +185003,11 @@
       ]
     },
     {
-      "id": "rr_bb2fdfe974",
+      "id": "rr_08686b1e29",
       "title": "勤樸天闊新裝潢質感三房",
       "city": "新北市",
       "district": "八里區",
-      "address": "新北市八里區龍形三街 屋主游小姐 8小時內更新 昨日25人瀏覽（勤樸天闊）",
+      "address": "新北市八里區龍形三街 屋主游小姐 18小時內更新 昨日18人瀏覽（勤樸天闊）",
       "rent": 27500,
       "previousRent": null,
       "priceChanged": false,
@@ -184859,8 +185030,8 @@
       "aiScore": 59,
       "aiSummary": "符合：可租補、可開伙",
       "imageUrl": "https://img1.591.com.tw/house/2026/12/22/179793900653743701.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T03:53:54.301Z",
-      "updatedText": "8小時內更新",
+      "updatedAt": "2026-12-31T03:44:14.516Z",
+      "updatedText": "18小時內更新",
       "status": "active",
       "sources": [
         {
@@ -184870,48 +185041,6 @@
           "url": "https://rent.591.com.tw/22560051",
           "rent": 29000,
           "updatedAt": "2026-12-26T06:50:01.640Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_8acc6d5be1",
-      "title": "【可租補】五股日進學電梯2房｜含車含管",
-      "city": "新北市",
-      "district": "五股區",
-      "address": "新北市五股區成泰路三段 仲介吳先生 10小時內更新 昨日21人瀏覽（成蘆捷運大鎮-日進學）",
-      "rent": 25500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含車位租金/管理費",
-      "roomType": "整層住家",
-      "ping": 22.2,
-      "floorText": "6F/15F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 59,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/28/179844501674938702.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T01:52:56.043Z",
-      "updatedText": "10小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22587470",
-          "url": "https://rent.591.com.tw/22587470",
-          "rent": 25500,
-          "updatedAt": "2026-12-28T08:46:42.005Z"
         }
       ]
     },
@@ -184996,6 +185125,48 @@
           "url": "https://rent.591.com.tw/22602533",
           "rent": 23000,
           "updatedAt": "2026-12-31T01:52:34.495Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_be5b0f4a44",
+      "title": "【可租補】五股日進學電梯2房｜含車含管",
+      "city": "新北市",
+      "district": "五股區",
+      "address": "新北市五股區成泰路三段 仲介吳先生 20小時內更新 昨日12人瀏覽（成蘆捷運大鎮-日進學）",
+      "rent": 25500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含車位租金/管理費",
+      "roomType": "整層住家",
+      "ping": 22.2,
+      "floorText": "6F/15F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 59,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/28/179844501674938702.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:43:19.856Z",
+      "updatedText": "20小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22587470",
+          "url": "https://rent.591.com.tw/22587470",
+          "rent": 25500,
+          "updatedAt": "2026-12-28T08:46:42.005Z"
         }
       ]
     },
@@ -185468,6 +185639,48 @@
       ]
     },
     {
+      "id": "rr_a8124e17e8",
+      "title": "勤樸天闊❤️A棟景觀溫泉宅❤️2房坡平車⭐可申請租屋補助",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區龍形三街 仲介陳克翰 3天前更新 昨日23人瀏覽（勤樸天闊）",
+      "rent": 26000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含車位租金/管理費",
+      "roomType": "整層住家",
+      "ping": 17,
+      "floorText": "11F/15F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 59,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/27/179837621969890108.jpg!fit.1000x.water2.jpg",
+      "updatedAt": "2026-12-28T21:44:14.515Z",
+      "updatedText": "3天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22581635",
+          "url": "https://rent.591.com.tw/22581635",
+          "rent": 26000,
+          "updatedAt": "2026-12-27T08:58:21.425Z"
+        }
+      ]
+    },
+    {
       "id": "rr_929cfde964",
       "title": "泰山🚅大空間⭐免爬高⭐衛浴開窗🩵",
       "city": "新北市",
@@ -185552,48 +185765,6 @@
       ]
     },
     {
-      "id": "rr_ef58f0df29",
-      "title": "勤樸天闊❤️A棟景觀溫泉宅❤️2房坡平車⭐可申請租屋補助",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區龍形三街 仲介陳克翰 3天前更新 昨日11人瀏覽（勤樸天闊）",
-      "rent": 26000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含車位租金/管理費",
-      "roomType": "整層住家",
-      "ping": 17,
-      "floorText": "11F/15F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 59,
-      "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/27/179837621969890108.jpg!fit.1000x.water2.jpg",
-      "updatedAt": "2026-12-28T11:53:54.300Z",
-      "updatedText": "3天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22581635",
-          "url": "https://rent.591.com.tw/22581635",
-          "rent": 26000,
-          "updatedAt": "2026-12-27T08:58:21.425Z"
-        }
-      ]
-    },
-    {
       "id": "rr_862933c856",
       "title": "✅租補✨2樓免爬高·3房空間適小家庭合租·家具家電齊全",
       "city": "新北市",
@@ -185674,48 +185845,6 @@
           "url": "https://rent.591.com.tw/22588630",
           "rent": 25500,
           "updatedAt": "2026-12-28T10:46:42.004Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_ab4f8995eb",
-      "title": "🌙單身貴族首選美套房💖全配，一只皮箱即可入住（含管）",
-      "city": "新北市",
-      "district": "樹林區",
-      "address": "新北市樹林區鎮前街（漢林苑）",
-      "rent": 16000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費/網路",
-      "roomType": "獨立套房",
-      "ping": 6.1,
-      "floorText": "6F/9F",
-      "mrtStation": "南樹林火車",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 59,
-      "aiSummary": "符合：可開伙、近捷運；捷運南樹林火車站近站",
-      "imageUrl": "https://img1.591.com.tw/house/2025/05/13/174712169696521404.jpg!510x400.jpg",
-      "updatedAt": "2026-12-28T07:46:07.881Z",
-      "updatedText": "5小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22587349",
-          "url": "https://rent.591.com.tw/22587349",
-          "rent": 16000,
-          "updatedAt": "2026-12-28T07:46:07.881Z"
         }
       ]
     },
@@ -187026,48 +187155,6 @@
       ]
     },
     {
-      "id": "rr_1631693261",
-      "title": "【永慶阿生】玫瑰人生電梯三房可租補入戶籍",
-      "city": "新北市",
-      "district": "樹林區",
-      "address": "新北市樹林區光華街14巷 仲介林峻生 18小時內更新 昨日25人瀏覽（玫瑰人生）",
-      "rent": 25000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費",
-      "roomType": "整層住家",
-      "ping": 28.1,
-      "floorText": "10F/10F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 59,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/11/179698645477156408.jpg!510x400.jpg",
-      "updatedAt": "2026-12-18T02:18:11.597Z",
-      "updatedText": "18小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22501147",
-          "url": "https://rent.591.com.tw/22501147",
-          "rent": 25000,
-          "updatedAt": "2026-12-11T10:24:28.436Z"
-        }
-      ]
-    },
-    {
       "id": "rr_ded2a0d186",
       "title": "✡️福泰街3樓美寓🔯可寵✡️可租補🔯",
       "city": "新北市",
@@ -187274,48 +187361,6 @@
           "url": "https://rent.591.com.tw/22522785",
           "rent": 29000,
           "updatedAt": "2026-12-17T02:47:17.708Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_4058162bf9",
-      "title": "名園店住-可公司登記-彭厝市場空間好利用",
-      "city": "新北市",
-      "district": "樹林區",
-      "address": "新北市樹林區名園街",
-      "rent": 23000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 21.9,
-      "floorText": "1F/4F",
-      "mrtStation": "南樹林火車",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可開伙",
-        "近捷運"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 59,
-      "aiSummary": "符合：可開伙、近捷運；捷運南樹林火車站近站",
-      "imageUrl": "https://img2.591.com.tw/house/2022/07/04/165691466742560701.jpg!510x400.jpg",
-      "updatedAt": "2026-12-17T02:46:12.613Z",
-      "updatedText": "8小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22531003",
-          "url": "https://rent.591.com.tw/22531003",
-          "rent": 23000,
-          "updatedAt": "2026-12-17T02:46:12.613Z"
         }
       ]
     },
@@ -192157,19 +192202,19 @@
       ]
     },
     {
-      "id": "rr_8f2a8eb6c3",
-      "title": "鳳鳴重劃區微笑二期美二房，可租補，含汽機車位管理費",
+      "id": "rr_b85bfa7992",
+      "title": "🌱面河景兩房車｜房東自租（預計2/3）",
       "city": "新北市",
-      "district": "鶯歌區",
-      "address": "新北市鶯歌區龍五路 屋主李小姐 昨日更新 昨日8人瀏覽",
-      "rent": 29000,
+      "district": "五股區",
+      "address": "新北市五股區新五路三段 屋主朱女士 6小時內更新 昨日37人瀏覽",
+      "rent": 30000,
       "previousRent": null,
       "priceChanged": false,
       "managementFee": null,
       "managementFeeNote": "租金含車位租金/管理費",
       "roomType": "整層住家",
-      "ping": 19,
-      "floorText": "10F/10F",
+      "ping": 17,
+      "floorText": "8F/19F",
       "mrtStation": "",
       "mrtLines": [],
       "mrtWalkMinutes": null,
@@ -192183,60 +192228,18 @@
       "identityNote": "未特別限制",
       "aiScore": 58,
       "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/24/179807325507231601.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:52:37.284Z",
-      "updatedText": "近期更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/21/179785727098352500.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T15:43:22.450Z",
+      "updatedText": "6小時內更新",
       "status": "active",
       "sources": [
         {
           "platform": "591",
           "platformLabel": "591",
-          "externalId": "22566785",
-          "url": "https://rent.591.com.tw/22566785",
-          "rent": 29000,
-          "updatedAt": "2026-12-24T00:09:38.855Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_a69768055c",
-      "title": "✦鳳鳴重劃區｜全新首租｜高樓採光佳｜租補可",
-      "city": "新北市",
-      "district": "鶯歌區",
-      "address": "新北市鶯歌區龍五路 仲介黃先生 昨日更新 昨日10人瀏覽",
-      "rent": 29500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含車位租金/管理費",
-      "roomType": "整層住家",
-      "ping": 30.1,
-      "floorText": "9F/10F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 58,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/09/23/179016623615913505.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:52:37.283Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22586008",
-          "url": "https://rent.591.com.tw/22586008",
-          "rent": 29500,
-          "updatedAt": "2026-12-28T05:46:19.567Z"
+          "externalId": "22554712",
+          "url": "https://rent.591.com.tw/22554712",
+          "rent": 30000,
+          "updatedAt": "2026-12-23T17:02:53.406Z"
         }
       ]
     },
@@ -192325,48 +192328,6 @@
       ]
     },
     {
-      "id": "rr_29dded3023",
-      "title": "🌱面河景兩房車｜房東自租（預計2/3）",
-      "city": "新北市",
-      "district": "五股區",
-      "address": "新北市五股區新五路三段 屋主朱女士 4小時內更新 昨日44人瀏覽",
-      "rent": 30000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含車位租金/管理費",
-      "roomType": "整層住家",
-      "ping": 17,
-      "floorText": "8F/19F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補",
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 58,
-      "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/21/179785727098352500.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T07:52:58.774Z",
-      "updatedText": "4小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22554712",
-          "url": "https://rent.591.com.tw/22554712",
-          "rent": 30000,
-          "updatedAt": "2026-12-23T17:02:53.406Z"
-        }
-      ]
-    },
-    {
       "id": "rr_ed2f3b4e37",
       "title": "輔大醫院1分鐘/近明志科大、輔大、可寵、可雙租補、免爬樓梯",
       "city": "新北市",
@@ -192411,11 +192372,53 @@
       ]
     },
     {
-      "id": "rr_f0b1b53dd8",
+      "id": "rr_a6d4bef56a",
+      "title": "【易居社宅🏡鶯歌優質透天出租｜大空間、舒適好生活｜可租補",
+      "city": "新北市",
+      "district": "鶯歌區",
+      "address": "新北市鶯歌區國中街 仲介陳先生 18小時內更新 昨日44人瀏覽（安家凱撒會館）",
+      "rent": 30000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含車位租金/管理費",
+      "roomType": "整層住家",
+      "ping": 53.9,
+      "floorText": "3F/3F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 58,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/31/179868953713998306.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T03:42:59.374Z",
+      "updatedText": "18小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22603219",
+          "url": "https://rent.591.com.tw/22603219",
+          "rent": 30000,
+          "updatedAt": "2026-12-31T03:42:59.374Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_7a063d4538",
       "title": "可租補鳳鳴特區微笑海悅2",
       "city": "新北市",
       "district": "鶯歌區",
-      "address": "新北市鶯歌區龍五路 仲介邱語嫣 8小時內更新 昨日0人瀏覽（微笑海悦2）",
+      "address": "新北市鶯歌區龍五路 仲介邱語嫣 18小時內更新 昨日8人瀏覽（微笑海悦2）",
       "rent": 29500,
       "previousRent": null,
       "priceChanged": false,
@@ -192437,9 +192440,9 @@
       "identityNote": "未特別限制",
       "aiScore": 58,
       "aiSummary": "符合：可租補、可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/09/26/179040724974820707.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T03:52:34.495Z",
-      "updatedText": "8小時內更新",
+      "imageUrl": "https://img2.591.com.tw/house/2026/09/26/179040724974820707.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T03:42:59.373Z",
+      "updatedText": "18小時內更新",
       "status": "active",
       "sources": [
         {
@@ -192449,6 +192452,48 @@
           "url": "https://rent.591.com.tw/22603421",
           "rent": 29500,
           "updatedAt": "2026-12-31T03:52:34.495Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_ca0e7b52fe",
+      "title": "鳳鳴重劃區微笑二期美二房，可租補，含汽機車位管理費",
+      "city": "新北市",
+      "district": "鶯歌區",
+      "address": "新北市鶯歌區龍五路 屋主李小姐 2天前更新 昨日6人瀏覽",
+      "rent": 29000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含車位租金/管理費",
+      "roomType": "整層住家",
+      "ping": 19,
+      "floorText": "10F/10F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補",
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 58,
+      "aiSummary": "符合：可租補、可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/24/179807325507231601.jpg!510x400.jpg",
+      "updatedAt": "2026-12-29T21:43:01.526Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22566785",
+          "url": "https://rent.591.com.tw/22566785",
+          "rent": 29000,
+          "updatedAt": "2026-12-24T00:09:38.855Z"
         }
       ]
     },
@@ -197183,47 +197228,6 @@
       ]
     },
     {
-      "id": "rr_0b444aa960",
-      "title": "可租補，3房大空間，看山看海-放風渡假房",
-      "city": "新北市",
-      "district": "三芝區",
-      "address": "新北市三芝區樂全街 仲介黃小姐 昨日更新 昨日52人瀏覽（三芝熱帶嶼）",
-      "rent": 11000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 4640,
-      "managementFeeNote": "額外費用 4,640元/月",
-      "roomType": "整層住家",
-      "ping": 43.7,
-      "floorText": "3F/7F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 56,
-      "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/30/179861482644243601.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:53:33.156Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22598998",
-          "url": "https://rent.591.com.tw/22598998",
-          "rent": 11000,
-          "updatedAt": "2026-12-30T06:32:25.174Z"
-        }
-      ]
-    },
-    {
       "id": "rr_313b4d32c7",
       "title": "佛朗明哥一樓空間大可入籍",
       "city": "新北市",
@@ -197265,11 +197269,11 @@
       ]
     },
     {
-      "id": "rr_5dbbe38435",
+      "id": "rr_2dab5bbf0d",
       "title": "可租補可寵萬里喜凱亞度假社區免仲近翡翠灣、野柳、金山",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區新墾丁 仲介黃小姐 10小時內更新 昨日12人瀏覽（喜凱亞渡假村）",
+      "address": "新北市萬里區新墾丁 仲介黃小姐 20小時內更新 昨日5人瀏覽（喜凱亞渡假村）",
       "rent": 10300,
       "previousRent": null,
       "priceChanged": false,
@@ -197290,9 +197294,9 @@
       "identityNote": "未特別限制",
       "aiScore": 56,
       "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/21/179259452760914904.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T01:54:18.278Z",
-      "updatedText": "10小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/10/21/179259452760914904.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -197306,11 +197310,11 @@
       ]
     },
     {
-      "id": "rr_00281673c4",
+      "id": "rr_d8560b46f8",
       "title": "可租補報稅💖可養寵-景觀美宅-萬里品質社區實惠之選",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區新墾丁 仲介黃小姐免服務費 10小時內更新 昨日12人瀏覽（喜凱亞渡假村）",
+      "address": "新北市萬里區新墾丁 仲介黃小姐免服務費 20小時內更新 昨日8人瀏覽（喜凱亞渡假村）",
       "rent": 10300,
       "previousRent": null,
       "priceChanged": false,
@@ -197331,9 +197335,9 @@
       "identityNote": "未特別限制",
       "aiScore": 56,
       "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/11/179440374049619903.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T01:54:18.278Z",
-      "updatedText": "10小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/11/11/179440374049619903.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -197428,6 +197432,47 @@
           "url": "https://rent.591.com.tw/22583474",
           "rent": 10200,
           "updatedAt": "2026-12-28T00:47:59.579Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_fa98fc4371",
+      "title": "可租補，3房大空間，看山看海-放風渡假房",
+      "city": "新北市",
+      "district": "三芝區",
+      "address": "新北市三芝區樂全街 仲介黃小姐 2天前更新 昨日33人瀏覽（三芝熱帶嶼）",
+      "rent": 11000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 4640,
+      "managementFeeNote": "額外費用 4,640元/月",
+      "roomType": "整層住家",
+      "ping": 43.7,
+      "floorText": "3F/7F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 56,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/30/179861482644243601.jpg!510x400.jpg",
+      "updatedAt": "2026-12-29T21:43:53.993Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22598998",
+          "url": "https://rent.591.com.tw/22598998",
+          "rent": 11000,
+          "updatedAt": "2026-12-30T06:32:25.174Z"
         }
       ]
     },
@@ -198658,6 +198703,47 @@
       ]
     },
     {
+      "id": "rr_3651fb0ee4",
+      "title": "景觀山景佛朗明哥三房出租",
+      "city": "新北市",
+      "district": "三芝區",
+      "address": "新北市三芝區淺水灣街 仲介張女士 9小時內更新 昨日2人瀏覽",
+      "rent": 15000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費",
+      "roomType": "整層住家",
+      "ping": 32.7,
+      "floorText": "5F/11F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 55,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img2.591.com.tw/house/2026/10/31/179341520292396802.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T12:43:53.993Z",
+      "updatedText": "9小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22606525",
+          "url": "https://rent.591.com.tw/22606525",
+          "rent": 15000,
+          "updatedAt": "2026-12-31T12:43:53.993Z"
+        }
+      ]
+    },
+    {
       "id": "rr_ac534282e6",
       "title": "超新大兩房，會協助申請租金補貼",
       "city": "新北市",
@@ -198702,11 +198788,11 @@
       ]
     },
     {
-      "id": "rr_8619dc971c",
+      "id": "rr_e106c8c188",
       "title": "八里景觀溫泉宅💕宜居首選💕精緻住宅可租補入籍💕免服務費",
       "city": "新北市",
       "district": "八里區",
-      "address": "新北市八里區龍米路一段 仲介廖先生 6小時內更新 昨日17人瀏覽（春天戀人）",
+      "address": "新北市八里區龍米路一段 仲介廖先生 16小時內更新 昨日15人瀏覽（春天戀人）",
       "rent": 17000,
       "previousRent": null,
       "priceChanged": false,
@@ -198727,9 +198813,9 @@
       "identityNote": "未特別限制",
       "aiScore": 55,
       "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/17/179747754663881807.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T05:53:54.301Z",
-      "updatedText": "6小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/17/179747754663881807.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T05:44:14.516Z",
+      "updatedText": "16小時內更新",
       "status": "active",
       "sources": [
         {
@@ -198743,11 +198829,11 @@
       ]
     },
     {
-      "id": "rr_9f957c2d69",
+      "id": "rr_ac1c994a2b",
       "title": "兆基🏡萬里北基社區｜三房兩廳兩衛浴出租",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區仁五街 仲介張先生 11小時內更新 昨日12人瀏覽",
+      "address": "新北市萬里區仁五街 仲介張先生 20小時內更新 昨日7人瀏覽",
       "rent": 13000,
       "previousRent": null,
       "priceChanged": false,
@@ -198768,9 +198854,9 @@
       "identityNote": "未特別限制",
       "aiScore": 55,
       "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/06/18/178177671897242409.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:54:18.277Z",
-      "updatedText": "11小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/06/18/178177671897242409.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -200430,6 +200516,88 @@
       ]
     },
     {
+      "id": "rr_11a466a1b2",
+      "title": "❤️近輔仁大學｜可租補｜頂樓曬衣｜飲水機|拎包入住",
+      "city": "新北市",
+      "district": "泰山區",
+      "address": "新北市泰山區明志路二段 仲介值班小姐 6小時內更新 昨日15人瀏覽",
+      "rent": 9500,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含水費/網路/第四臺",
+      "roomType": "分租套房",
+      "ping": 4,
+      "floorText": "4F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 54,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img1.591.com.tw/house/2026/03/10/177312872889213202.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T15:43:25.202Z",
+      "updatedText": "6小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22603523",
+          "url": "https://rent.591.com.tw/22603523",
+          "rent": 9500,
+          "updatedAt": "2026-12-31T07:53:02.289Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_52dc012201",
+      "title": "日初不老莊園~全新海景養生大套房~家具齊全~可申請租屋補助",
+      "city": "新北市",
+      "district": "三芝區",
+      "address": "新北市三芝區海尾 仲介李小姐 7小時內更新 昨日3人瀏覽（日初不老莊園）",
+      "rent": 20000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費",
+      "roomType": "獨立套房",
+      "ping": 10.4,
+      "floorText": "10F/13F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 54,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img2.591.com.tw/house/2026/10/12/179176646409157302.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T14:43:53.994Z",
+      "updatedText": "7小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22561651",
+          "url": "https://rent.591.com.tw/22561651",
+          "rent": 20000,
+          "updatedAt": "2026-12-31T14:43:53.994Z"
+        }
+      ]
+    },
+    {
       "id": "rr_d1e7ab1c7b",
       "title": "可寵物租補✅近台北港電梯大三房💜五泰小豪",
       "city": "新北市",
@@ -200508,47 +200676,6 @@
           "url": "https://rent.591.com.tw/22605741",
           "rent": 10000,
           "updatedAt": "2026-12-31T08:53:51.225Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_2e714a5bb7",
-      "title": "❤️近輔仁大學｜可租補｜頂樓曬衣｜飲水機|拎包入住",
-      "city": "新北市",
-      "district": "泰山區",
-      "address": "新北市泰山區明志路二段 仲介值班小姐 4小時內更新 昨日0人瀏覽",
-      "rent": 9500,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含水費/網路/第四臺",
-      "roomType": "分租套房",
-      "ping": 4,
-      "floorText": "4F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 54,
-      "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/03/10/177312872889213202.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T07:53:02.289Z",
-      "updatedText": "4小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22603523",
-          "url": "https://rent.591.com.tw/22603523",
-          "rent": 9500,
-          "updatedAt": "2026-12-31T07:53:02.289Z"
         }
       ]
     },
@@ -200638,11 +200765,11 @@
       ]
     },
     {
-      "id": "rr_a7e41e9816",
+      "id": "rr_a7e33c060f",
       "title": "【社宅】可寵可租補！｜全新成屋｜勤樸天闊３房｜有車位",
       "city": "新北市",
       "district": "八里區",
-      "address": "新北市八里區龍形三街 仲介吳先生 10小時內更新 昨日98人瀏覽（勤樸天闊）",
+      "address": "新北市八里區龍形三街 仲介吳先生 20小時內更新 昨日40人瀏覽（勤樸天闊）",
       "rent": 19000,
       "previousRent": null,
       "priceChanged": false,
@@ -200663,9 +200790,9 @@
       "identityNote": "未特別限制",
       "aiScore": 54,
       "aiSummary": "符合：可租補",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/05/179646298299651107.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T01:53:54.301Z",
-      "updatedText": "10小時內更新",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/05/179646298299651107.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:14.515Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -201672,6 +201799,47 @@
       ]
     },
     {
+      "id": "rr_37818c4862",
+      "title": "近八里橋頭全新透天隔間套房~近全聯寶雅生活機能好",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區龍形一街19巷1弄 仲介林翰聰 9天前更新 昨日6人瀏覽",
+      "rent": 12000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "分租套房",
+      "ping": 8,
+      "floorText": "3F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 54,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/23/179799115395039203.jpg!510x400.jpg",
+      "updatedAt": "2026-12-22T21:44:14.516Z",
+      "updatedText": "9天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22561855",
+          "url": "https://rent.591.com.tw/22561855",
+          "rent": 12000,
+          "updatedAt": "2026-12-23T01:10:13.341Z"
+        }
+      ]
+    },
+    {
       "id": "rr_eda3ad126e",
       "title": "☘️世新山莊🌟2房2廳電梯宅☘️可租補免服務費☘️",
       "city": "新北市",
@@ -201709,47 +201877,6 @@
           "url": "https://rent.591.com.tw/22560629",
           "rent": 22000,
           "updatedAt": "2026-12-22T13:17:47.187Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_087084ceea",
-      "title": "近八里橋頭全新透天隔間套房~近全聯寶雅生活機能好",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區龍形一街19巷1弄 仲介林翰聰 9天前更新 昨日10人瀏覽",
-      "rent": 12000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "分租套房",
-      "ping": 8,
-      "floorText": "3F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 54,
-      "aiSummary": "符合：可租補",
-      "imageUrl": "https://img1.591.com.tw/house/2026/12/23/179799115395039203.jpg!510x400.jpg",
-      "updatedAt": "2026-12-22T11:53:54.301Z",
-      "updatedText": "9天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22561855",
-          "url": "https://rent.591.com.tw/22561855",
-          "rent": 12000,
-          "updatedAt": "2026-12-23T01:10:13.341Z"
         }
       ]
     },
@@ -203743,11 +203870,11 @@
       ]
     },
     {
-      "id": "rr_ac83fcbecf",
+      "id": "rr_b302c32688",
       "title": "免仲介費可租補帝王露臺三房請先加賴wodihow五泰阿豪",
       "city": "新北市",
       "district": "泰山區",
-      "address": "新北市泰山區明志路二段 仲介吳鏑豪 5天前更新 昨日23人瀏覽（帝王鄉）",
+      "address": "新北市泰山區明志路二段 仲介吳鏑豪 6天前更新 昨日34人瀏覽（帝王鄉）",
       "rent": 25000,
       "previousRent": null,
       "priceChanged": false,
@@ -203769,8 +203896,8 @@
       "aiScore": 53,
       "aiSummary": "符合：可租補；聯絡：賴wodihow五泰阿豪 整層住家 2F/11F 新北",
       "imageUrl": "https://img2.591.com.tw/house/2026/12/26/179829438090133002.jpg!510x400.jpg",
-      "updatedAt": "2026-12-25T21:48:34.774Z",
-      "updatedText": "5天前更新",
+      "updatedAt": "2026-12-25T21:43:28.324Z",
+      "updatedText": "6天前更新",
       "status": "active",
       "sources": [
         {
@@ -204339,52 +204466,11 @@
       ]
     },
     {
-      "id": "rr_0404597473",
-      "title": "可租補/寵物可議/變頻冷氣💖小聖心大四房車💖五泰晴晴",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區龍形二街 仲介謝芋晴 10小時內更新 昨日11人瀏覽（小聖心六期）",
-      "rent": 28000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "租金含車位租金/管理費",
-      "roomType": "整層住家",
-      "ping": 49,
-      "floorText": "5F/8F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可租補"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 52,
-      "aiSummary": "符合：可租補",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/28/179844537236026106.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T01:53:51.227Z",
-      "updatedText": "10小時內更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22587113",
-          "url": "https://rent.591.com.tw/22587113",
-          "rent": 28000,
-          "updatedAt": "2026-12-28T07:47:34.904Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_00d46216bf",
+      "id": "rr_0be4700357",
       "title": "兆基🏡⛳️~近龜吼漁港~透天可放物品和住家⛳️",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區漁澳路 仲介呂先生 11小時內更新 昨日5人瀏覽",
+      "address": "新北市萬里區漁澳路 仲介呂先生 20小時內更新 昨日4人瀏覽",
       "rent": 10000,
       "previousRent": null,
       "priceChanged": false,
@@ -204405,9 +204491,9 @@
       "identityNote": "未特別限制",
       "aiScore": 52,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2026/11/20/179516334292546405.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:54:18.277Z",
-      "updatedText": "11小時內更新",
+      "imageUrl": "https://img2.591.com.tw/house/2026/11/20/179516334292546405.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -204421,11 +204507,11 @@
       ]
     },
     {
-      "id": "rr_bc2da913e7",
+      "id": "rr_0bb704165c",
       "title": "兆基🏡海景第一排野柳溫馨兩房",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區港東路 仲介王先生 11小時內更新 昨日1人瀏覽",
+      "address": "新北市萬里區港東路 仲介王先生 20小時內更新 昨日1人瀏覽",
       "rent": 12000,
       "previousRent": null,
       "priceChanged": false,
@@ -204446,9 +204532,9 @@
       "identityNote": "未特別限制",
       "aiScore": 52,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/01/179082155509434307.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:54:18.277Z",
-      "updatedText": "11小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/10/01/179082155509434307.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -204458,6 +204544,47 @@
           "url": "https://rent.591.com.tw/21896818",
           "rent": 12000,
           "updatedAt": "2026-12-07T17:39:13.124Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_591059df54",
+      "title": "可租補/寵物可議/變頻冷氣💖小聖心大四房車💖五泰晴晴",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區龍形二街 仲介謝芋晴 20小時內更新 昨日17人瀏覽（小聖心六期）",
+      "rent": 28000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "租金含車位租金/管理費",
+      "roomType": "整層住家",
+      "ping": 49,
+      "floorText": "5F/8F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可租補"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 52,
+      "aiSummary": "符合：可租補",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/28/179844537236026106.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:11.858Z",
+      "updatedText": "20小時內更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22587113",
+          "url": "https://rent.591.com.tw/22587113",
+          "rent": 28000,
+          "updatedAt": "2026-12-28T07:47:34.904Z"
         }
       ]
     },
@@ -206586,47 +206713,6 @@
       ]
     },
     {
-      "id": "rr_8c1dccc9a0",
-      "title": "💞～八里左岸公寓舒適三房～💞歡迎來電約看屋",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區龍米路一段 仲介王婷婷~八里幸褔買賣 昨日更新 昨日5人瀏覽",
-      "rent": 22000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": null,
-      "managementFeeNote": "未標註",
-      "roomType": "整層住家",
-      "ping": 25,
-      "floorText": "2F/3F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 50,
-      "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/30/179856790077379503.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T11:53:51.226Z",
-      "updatedText": "近期更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22596162",
-          "url": "https://rent.591.com.tw/22596162",
-          "rent": 22000,
-          "updatedAt": "2026-12-30T09:32:42.967Z"
-        }
-      ]
-    },
-    {
       "id": "rr_f22e53b94c",
       "title": "🏘北歐風時尚採光2房✨禁煙寵✨天然瓦斯✨",
       "city": "新北市",
@@ -206749,6 +206835,47 @@
           "url": "https://rent.591.com.tw/22598852",
           "rent": 18000,
           "updatedAt": "2026-12-30T06:32:25.174Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_1eb0a25821",
+      "title": "💞～八里左岸公寓舒適三房～💞歡迎來電約看屋",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區龍米路一段 仲介王婷婷~八里幸褔買賣 2天前更新 昨日14人瀏覽",
+      "rent": 22000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": null,
+      "managementFeeNote": "未標註",
+      "roomType": "整層住家",
+      "ping": 25,
+      "floorText": "2F/3F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 50,
+      "aiSummary": "符合：可開伙",
+      "imageUrl": "https://img2.591.com.tw/house/2026/12/30/179856790077379503.jpg!510x400.jpg",
+      "updatedAt": "2026-12-29T21:44:11.857Z",
+      "updatedText": "2天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22596162",
+          "url": "https://rent.591.com.tw/22596162",
+          "rent": 22000,
+          "updatedAt": "2026-12-30T09:32:42.967Z"
         }
       ]
     },
@@ -206919,6 +207046,88 @@
       ]
     },
     {
+      "id": "rr_4945ae9fc2",
+      "title": "💖春天溫泉湯屋💖有巢氏八里店☎️26182198~",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區龍米路一段 仲介花小巢 4天前更新 昨日5人瀏覽（春天戀人）",
+      "rent": 20000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費",
+      "roomType": "整層住家",
+      "ping": 15.4,
+      "floorText": "9F/26F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "☎️26182198~ 整層住家 9F/26F 新北市",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 50,
+      "aiSummary": "符合：可開伙；聯絡：☎️26182198~ 整層住家 9F/26F 新北市",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/14/179722903846764502.jpg!510x400.jpg",
+      "updatedAt": "2026-12-27T21:44:11.858Z",
+      "updatedText": "4天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22587725",
+          "url": "https://rent.591.com.tw/22587725",
+          "rent": 20000,
+          "updatedAt": "2026-12-28T08:47:34.904Z"
+        }
+      ]
+    },
+    {
+      "id": "rr_4228e04926",
+      "title": "★～春天戀人窩心溫泉湯屋～★歡迎來電約看屋",
+      "city": "新北市",
+      "district": "八里區",
+      "address": "新北市八里區龍米路一段 仲介王婷婷~八里幸褔買賣 4天前更新 昨日4人瀏覽（春天戀人）",
+      "rent": 20000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "租金含管理費",
+      "roomType": "整層住家",
+      "ping": 15.4,
+      "floorText": "9F/26F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [
+        "可開伙"
+      ],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": true,
+      "identityNote": "未特別限制",
+      "aiScore": 50,
+      "aiSummary": "符合：可開伙",
+      "imageUrl": "https://img1.591.com.tw/house/2026/12/17/179751753251724701.jpg!510x400.jpg",
+      "updatedAt": "2026-12-27T21:44:11.858Z",
+      "updatedText": "4天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22587566",
+          "url": "https://rent.591.com.tw/22587566",
+          "rent": 20000,
+          "updatedAt": "2026-12-28T08:47:34.904Z"
+        }
+      ]
+    },
+    {
       "id": "rr_37711e3db1",
       "title": "⭐水湳洞觀星台旁｜藝術創作空間｜海景透天2房⭐",
       "city": "新北市",
@@ -207005,88 +207214,6 @@
           "url": "https://rent.housefun.com.tw/rent/house/1803608/",
           "rent": 20000,
           "updatedAt": "2026-12-20T10:01:40.788Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_a0be1af07a",
-      "title": "💖春天溫泉湯屋💖有巢氏八里店☎️26182198~",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區龍米路一段 仲介花小巢 4天前更新 昨日6人瀏覽（春天戀人）",
-      "rent": 20000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費",
-      "roomType": "整層住家",
-      "ping": 15.4,
-      "floorText": "9F/26F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "☎️26182198~ 整層住家 9F/26F 新北市",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 50,
-      "aiSummary": "符合：可開伙；聯絡：☎️26182198~ 整層住家 9F/26F 新北市",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/14/179722903846764502.jpg!510x400.jpg",
-      "updatedAt": "2026-12-27T11:53:51.227Z",
-      "updatedText": "4天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22587725",
-          "url": "https://rent.591.com.tw/22587725",
-          "rent": 20000,
-          "updatedAt": "2026-12-28T08:47:34.904Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_9ac4dc6722",
-      "title": "★～春天戀人窩心溫泉湯屋～★歡迎來電約看屋",
-      "city": "新北市",
-      "district": "八里區",
-      "address": "新北市八里區龍米路一段 仲介王婷婷~八里幸褔買賣 4天前更新 昨日6人瀏覽（春天戀人）",
-      "rent": 20000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "租金含管理費",
-      "roomType": "整層住家",
-      "ping": 15.4,
-      "floorText": "9F/26F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [
-        "可開伙"
-      ],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": true,
-      "identityNote": "未特別限制",
-      "aiScore": 50,
-      "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/12/17/179751753251724701.jpg!510x400.jpg",
-      "updatedAt": "2026-12-27T11:53:51.227Z",
-      "updatedText": "4天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22587566",
-          "url": "https://rent.591.com.tw/22587566",
-          "rent": 20000,
-          "updatedAt": "2026-12-28T08:47:34.904Z"
         }
       ]
     },
@@ -207380,11 +207507,11 @@
       ]
     },
     {
-      "id": "rr_88cbd15b80",
+      "id": "rr_eed61bccab",
       "title": "三芝日初莊園海景養生宅",
       "city": "新北市",
       "district": "三芝區",
-      "address": "新北市三芝區海尾 仲介孔先生 11天前更新 昨日3人瀏覽（日初不老莊園）",
+      "address": "新北市三芝區海尾 仲介孔先生 11天前更新 昨日1人瀏覽（日初不老莊園）",
       "rent": 22000,
       "previousRent": null,
       "priceChanged": false,
@@ -207405,8 +207532,8 @@
       "identityNote": "未特別限制",
       "aiScore": 50,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/10/18/179226086293678208.jpg!510x400.jpg",
-      "updatedAt": "2026-12-20T11:53:35.791Z",
+      "imageUrl": "https://img1.591.com.tw/house/2026/10/18/179226086293678208.jpg!510x400.jpg",
+      "updatedAt": "2026-12-20T21:43:56.614Z",
       "updatedText": "11天前更新",
       "status": "active",
       "sources": [
@@ -207837,11 +207964,11 @@
       ]
     },
     {
-      "id": "rr_c89bc47f1c",
+      "id": "rr_68d45c5815",
       "title": "日初養生2房",
       "city": "新北市",
       "district": "三芝區",
-      "address": "新北市三芝區海尾 仲介曾小姐 28天前更新 昨日5人瀏覽（日初不老莊園）",
+      "address": "新北市三芝區海尾 仲介曾小姐 28天前更新 昨日3人瀏覽（日初不老莊園）",
       "rent": 20000,
       "previousRent": null,
       "priceChanged": false,
@@ -207863,7 +207990,7 @@
       "aiScore": 50,
       "aiSummary": "符合：可開伙",
       "imageUrl": "https://img2.591.com.tw/house/2026/11/02/179358363862900104.jpg!510x400.jpg",
-      "updatedAt": "2026-12-03T11:53:35.792Z",
+      "updatedAt": "2026-12-03T21:43:56.615Z",
       "updatedText": "28天前更新",
       "status": "active",
       "sources": [
@@ -207960,11 +208087,11 @@
       ]
     },
     {
-      "id": "rr_71c2c4d571",
+      "id": "rr_d398da3e52",
       "title": "🔰寬悅團隊🔰海濱路雙店面🔸適合百貨🔸釣具店家",
       "city": "新北市",
       "district": "瑞芳區",
-      "address": "新北市瑞芳區海濱路 仲介黃先生 6天前更新 昨日1人瀏覽",
+      "address": "新北市瑞芳區海濱路 仲介黃先生 6天前更新 昨日5人瀏覽",
       "rent": 25000,
       "previousRent": null,
       "priceChanged": false,
@@ -207985,8 +208112,8 @@
       "identityNote": "未特別限制",
       "aiScore": 49,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/08/24/178754773419814607.jpg!510x400.jpg",
-      "updatedAt": "2026-12-25T11:52:53.329Z",
+      "imageUrl": "https://img1.591.com.tw/house/2026/08/24/178754773419814607.jpg!510x400.jpg",
+      "updatedAt": "2026-12-25T21:43:17.470Z",
       "updatedText": "6天前更新",
       "status": "active",
       "sources": [
@@ -208042,11 +208169,11 @@
       ]
     },
     {
-      "id": "rr_0b3f4dd4a2",
+      "id": "rr_2751577b8e",
       "title": "龜子山溪底1+2_分機361",
       "city": "新北市",
       "district": "三芝區",
-      "address": "新北市三芝區龜子山 仲介陳專員 9天前更新 昨日13人瀏覽",
+      "address": "新北市三芝區龜子山 仲介陳專員 9天前更新 昨日9人瀏覽",
       "rent": 26000,
       "previousRent": null,
       "priceChanged": false,
@@ -208067,8 +208194,8 @@
       "identityNote": "未特別限制",
       "aiScore": 49,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img1.591.com.tw/house/2020/06/09/159168829976203102.jpg!510x400.jpg",
-      "updatedAt": "2026-12-22T11:53:33.157Z",
+      "imageUrl": "https://img2.591.com.tw/house/2020/06/09/159168829976203102.jpg!510x400.jpg",
+      "updatedAt": "2026-12-22T21:43:53.994Z",
       "updatedText": "9天前更新",
       "status": "active",
       "sources": [
@@ -208411,11 +208538,11 @@
       ]
     },
     {
-      "id": "rr_d6eb8c3efd",
+      "id": "rr_064b32ae6e",
       "title": "兆基🏠⛳️三普夢想家~稀有無敵超美景大套房~⛳",
       "city": "新北市",
       "district": "萬里區",
-      "address": "新北市萬里區玉田 仲介呂先生 11小時內更新 昨日4人瀏覽",
+      "address": "新北市萬里區玉田 仲介呂先生 20小時內更新 昨日2人瀏覽",
       "rent": 30000,
       "previousRent": null,
       "priceChanged": false,
@@ -208436,9 +208563,9 @@
       "identityNote": "未特別限制",
       "aiScore": 48,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2026/05/28/177993882735333509.jpg!510x400.jpg",
-      "updatedAt": "2026-12-31T00:54:18.277Z",
-      "updatedText": "11小時內更新",
+      "imageUrl": "https://img1.591.com.tw/house/2026/05/28/177993882735333509.jpg!510x400.jpg",
+      "updatedAt": "2026-12-31T01:44:38.467Z",
+      "updatedText": "20小時內更新",
       "status": "active",
       "sources": [
         {
@@ -208493,11 +208620,11 @@
       ]
     },
     {
-      "id": "rr_7b4a8f350d",
+      "id": "rr_5f0211a15f",
       "title": "👑佛朗明哥正面海景可商業登記",
       "city": "新北市",
       "district": "三芝區",
-      "address": "新北市三芝區淺水灣街 仲介顏小姐 4天前更新 昨日8人瀏覽（佛朗明哥F區）",
+      "address": "新北市三芝區淺水灣街 仲介顏小姐 4天前更新 昨日6人瀏覽（佛朗明哥F區）",
       "rent": 30000,
       "previousRent": null,
       "priceChanged": false,
@@ -208520,8 +208647,8 @@
       "identityNote": "未特別限制",
       "aiScore": 48,
       "aiSummary": "符合：可開伙；特徵註記：地下室",
-      "imageUrl": "https://img1.591.com.tw/house/2025/06/13/174980571736482703.jpg!510x400.jpg",
-      "updatedAt": "2026-12-27T11:53:33.157Z",
+      "imageUrl": "https://img2.591.com.tw/house/2025/06/13/174980571736482703.jpg!510x400.jpg",
+      "updatedAt": "2026-12-27T21:43:53.993Z",
       "updatedText": "4天前更新",
       "status": "active",
       "sources": [
@@ -208618,11 +208745,11 @@
       ]
     },
     {
-      "id": "rr_49d1e1fe3a",
+      "id": "rr_92df9e519a",
       "title": "安全/安靜/好空氣電梯3房2廳2衛1車位",
       "city": "新北市",
       "district": "深坑區",
-      "address": "新北市深坑區松柏街5號 屋主麥小姐 19天前更新 昨日25人瀏覽",
+      "address": "新北市深坑區松柏街5號 屋主麥小姐 20天前更新 昨日25人瀏覽",
       "rent": 30000,
       "previousRent": null,
       "priceChanged": false,
@@ -208643,9 +208770,9 @@
       "identityNote": "未特別限制",
       "aiScore": 48,
       "aiSummary": "符合：可開伙",
-      "imageUrl": "https://img2.591.com.tw/house/2020/03/22/158481052169726609.jpg!510x400.jpg",
-      "updatedAt": "2026-12-11T21:48:42.609Z",
-      "updatedText": "19天前更新",
+      "imageUrl": "https://img1.591.com.tw/house/2020/03/22/158481052169726609.jpg!510x400.jpg",
+      "updatedAt": "2026-12-11T21:43:35.842Z",
+      "updatedText": "20天前更新",
       "status": "active",
       "sources": [
         {
@@ -208985,6 +209112,45 @@
       ]
     },
     {
+      "id": "rr_c76416701d",
+      "title": "翡翠灣獨立套房，渡假、工作室皆宜",
+      "city": "新北市",
+      "district": "萬里區",
+      "address": "新北市萬里區海景路33號 屋主楊宛寧 29天前更新 昨日8人瀏覽",
+      "rent": 9000,
+      "previousRent": null,
+      "priceChanged": false,
+      "managementFee": 0,
+      "managementFeeNote": "含管理費/無",
+      "roomType": "獨立套房",
+      "ping": 11.6,
+      "floorText": "3F/4F",
+      "mrtStation": "",
+      "mrtLines": [],
+      "mrtWalkMinutes": null,
+      "bonusTags": [],
+      "featureNotes": [],
+      "contactInfo": "",
+      "isBroker": false,
+      "identityNote": "未特別限制",
+      "aiScore": 46,
+      "aiSummary": "萬里區獨立套房，月租 $9,000。",
+      "imageUrl": "https://img1.591.com.tw/house/2026/11/03/179367596629161007.jpg!510x400.jpg",
+      "updatedAt": "2026-12-02T21:44:38.468Z",
+      "updatedText": "29天前更新",
+      "status": "active",
+      "sources": [
+        {
+          "platform": "591",
+          "platformLabel": "591",
+          "externalId": "22449625",
+          "url": "https://rent.591.com.tw/22449625",
+          "rent": 9000,
+          "updatedAt": "2026-12-02T17:39:13.123Z"
+        }
+      ]
+    },
+    {
       "id": "rr_e1a79a152c",
       "title": "★宏達才金場-露天/車棚車位季繳2400起",
       "city": "新北市",
@@ -209020,45 +209186,6 @@
           "url": "https://rent.591.com.tw/22452099",
           "rent": 1000,
           "updatedAt": "2026-12-02T17:39:09.968Z"
-        }
-      ]
-    },
-    {
-      "id": "rr_9f962f6b1b",
-      "title": "翡翠灣獨立套房，渡假、工作室皆宜",
-      "city": "新北市",
-      "district": "萬里區",
-      "address": "新北市萬里區海景路33號 屋主楊宛寧 29天前更新 昨日11人瀏覽",
-      "rent": 9000,
-      "previousRent": null,
-      "priceChanged": false,
-      "managementFee": 0,
-      "managementFeeNote": "含管理費/無",
-      "roomType": "獨立套房",
-      "ping": 11.6,
-      "floorText": "3F/4F",
-      "mrtStation": "",
-      "mrtLines": [],
-      "mrtWalkMinutes": null,
-      "bonusTags": [],
-      "featureNotes": [],
-      "contactInfo": "",
-      "isBroker": false,
-      "identityNote": "未特別限制",
-      "aiScore": 46,
-      "aiSummary": "萬里區獨立套房，月租 $9,000。",
-      "imageUrl": "https://img2.591.com.tw/house/2026/11/03/179367596629161007.jpg!510x400.jpg",
-      "updatedAt": "2026-12-02T11:54:18.278Z",
-      "updatedText": "29天前更新",
-      "status": "active",
-      "sources": [
-        {
-          "platform": "591",
-          "platformLabel": "591",
-          "externalId": "22449625",
-          "url": "https://rent.591.com.tw/22449625",
-          "rent": 9000,
-          "updatedAt": "2026-12-02T17:39:13.123Z"
         }
       ]
     },
